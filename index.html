@@ -117,7 +117,7 @@
     <div class="cond-fc" id="cFc"><div class="cond-sub">loading NWS forecast…</div></div>
   </div>
   <div class="cond-src">
-    <span>sources: <a href="https://timberlinelodge.com/conditions/" target="_blank" rel="noopener">timberlinelodge.com/conditions</a> · <a href="https://api.weather.gov" target="_blank" rel="noopener">api.weather.gov</a> (NWS) · open-meteo fallback</span>
+    <span>sources: <a href="https://timberlinelodge.com/conditions/" target="_blank" rel="noopener">timberlinelodge.com/conditions</a> (hourly GitHub job) · <a href="https://api.weather.gov" target="_blank" rel="noopener">api.weather.gov</a> (NWS) · open-meteo fallback</span>
     <span id="condUpdated"></span>
   </div>
 </section>
@@ -328,9 +328,13 @@ schedule();
 
 // ---- Lodge conditions & forecast panel ----
 // Resort report (base depth, season total, lodge temp/wind, open/closed status) is
-// server-rendered on timberlinelodge.com/conditions with no CORS headers, so it goes
-// through public read-only proxies. NWS forecast + open-meteo fallback are fetched directly.
+// server-rendered on timberlinelodge.com/conditions with no CORS headers. Primary
+// path: data/conditions.json, scraped server-side hourly by .github/workflows/snow-report.yml
+// and served same-origin from Pages (no CORS, no proxy dependency). Fallback chain:
+// live proxy scrape -> localStorage last-good -> open-meteo model data (labeled).
+// NWS forecast is fetched directly (api.weather.gov is CORS-friendly).
 const RESORT_URL = "https://timberlinelodge.com/conditions/";
+const CONDITIONS_JSON = "data/conditions.json";
 const NWS_FC_URL = "https://api.weather.gov/gridpoints/PQR/142,89/forecast"; // Timberline Lodge gridpoint
 const OM_URL = "https://api.open-meteo.com/v1/forecast?latitude=45.3311&longitude=-121.7113" +
   "&current=temperature_2m,apparent_temperature,wind_speed_10m,weather_code" +
@@ -346,7 +350,8 @@ function setCondAge(ts, offlineLabel) {
   if (!ts) { el.textContent = offlineLabel || "no data"; el.className = "age dead"; return; }
   const mins = Math.round((Date.now() - ts) / 60000);
   el.textContent = mins < 2 ? "live" : mins + "m ago";
-  el.className = "age " + (mins <= 30 ? "fresh" : mins <= 120 ? "stale" : "dead");
+  // hourly action cadence: fresh <= ~1.7h, stale <= 6h
+  el.className = "age " + (mins <= 100 ? "fresh" : mins <= 360 ? "stale" : "dead");
 }
 
 async function fetchResortHtml() {
@@ -378,7 +383,7 @@ function parseResort(html) {
   return { items, status, ts: Date.now() };
 }
 
-function renderResort(d, cached) {
+function renderResort(d, note) {
   const it = d.items || {};
   const find = pre => { const k = Object.keys(it).find(k => k.startsWith(pre)); return k ? it[k] : null; };
   $id("cTemp").textContent = find("Lodge Temp") || "--";
@@ -394,7 +399,7 @@ function renderResort(d, cached) {
   const st = $id("cStatus");
   st.textContent = d.status || "resort report unavailable";
   st.className = "cond-status" + (/closed/i.test(d.status || "") ? " closed" : /open|lifting/i.test(d.status || "") ? " open" : "");
-  $id("condUpdated").textContent = "resort report " + (cached ? "(cached) " : "") + new Date(d.ts).toLocaleTimeString();
+  $id("condUpdated").textContent = "resort report " + (note || "") + " · " + new Date(d.ts).toLocaleTimeString();
   setCondAge(d.ts);
 }
 
@@ -419,16 +424,32 @@ async function loadOpenMeteoFallback() {
   } catch (e) { /* leave placeholders */ }
 }
 
+async function loadConditionsJson() {
+  const r = await fetch(`${CONDITIONS_JSON}?t=${Date.now()}`, { cache: "no-store" });
+  if (!r.ok) throw new Error("http " + r.status);
+  const j = await r.json();
+  if (!j || !j.items || !Object.keys(j.items).length) throw new Error("empty payload");
+  let ts = j.fetched_at ? Date.parse(j.fetched_at) : NaN;
+  if (isNaN(ts)) ts = Date.now();
+  return { items: j.items, status: j.status || "", ts };
+}
+
 async function loadResort() {
   try {
-    const html = await fetchResortHtml();
+    const d = await loadConditionsJson();   // primary: hourly-committed same-origin JSON
+    condCache.set("tl-cond-v1", d);
+    renderResort(d, "· hourly job");
+    return;
+  } catch (e) { /* fall through to live proxy scrape */ }
+  try {
+    const html = await fetchResortHtml();   // fallback: live scrape via public proxy
     const d = parseResort(html);
     if (!Object.keys(d.items).length) throw new Error("unparsed page");
     condCache.set("tl-cond-v1", d);
-    renderResort(d, false);
+    renderResort(d, "· live proxy");
   } catch (e) {
     const c = condCache.get("tl-cond-v1");
-    if (c) renderResort(c, true);
+    if (c) renderResort(c, "(cached)");
     else {
       $id("cStatus").textContent = "resort report unreachable — see timberlinelodge.com/conditions";
       $id("cStatus").className = "cond-status";
@@ -473,7 +494,7 @@ async function loadForecast() {
 function refreshCond() { loadResort(); loadForecast(); }
 $id("condRefresh").onclick = refreshCond;
 (function initCond() {
-  const cc = condCache.get("tl-cond-v1"); if (cc) renderResort(cc, true);
+  const cc = condCache.get("tl-cond-v1"); if (cc) renderResort(cc, "(cached)");
   const fc = condCache.get("tl-fc-v1"); if (fc) renderForecast(fc.periods, true);
   refreshCond();
   setInterval(refreshCond, 15 * 60 * 1000);

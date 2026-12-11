@@ -10,7 +10,10 @@ The resort publishes still frames only — no HLS/RTSP/video endpoint exists pub
 
 Top of page, refreshed every 15 min:
 
-- **Resort report** — lodge temp/wind, base depth @ 6,000′, season total, 24h/since-5am snowfall, open/closed status. Scraped client-side from `timberlinelodge.com/conditions/` via the allorigins proxy (the resort sends no CORS headers); `/get` → `/raw` fallback chain, 15s timeout, last-good result cached in localStorage.
+- **Resort report** — lodge temp/wind, base depth @ 6,000′, season total, 24h/since-5am snowfall, open/closed status. Primary source is `data/conditions.json`, scraped server-side hourly by `.github/workflows/snow-report.yml` (`scripts/fetch_conditions.py`, stdlib-only) and served same-origin from Pages — no CORS, no proxy dependency. The script skips the write when items+status are unchanged, so the repo only gets a commit when the report actually changes.
+- **Fallbacks** — if the JSON is missing/stale/unfetchable: live scrape of `timberlinelodge.com/conditions/` via the allorigins proxy (`/get` → `/raw`, 15s timeout) → localStorage last-good → open-meteo model data (labeled "(model)").
 - **Forecast** — next 5 periods from the NWS API (`api.weather.gov/gridpoints/PQR/142,89/forecast`, CORS-friendly, fetched directly).
-- **Fallback** — if the resort proxy fails and nothing is cached, current temp/wind + model snow depth come from open-meteo (labeled "(model)").
+
+Manual refresh of the job: `gh workflow run snow-report.yml -R dkiiv/timberline-cams` (or Actions tab → Refresh snow report → Run workflow).
+
 
