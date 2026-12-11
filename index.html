@@ -51,6 +51,28 @@
   .cam:fullscreen { background:#0b0d10; display:flex; flex-direction:column; }
   .cam:fullscreen .stage { flex:1; min-height:0; }
   .cam:fullscreen img.main { height:100%; width:100%; }
+  .cond { background:#11151a; border:1px solid #22282f; border-radius:10px; margin:0 0 14px; overflow:hidden; }
+  .cond-head { display:flex; align-items:center; gap:10px; padding:8px 12px; border-bottom:1px solid #1c2128; font-size:13px; }
+  .cond-head .age { margin-left:auto; }
+  .cond-body { display:flex; flex-wrap:wrap; }
+  .cond-now { flex:1 1 300px; min-width:260px; padding:12px 14px; border-right:1px solid #1c2128; }
+  .cond-fc { flex:2 1 420px; padding:12px 14px; }
+  .cond-big { font-size:34px; font-weight:600; font-variant-numeric:tabular-nums; line-height:1.1; }
+  .cond-sub { color:#8b949e; font-size:12px; margin:2px 0 10px; }
+  .cond-stats { display:flex; flex-wrap:wrap; gap:8px 18px; }
+  .cond-stats b { font-size:16px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .cond-stats label { display:block; font-size:11px; color:#8b949e; }
+  .cond-status { margin-top:10px; font-size:12px; padding:6px 9px; border-radius:6px; background:#1d2126; color:#8b949e; }
+  .cond-status.closed { background:#2d1416; color:#f85149; }
+  .cond-status.open { background:#12261a; color:#3fb950; }
+  .fc-row { display:flex; gap:10px; align-items:baseline; padding:4px 0; border-bottom:1px dashed #1c2128; font-size:12.5px; }
+  .fc-row:last-child { border-bottom:none; }
+  .fc-row .nm { width:86px; flex:0 0 auto; color:#8b949e; font-size:11.5px; }
+  .fc-row .tp { width:48px; flex:0 0 auto; font-weight:600; font-variant-numeric:tabular-nums; }
+  .fc-row .wn { width:96px; flex:0 0 auto; color:#8b949e; font-size:11.5px; font-variant-numeric:tabular-nums; }
+  .cond-src { padding:7px 12px; border-top:1px solid #1c2128; font-size:11px; color:#6e7681; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .cond-src a { color:#58a6ff; text-decoration:none; }
+  @media (max-width:640px){ .cond-now{border-right:none;border-bottom:1px solid #1c2128;} .fc-row .nm{width:74px;} .fc-row .wn{width:80px;} }
 </style>
 </head>
 <body>
@@ -74,6 +96,31 @@
   Frames refresh server-side ~every 20s, so this wall is a ~3 fps live view. Each card also
   buffers real frames: scrub or play them as a timelapse. Click a frame to solo-fullscreen it.
 </p>
+<section class="cond" id="condPanel">
+  <div class="cond-head">
+    <b>Lodge conditions &amp; forecast</b>
+    <span class="age" id="condAge">…</span>
+    <button id="condRefresh">refresh</button>
+  </div>
+  <div class="cond-body">
+    <div class="cond-now">
+      <div class="cond-big"><span id="cTemp">--</span></div>
+      <div class="cond-sub" id="cWind">wind --</div>
+      <div class="cond-stats">
+        <div><b id="cBase">--</b><label id="cBaseL">base depth @ 6,000′</label></div>
+        <div><b id="cSeason">--</b><label>season total</label></div>
+        <div><b id="c24">--</b><label>snow 24h</label></div>
+        <div><b id="cSince">--</b><label>snow since 5am</label></div>
+      </div>
+      <div class="cond-status" id="cStatus">loading resort report…</div>
+    </div>
+    <div class="cond-fc" id="cFc"><div class="cond-sub">loading NWS forecast…</div></div>
+  </div>
+  <div class="cond-src">
+    <span>sources: <a href="https://timberlinelodge.com/conditions/" target="_blank" rel="noopener">timberlinelodge.com/conditions</a> · <a href="https://api.weather.gov" target="_blank" rel="noopener">api.weather.gov</a> (NWS) · open-meteo fallback</span>
+    <span id="condUpdated"></span>
+  </div>
+</section>
 <div class="grid" id="grid"></div>
 <script>
 const CAMS = [
@@ -278,6 +325,159 @@ window.addEventListener("load", nudgeViewport);
 
 poll();
 schedule();
+
+// ---- Lodge conditions & forecast panel ----
+// Resort report (base depth, season total, lodge temp/wind, open/closed status) is
+// server-rendered on timberlinelodge.com/conditions with no CORS headers, so it goes
+// through public read-only proxies. NWS forecast + open-meteo fallback are fetched directly.
+const RESORT_URL = "https://timberlinelodge.com/conditions/";
+const NWS_FC_URL = "https://api.weather.gov/gridpoints/PQR/142,89/forecast"; // Timberline Lodge gridpoint
+const OM_URL = "https://api.open-meteo.com/v1/forecast?latitude=45.3311&longitude=-121.7113" +
+  "&current=temperature_2m,apparent_temperature,wind_speed_10m,weather_code" +
+  "&hourly=snow_depth&timezone=America%2FLos_Angeles&forecast_days=1";
+const $id = id => document.getElementById(id);
+const condCache = {
+  get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+
+function setCondAge(ts, offlineLabel) {
+  const el = $id("condAge");
+  if (!ts) { el.textContent = offlineLabel || "no data"; el.className = "age dead"; return; }
+  const mins = Math.round((Date.now() - ts) / 60000);
+  el.textContent = mins < 2 ? "live" : mins + "m ago";
+  el.className = "age " + (mins <= 30 ? "fresh" : mins <= 120 ? "stale" : "dead");
+}
+
+async function fetchResortHtml() {
+  const enc = encodeURIComponent(RESORT_URL);
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 15000);
+  let lastErr;
+  try {
+    const j = await (await fetch(`https://api.allorigins.win/get?url=${enc}`, { signal: ctrl.signal })).json();
+    if (j.contents && j.contents.length > 500) return j.contents;
+    throw new Error("short proxy response");
+  } catch (e) { lastErr = e; } finally { clearTimeout(t); }
+  const raw = await (await fetch(`https://api.allorigins.win/raw?url=${enc}`)).text();
+  if (!raw || raw.length < 500) throw lastErr || new Error("proxy failed");
+  return raw;
+}
+
+function parseResort(html) {
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const items = {};
+  doc.querySelectorAll(".conditions__item").forEach(it => {
+    const v = it.querySelector(".conditions__item-data");
+    const l = it.querySelector(".conditions__item-label");
+    if (v && l) items[l.textContent.trim()] = v.textContent.trim();
+  });
+  let status = "";
+  const upd = doc.querySelector(".latest-updates-text-block__text p");
+  if (upd) status = upd.textContent.replace(/\s+/g, " ").trim();
+  return { items, status, ts: Date.now() };
+}
+
+function renderResort(d, cached) {
+  const it = d.items || {};
+  const find = pre => { const k = Object.keys(it).find(k => k.startsWith(pre)); return k ? it[k] : null; };
+  $id("cTemp").textContent = find("Lodge Temp") || "--";
+  let w = find("Wind") || "--";
+  const wm = w.match(/^([\d.]+)\s*([NSEW]+)$/i);
+  if (wm) w = wm[1] + " mph " + wm[2];
+  $id("cWind").textContent = "lodge wind " + w;
+  $id("cBase").textContent = find("Base Depth") || "--";
+  $id("cSeason").textContent = find("Season Total") || "--";
+  $id("c24").textContent = find("24 Hours") || "--";
+  $id("cSince").textContent = find("Since 5am") || "--";
+  $id("cBaseL").textContent = "base depth @ 6,000′";
+  const st = $id("cStatus");
+  st.textContent = d.status || "resort report unavailable";
+  st.className = "cond-status" + (/closed/i.test(d.status || "") ? " closed" : /open|lifting/i.test(d.status || "") ? " open" : "");
+  $id("condUpdated").textContent = "resort report " + (cached ? "(cached) " : "") + new Date(d.ts).toLocaleTimeString();
+  setCondAge(d.ts);
+}
+
+async function loadOpenMeteoFallback() {
+  try {
+    const j = await (await fetch(OM_URL)).json();
+    const c = j.current;
+    const f = x => Math.round(x * 9 / 5 + 32);
+    const WMO = [[0,"clear"],[1,"mainly clear"],[2,"partly cloudy"],[3,"overcast"],[45,"fog"],[48,"rime fog"],[51,"drizzle"],[53,"drizzle"],[55,"drizzle"],[56,"freezing drizzle"],[57,"freezing drizzle"],[61,"light rain"],[63,"rain"],[65,"heavy rain"],[66,"freezing rain"],[67,"freezing rain"],[71,"light snow"],[73,"snow"],[75,"heavy snow"],[77,"snow grains"],[80,"rain showers"],[81,"rain showers"],[82,"heavy showers"],[85,"snow showers"],[86,"snow showers"],[95,"thunderstorm"],[96,"thunderstorm"],[99,"thunderstorm"]];
+    let wx = ""; for (const [v, t] of WMO) if ((c.weather_code ?? 0) >= v) wx = t;
+    $id("cTemp").textContent = f(c.temperature_2m) + "°F";
+    $id("cWind").textContent = `wind ${Math.round(c.wind_speed_10m * 0.621)} mph · feels ${f(c.apparent_temperature)}°F · ${wx} (model)`;
+    const sd = (j.hourly && j.hourly.snow_depth || []).filter(v => v != null);
+    if (sd.length) {
+      $id("cBase").textContent = Math.round(sd[sd.length - 1] * 39.37) + '"';
+      $id("cBaseL").textContent = "snow depth (model)";
+    }
+    $id("cStatus").textContent = "resort report unreachable — showing open-meteo model data";
+    $id("cStatus").className = "cond-status";
+    $id("condUpdated").textContent = "model data " + new Date().toLocaleTimeString();
+    setCondAge(Date.now());
+  } catch (e) { /* leave placeholders */ }
+}
+
+async function loadResort() {
+  try {
+    const html = await fetchResortHtml();
+    const d = parseResort(html);
+    if (!Object.keys(d.items).length) throw new Error("unparsed page");
+    condCache.set("tl-cond-v1", d);
+    renderResort(d, false);
+  } catch (e) {
+    const c = condCache.get("tl-cond-v1");
+    if (c) renderResort(c, true);
+    else {
+      $id("cStatus").textContent = "resort report unreachable — see timberlinelodge.com/conditions";
+      $id("cStatus").className = "cond-status";
+      setCondAge(null, "offline");
+      loadOpenMeteoFallback();
+    }
+  }
+}
+
+function renderForecast(periods, cached) {
+  const box = $id("cFc");
+  box.innerHTML = "";
+  const head = document.createElement("div");
+  head.className = "cond-sub";
+  head.textContent = "NWS forecast — Timberline Lodge alpine" + (cached ? " · cached" : "");
+  box.appendChild(head);
+  for (const p of (periods || []).slice(0, 5)) {
+    const row = document.createElement("div");
+    row.className = "fc-row";
+    const nm = document.createElement("span"); nm.className = "nm"; nm.textContent = p.name;
+    const tp = document.createElement("span"); tp.className = "tp"; tp.textContent = p.temperature + "°" + p.temperatureUnit;
+    const wn = document.createElement("span"); wn.className = "wn"; wn.textContent = p.windSpeed + " " + p.windDirection;
+    const fx = document.createElement("span"); fx.className = "fx"; fx.textContent = p.shortForecast;
+    row.append(nm, tp, wn, fx);
+    box.appendChild(row);
+  }
+}
+
+async function loadForecast() {
+  try {
+    const j = await (await fetch(NWS_FC_URL, { headers: { Accept: "application/geo+json" } })).json();
+    const periods = j.properties.periods;
+    condCache.set("tl-fc-v1", { periods, ts: Date.now() });
+    renderForecast(periods, false);
+  } catch (e) {
+    const c = condCache.get("tl-fc-v1");
+    if (c) renderForecast(c.periods, true);
+    else $id("cFc").innerHTML = '<div class="cond-sub">forecast unavailable</div>';
+  }
+}
+
+function refreshCond() { loadResort(); loadForecast(); }
+$id("condRefresh").onclick = refreshCond;
+(function initCond() {
+  const cc = condCache.get("tl-cond-v1"); if (cc) renderResort(cc, true);
+  const fc = condCache.get("tl-fc-v1"); if (fc) renderForecast(fc.periods, true);
+  refreshCond();
+  setInterval(refreshCond, 15 * 60 * 1000);
+})();
 </script>
 </body>
 </html>
