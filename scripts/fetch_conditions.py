@@ -72,19 +72,20 @@ def main() -> int:
         **payload,
     }
 
-    # Skip the write (and thus the commit) when the data itself hasn't changed.
+    # Note: we always rewrite (fetched_at changes every run) so the page's age
+    # badge reflects job liveness, not just data changes. The workflow commits
+    # hourly; history noise is acceptable for a personal dashboard.
+    prev_unchanged = False
     if OUT.exists():
         try:
             prev = json.loads(OUT.read_text())
-            if prev.get("items") == payload["items"] and prev.get("status") == payload["status"]:
-                print("unchanged — not writing")
-                return 0
+            prev_unchanged = prev.get("items") == payload["items"] and prev.get("status") == payload["status"]
         except Exception:  # noqa: BLE001 — corrupt old file: overwrite
             pass
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
-    print(f"wrote {OUT} ({len(payload['items'])} items)")
+    print(f"wrote {OUT} ({len(payload['items'])} items, data {'unchanged' if prev_unchanged else 'CHANGED'})")
     for k, v in payload["items"].items():
         print(f"  {k}: {v}")
     return 0

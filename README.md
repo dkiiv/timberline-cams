@@ -10,7 +10,7 @@ The resort publishes still frames only — no HLS/RTSP/video endpoint exists pub
 
 Top of page, refreshed every 15 min:
 
-- **Resort report** — lodge temp/wind, base depth @ 6,000′, season total, 24h/since-5am snowfall, open/closed status. Primary source is `data/conditions.json`, scraped server-side hourly by `.github/workflows/snow-report.yml` (`scripts/fetch_conditions.py`, stdlib-only) and served same-origin from Pages — no CORS, no proxy dependency. The script skips the write when items+status are unchanged, so the repo only gets a commit when the report actually changes.
+- **Resort report** — lodge temp/wind, base depth @ 6,000′, season total, 24h/since-5am snowfall, open/closed status. Primary source is `data/conditions.json`, scraped server-side hourly by `.github/workflows/snow-report.yml` (`scripts/fetch_conditions.py`, stdlib-only) and served same-origin from Pages — no CORS, no proxy dependency. The job commits every hour even when data is unchanged, so the page's age badge reflects job liveness (expect ~24 small bot commits/day; squash if it ever bothers you).
 - **Fallbacks** — if the JSON is missing/stale/unfetchable: live scrape of `timberlinelodge.com/conditions/` via the allorigins proxy (`/get` → `/raw`, 15s timeout) → localStorage last-good → open-meteo model data (labeled "(model)").
 - **Forecast** — next 5 periods from the NWS API (`api.weather.gov/gridpoints/PQR/142,89/forecast`, CORS-friendly, fetched directly).
 
