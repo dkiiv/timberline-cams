@@ -35,4 +35,7 @@ jobs:
             exit 0
           fi
           git commit -m "chore: hourly snow report refresh ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          # rebase-safe: the LXC cron (scripts/hourly_refresh.sh) is the primary
+          # refresher now; if this ever fires too, don't clobber its commits.
+          git pull --rebase origin main
           git push
