@@ -1,14 +1,14 @@
 {
   "source": "https://timberlinelodge.com/conditions/",
-  "fetched_at": "2026-12-13T19:13:02+00:00",
+  "fetched_at": "2026-12-13T20:13:03+00:00",
   "items": {
-    "Lodge Temp": "28°",
-    "Wind (MPH)": "14W",
-    "Since 5am": "1”",
+    "Lodge Temp": "31°",
+    "Wind (MPH)": "17NW",
+    "Since 5am": "2”",
     "24 Hours": "0”",
     "72 Hours": "24”",
-    "Base Depth at 6,000'": "29”",
-    "Season Total": "48”"
+    "Base Depth at 6,000'": "30”",
+    "Season Total": "49”"
   },
   "status": "Winter is underway at Timberline!"
 }
