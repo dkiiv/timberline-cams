@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Timberline Cams — live wall + timelapse</title>
+<title>Snow wall — Timberline · Skibowl · Bachelor · Meadows</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -37,6 +37,9 @@
   .buf { font-size:11px; color:#6e7681; font-variant-numeric:tabular-nums; }
   .stage { position:relative; cursor:zoom-in; }
   img.main { display:block; width:100%; background:#000; aspect-ratio:3/2; object-fit:contain; }
+  .cam.video .stage { cursor:default; }
+  .cam.video iframe { display:block; width:100%; aspect-ratio:3/2; border:0; background:#000; }
+  .cam.video .ctl, .cam.video .strip { display:none; }
   .badge { position:absolute; left:8px; top:8px; font-size:11px; padding:2px 8px; border-radius:4px;
            background:rgba(0,0,0,.72); color:#ffd33d; display:none; }
   .badge.on { display:block; }
@@ -51,10 +54,20 @@
   .cam:fullscreen { background:#0b0d10; display:flex; flex-direction:column; }
   .cam:fullscreen .stage { flex:1; min-height:0; }
   .cam:fullscreen img.main { height:100%; width:100%; }
-  .cond { background:#11151a; border:1px solid #22282f; border-radius:10px; margin:0 0 14px; overflow:hidden; }
+  .cam:fullscreen iframe { height:100%; aspect-ratio:auto; }
+  /* conditions panel (2/3) + resort rail (1/3) */
+  .cond-row { display:flex; gap:14px; align-items:stretch; flex-wrap:wrap; margin:0 0 14px; }
+  .cond { background:#11151a; border:1px solid #22282f; border-radius:10px; overflow:hidden;
+          flex:2 1 520px; min-width:0; display:flex; flex-direction:column; }
+  #rail { flex:1 1 190px; min-width:170px; display:flex; flex-direction:column; gap:8px; }
+  .rbtn { text-align:left; font-size:13px; padding:10px 12px; line-height:1.25; }
+  .rbtn small { display:block; color:#8b949e; font-size:11px; margin-top:2px; }
+  .rbtn.active { background:#0e2233; border-color:#58a6ff; color:#fff;
+                 box-shadow:inset 3px 0 0 #58a6ff; }
+  .rbtn.active small { color:#79c0ff; }
   .cond-head { display:flex; align-items:center; gap:10px; padding:8px 12px; border-bottom:1px solid #1c2128; font-size:13px; }
   .cond-head .age { margin-left:auto; }
-  .cond-body { display:flex; flex-wrap:wrap; }
+  .cond-body { display:flex; flex-wrap:wrap; flex:1; }
   .cond-now { flex:1 1 300px; min-width:260px; padding:12px 14px; border-right:1px solid #1c2128; }
   .cond-fc { flex:2 1 420px; padding:12px 14px; }
   .cond-big { font-size:34px; font-weight:600; font-variant-numeric:tabular-nums; line-height:1.1; }
@@ -72,17 +85,24 @@
   .fc-row .wn { width:96px; flex:0 0 auto; color:#8b949e; font-size:11.5px; font-variant-numeric:tabular-nums; }
   .cond-src { padding:7px 12px; border-top:1px solid #1c2128; font-size:11px; color:#6e7681; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
   .cond-src a { color:#58a6ff; text-decoration:none; }
-  @media (max-width:640px){ .cond-now{border-right:none;border-bottom:1px solid #1c2128;} .fc-row .nm{width:74px;} .fc-row .wn{width:80px;} }
+  @media (max-width:720px){
+    #rail { flex-direction:row; }
+    .rbtn { flex:1 1 0; text-align:center; padding:8px 6px; font-size:12px; }
+    .rbtn small { display:none; }
+    .cond-now{border-right:none;border-bottom:1px solid #1c2128;}
+    .fc-row .nm{width:74px;} .fc-row .wn{width:80px;}
+  }
 </style>
 </head>
 <body>
 <header>
-  <h1><span class="dot"></span> Timberline Lodge — live wall</h1>
+  <h1><span class="dot"></span> <span id="hdName">Timberline Lodge</span> — live wall</h1>
   <label>poll
     <select id="iv">
       <option value="20000" selected>20s (native cadence)</option>
       <option value="10000">10s (aggressive)</option>
       <option value="60000">60s (gentle)</option>
+      <option value="120000">120s (resort cadence)</option>
       <option value="0">paused</option>
     </select>
   </label>
@@ -90,57 +110,120 @@
   <button id="fs">Fullscreen wall</button>
   <span class="hint" id="clock"></span>
 </header>
-<p class="hint">
-  timberlinelodge.com publishes still frames only — no HLS/RTSP/video endpoint exists publicly
-  (verified against the page source, the /snowcameras/ dir, and every cam aggregator).
-  Frames refresh server-side ~every 20s, so this wall is a ~3 fps live view. Each card also
-  buffers real frames: scrub or play them as a timelapse. Click a frame to solo-fullscreen it.
-</p>
-<section class="cond" id="condPanel">
-  <div class="cond-head">
-    <b>Lodge conditions &amp; forecast</b>
-    <span class="age" id="condAge">…</span>
-    <button id="condRefresh">refresh</button>
-  </div>
-  <div class="cond-body">
-    <div class="cond-now">
-      <div class="cond-big"><span id="cTemp">--</span></div>
-      <div class="cond-sub" id="cWind">wind --</div>
-      <div class="cond-stats">
-        <div><b id="cBase">--</b><label id="cBaseL">base depth @ 6,000′</label></div>
-        <div><b id="cSeason">--</b><label>season total</label></div>
-        <div><b id="c24">--</b><label>snow 24h</label></div>
-        <div><b id="cSince">--</b><label>snow since 5am</label></div>
-      </div>
-      <div class="cond-status" id="cStatus">loading resort report…</div>
+<p class="hint" id="resortNote"></p>
+<div class="cond-row">
+  <section class="cond" id="condPanel">
+    <div class="cond-head">
+      <b id="condTitle">Timberline Lodge conditions &amp; forecast</b>
+      <span class="age" id="condAge">…</span>
+      <button id="condRefresh">refresh</button>
     </div>
-    <div class="cond-fc" id="cFc"><div class="cond-sub">loading NWS forecast…</div></div>
-  </div>
-  <div class="cond-src">
-    <span>sources: <a href="https://timberlinelodge.com/conditions/" target="_blank" rel="noopener">timberlinelodge.com/conditions</a> (hourly GitHub job) · <a href="https://api.weather.gov" target="_blank" rel="noopener">api.weather.gov</a> (NWS) · open-meteo fallback</span>
-    <span id="condUpdated"></span>
-  </div>
-</section>
+    <div class="cond-body">
+      <div class="cond-now">
+        <div class="cond-big"><span id="cTemp">--</span></div>
+        <div class="cond-sub" id="cWind">wind --</div>
+        <div class="cond-stats" id="cStats"></div>
+        <div class="cond-status" id="cStatus">loading resort report…</div>
+      </div>
+      <div class="cond-fc" id="cFc"><div class="cond-sub">loading NWS forecast…</div></div>
+    </div>
+    <div class="cond-src">
+      <span>sources: <a id="condSrcLink" href="#" target="_blank" rel="noopener">resort report</a> (hourly job) ·
+      <a href="https://api.weather.gov" target="_blank" rel="noopener">api.weather.gov</a> (NWS) · open-meteo fallback</span>
+      <span id="condUpdated"></span>
+    </div>
+  </section>
+  <nav id="rail" aria-label="resorts">
+    <button class="rbtn" data-r="timberline">Timberline<small>lodge cams · 8</small></button>
+    <button class="rbtn" data-r="skibowl">Ski Bowl<small>live video embeds</small></button>
+    <button class="rbtn" data-r="bachelor">Mt. Bachelor<small>snapshot cams + road</small></button>
+    <button class="rbtn" data-r="meadows">Meadows<small>wetmet snapshots</small></button>
+  </nav>
+</div>
 <div class="grid" id="grid"></div>
 <script>
-const CAMS = [
-  ["Timberline Lodge",     "lodge"],
-  ["Pucci",                "pucci"],
-  ["Magic Mile",           "FloodEast"],
-  ["Jeff Flood",           "FloodSouth"],
-  ["Palmer / Silcox",      "palmerbottom"],
-  ["Cascades (Bruno's)",   "brunotop"],
-  ["Snow Stake",           "snowstake"],
-  ["Summit Pass",          "summit"],
+// ---------------------------------------------------------------- resorts
+// cams: {name, url} = pollable JPEG snapshot; {name, iframe} = provider video
+// embed (no public still endpoint → no timelapse buffering).
+const TL_BASE = "https://timberlinelodge.com/snowcameras/";
+const BA_API = "https://api.mtbachelor.com/api/v1/cams/mtn/";
+const RESORTS = [
+  {
+    id: "timberline", name: "Timberline Lodge", cadence: 20000, proxyScrape: true,
+    note: "timberlinelodge.com publishes still frames only — no HLS/RTSP/video endpoint exists publicly " +
+          "(verified against the page source, the /snowcameras/ dir, and every cam aggregator). Frames refresh " +
+          "server-side ~every 20s, so this wall is a ~3 fps live view. Each card also buffers real frames: scrub " +
+          "or play them as a timelapse. Click a frame to solo-fullscreen it.",
+    cams: [
+      ["Timberline Lodge", "lodge"], ["Pucci", "pucci"], ["Magic Mile", "FloodEast"],
+      ["Jeff Flood", "FloodSouth"], ["Palmer / Silcox", "palmerbottom"], ["Cascades (Bruno's)", "brunotop"],
+      ["Snow Stake", "snowstake"], ["Summit Pass", "summit"],
+    ].map(([name, slug]) => ({ name, url: TL_BASE + slug + ".jpg" })),
+    srcUrl: "https://timberlinelodge.com/conditions/", srcLabel: "timberlinelodge.com/conditions",
+    nws: "https://api.weather.gov/gridpoints/PQR/142,89/forecast", nwsLabel: "Timberline Lodge alpine",
+    om: "latitude=45.3311&longitude=-121.7113",
+  },
+  {
+    id: "skibowl", name: "Mt. Hood Skibowl", cadence: 0,
+    note: "Skibowl's three mountain cams are provider video embeds (Nest / Verkada) — live video with no public " +
+          "still-frame endpoint, so there is nothing to buffer into a timelapse here. Conditions come from the " +
+          "staff-updated table on skibowl.com (refreshed a few times a day, not hourly).",
+    cams: [
+      { name: "West Base Area", iframe: "https://video.nest.com/embedded/live/hjhrRMA7lc?autoplay=1" },
+      { name: "Upper Bowl", iframe: "https://vauth.command.verkada.com/__v/mt-hood-ski-bowl/embed/html/b38d0548-ebd5-4fc4-8821-d73e59dd2067/" },
+      { name: "East Base Area", iframe: "https://video.nest.com/embedded/live/npsFa2hlJU?autoplay=1" },
+    ],
+    srcUrl: "https://skibowl.com/winter-condition-and-lift-status/", srcLabel: "skibowl.com conditions",
+    nws: "https://api.weather.gov/gridpoints/PQR/141,88/forecast", nwsLabel: "Skibowl / Government Camp",
+    om: "latitude=45.302189&longitude=-121.750504",
+  },
+  {
+    id: "bachelor", name: "Mt. Bachelor", cadence: 120000,
+    note: "Bachelor's own cam API (api.mtbachelor.com) serves fresh JPEG snapshots — polled like Timberline's — " +
+          "plus the two TripCheck road cams on Century Drive. Conditions are the resort's daily hand-written snow " +
+          "report plus its on-mountain sensor table (summit sensor shown).",
+    cams: [
+      ["West Village Snow Stake", "14"], ["The Cone", "2"], ["Top of Cloudchaser Lift", "3"],
+      ["Tumalo Mtn / Pine Marten", "5"], ["Rock Bar Patio", "9"], ["Pine Marten Lodge", "11"],
+      ["Outback Lift Line", "12"], ["Nordic Center", "13"], ["Sunrise Base", "16"],
+    ].map(([name, id]) => ({ name, url: BA_API + id }))
+     .concat([
+      { name: "Century Dr Road Cam W", url: "https://tripcheck.com/RoadCams/cams/Century%20Dr%20at%20MP%2021.11%20W_pid3557.JPG" },
+      { name: "Century Dr Road Cam E", url: "https://tripcheck.com/RoadCams/cams/Century%20Dr%20at%20MP%2021.11%20E_pid3545.JPG" },
+     ]),
+    srcUrl: "https://www.mtbachelor.com/the-mountain/mountain-report/", srcLabel: "mtbachelor.com snow report",
+    nws: "https://api.weather.gov/gridpoints/PDT/23,40/forecast", nwsLabel: "Mt. Bachelor summit",
+    om: "latitude=43.9791&longitude=-121.6877",
+  },
+  {
+    id: "meadows", name: "Mt. Hood Meadows", cadence: 60000,
+    note: "Meadows' cams are wetmet.net / hdrelay snapshot feeds behind skihood.com's own webcam API, refreshing " +
+          "roughly every 10 minutes. Conditions are the resort's three elevation-zone weather feeds plus today's " +
+          "report bulletin — their API publishes no base-depth number, so none is shown.",
+    cams: [
+      { name: "Base Area", url: "https://api.wetmet.net/widgets/image/frame.php?uid=d7a6360b9dff90024f21fe07423232b5&type=image&format=image.jpg" },
+      { name: "Snowstake", url: "https://b15.hdrelay.com/camera/63cadf1f426d0a9136dc81da/snapshot" },
+      { name: "Top of Blue", url: "https://api.wetmet.net/widgets/image/frame.php?uid=333155ae61a4d64093374b5330e94425&type=image&format=image.jpg" },
+      { name: "Bottom of Vista", url: "https://api.wetmet.net/widgets/image/frame.php?uid=9998d9abcfc6daef75e09b7a553b99a1&type=image&format=image.jpg" },
+      { name: "Top of Vista", url: "https://api.wetmet.net/widgets/image/frame.php?uid=c5a90b27806182f3b7b31fc9a79d6e7e&type=image&format=image.jpg" },
+      { name: "Top of Heather", url: "https://api.wetmet.net/widgets/image/frame.php?uid=b33acd75e0ba216558a38590f4d924ae&type=image&format=image.jpg" },
+      { name: "Top of Cascade", url: "https://api.wetmet.net/widgets/image/frame.php?uid=3bd9c98d890c6890f92efcfc5c1892da&type=image&format=image.jpg" },
+      { name: "Nordic", url: "https://api.wetmet.net/widgets/image/frame.php?uid=f4768c61b78bd9f60eda01318c7d546b&type=image&format=image.jpg" },
+    ],
+    srcUrl: "https://www.skihood.com/mountain-report", srcLabel: "skihood.com weather report",
+    nws: "https://api.weather.gov/gridpoints/PQR/144,88/forecast", nwsLabel: "Mt. Hood Meadows",
+    om: "latitude=45.32889&longitude=-121.6625",
+  },
 ];
-const BASE = "https://timberlinelodge.com/snowcameras/";
 const MAX_FRAMES = 90;          // ~30 min at 20s cadence
-const state = {};
+const $id = id => document.getElementById(id);
+let current = RESORTS[0];
+let state = {};
 
 let canvasTainted = false;
 function hash(img) {
-  // Cross-origin images (e.g. when hosted on GitHub Pages) taint the canvas and
-  // getImageData throws. Detect once, then fall back to buffering every poll.
+  // Cross-origin images taint the canvas and getImageData throws. Detect once,
+  // then fall back to buffering every poll.
   if (canvasTainted) return null;
   try {
     const c = document.createElement("canvas");
@@ -164,151 +247,175 @@ function thumb(img, w = 60) {
   return c;
 }
 
-for (const [name, slug] of CAMS) {
+// ---------------------------------------------------------------- cam cards
+function jpegCard(cam, key) {
   const card = document.createElement("div");
   card.className = "cam";
   card.innerHTML = `
     <div class="bar">
-      <b>${name}</b>
+      <b>${cam.name}</b>
       <span class="right">
-        <span class="buf" id="buf-${slug}">0 frames</span>
-        <span class="age" id="age-${slug}">…</span>
-        <a class="expand" href="${BASE}${slug}.jpg" target="_blank" rel="noopener">↗</a>
+        <span class="buf" id="buf-${key}">0 frames</span>
+        <span class="age" id="age-${key}">…</span>
+        <a class="expand" href="${cam.url}" target="_blank" rel="noopener">↗</a>
       </span>
     </div>
-    <div class="stage" id="stage-${slug}">
-      <img class="main" id="img-${slug}" alt="${name}" referrerpolicy="no-referrer">
-      <span class="badge" id="badge-${slug}">timelapse</span>
+    <div class="stage" id="stage-${key}">
+      <img class="main" id="img-${key}" alt="${cam.name}" referrerpolicy="no-referrer">
+      <span class="badge" id="badge-${key}">timelapse</span>
     </div>
     <div class="ctl">
-      <button data-act="play" id="play-${slug}">▶ play</button>
+      <button data-act="play" id="play-${key}">▶ play</button>
       <button data-act="speed">1×</button>
       <button data-act="live">● live</button>
       <button data-act="save">save frame</button>
     </div>
-    <div class="strip" id="strip-${slug}"></div>`;
-  document.getElementById("grid").appendChild(card);
-
-  state[slug] = { card, frames: [], lastHash: 0, pin: null, player: null, speed: 1, fails: 0 };
-
-  card.querySelector("#stage-" + slug).onclick = () => {
+    <div class="strip" id="strip-${key}"></div>`;
+  state[key] = { card, frames: [], lastHash: 0, pin: null, player: null, speed: 1, fails: 0 };
+  card.querySelector("#stage-" + key).onclick = () => {
     if (document.fullscreenElement) document.exitFullscreen();
     else card.requestFullscreen?.();
   };
-
   card.querySelectorAll(".ctl button").forEach(btn => {
     btn.onclick = () => {
-      const s = state[slug];
+      const s = state[key];
       const act = btn.dataset.act;
       if (act === "play") {
-        if (s.player) { clearInterval(s.player); s.player = null; btn.textContent = "▶ play"; unpin(slug); return; }
+        if (s.player) { clearInterval(s.player); s.player = null; btn.textContent = "▶ play"; unpin(key); return; }
         if (s.frames.length < 2) return;
         btn.textContent = "■ stop";
         s.player = setInterval(() => {
           const i = (s.pin === null ? 0 : s.pin) + 1;
-          show(slug, i >= s.frames.length ? 0 : i);
+          showFrame(key, i >= s.frames.length ? 0 : i);
         }, 1000 / s.speed);
       } else if (act === "speed") {
         s.speed = s.speed === 1 ? 4 : s.speed === 4 ? 15 : 1;
         btn.textContent = s.speed + "×";
       } else if (act === "live") {
         clearInterval(s.player); s.player = null;
-        document.getElementById("play-" + slug).textContent = "▶ play";
-        unpin(slug);
+        $id("play-" + key).textContent = "▶ play";
+        unpin(key);
       } else if (act === "save") {
         const f = s.frames[s.pin ?? s.frames.length - 1];
         if (!f) return;
         const a = document.createElement("a");
-        a.href = f.url; a.download = `${slug}-${f.t}.jpg`; a.click();
+        a.href = f.url; a.download = `${key}-${f.t}.jpg`; a.click();
       }
     };
   });
+  card.querySelector("#strip-" + key).onclick = (e) => {
+    if (e.target.tagName !== "CANVAS") return;
+    const i = [...e.currentTarget.children].indexOf(e.target);
+    clearInterval(state[key].player); state[key].player = null;
+    $id("play-" + key).textContent = "▶ play";
+    showFrame(key, i);
+  };
+  return card;
 }
 
-function unpin(slug) {
-  const s = state[slug];
+function videoCard(cam, key) {
+  const card = document.createElement("div");
+  card.className = "cam video";
+  card.innerHTML = `
+    <div class="bar">
+      <b>${cam.name}</b>
+      <span class="right"><span class="age fresh">live video</span></span>
+    </div>
+    <div class="stage" id="stage-${key}">
+      <iframe src="${cam.iframe}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"
+              title="${cam.name} live feed"></iframe>
+    </div>`;
+  card.querySelector("#stage-" + key).onclick = () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else card.requestFullscreen?.();
+  };
+  return card;
+}
+
+function buildCards(r) {
+  // kill any timelapse players from the previous resort before discarding state
+  for (const k in state) if (state[k].player) clearInterval(state[k].player);
+  state = {};
+  const grid = $id("grid");
+  grid.innerHTML = "";
+  r.cams.forEach((cam, i) => {
+    const key = r.id + "-" + i;
+    grid.appendChild(cam.iframe ? videoCard(cam, key) : jpegCard(cam, key));
+  });
+}
+
+function unpin(key) {
+  const s = state[key];
   s.pin = null;
-  document.getElementById("badge-" + slug).classList.remove("on");
-  document.getElementById("strip-" + slug).querySelectorAll("canvas.sel")
-    .forEach(c => c.classList.remove("sel"));
+  $id("badge-" + key).classList.remove("on");
+  $id("strip-" + key).querySelectorAll("canvas.sel").forEach(c => c.classList.remove("sel"));
 }
 
-function show(slug, idx) {
-  const s = state[slug];
+function showFrame(key, idx) {
+  const s = state[key];
   const f = s.frames[idx];
   if (!f) return;
-  document.getElementById("img-" + slug).src = f.url;
+  $id("img-" + key).src = f.url;
   s.pin = idx;
-  const b = document.getElementById("badge-" + slug);
+  const b = $id("badge-" + key);
   b.textContent = "timelapse · " + new Date(f.t).toLocaleTimeString();
   b.classList.add("on");
-  const cs = document.getElementById("strip-" + slug).querySelectorAll("canvas");
-  cs.forEach((c, i) => c.classList.toggle("sel", i === idx));
+  $id("strip-" + key).querySelectorAll("canvas").forEach((c, i) => c.classList.toggle("sel", i === idx));
 }
 
 function poll() {
   const t = Date.now();
-  for (const [, slug] of CAMS) {
-    const img = document.getElementById("img-" + slug);
-    const s = state[slug];
+  current.cams.forEach((cam, i) => {
+    if (!cam.url) return;
+    const key = current.id + "-" + i;
+    const s = state[key];
+    if (!s) return;
     const probe = new Image();
     probe.referrerPolicy = "no-referrer";
+    const bust = cam.url + (cam.url.includes("?") ? "&" : "?") + "_=" + t;
     probe.onload = () => {
       s.fails = 0;
-      let h = 0;
-      h = hash(probe);
+      const h = hash(probe);
       const changed = (h === null) || (h !== s.lastHash);
       if (h !== null) s.lastHash = h;
       if (changed) {
-        s.frames.push({ url: probe.src, t });
+        s.frames.push({ url: bust, t });
         if (s.frames.length > MAX_FRAMES) s.frames.shift();
-        const strip = document.getElementById("strip-" + slug);
+        const strip = $id("strip-" + key);
         strip.appendChild(thumb(probe));
         while (strip.children.length > MAX_FRAMES) strip.removeChild(strip.firstChild);
-        document.getElementById("buf-" + slug).textContent = s.frames.length + " frames";
+        $id("buf-" + key).textContent = s.frames.length + " frames";
         strip.scrollLeft = strip.width;
-        if (s.pin === null) img.src = probe.src;
-        const age = document.getElementById("age-" + slug);
+        if (s.pin === null) $id("img-" + key).src = probe.src;
+        const age = $id("age-" + key);
         age.textContent = canvasTainted ? "frame" : "new frame"; age.className = "age fresh";
         setTimeout(() => { if (/frame/.test(age.textContent)) age.textContent = "live"; }, 4000);
       } else if (s.pin === null) {
-        document.getElementById("age-" + slug).textContent = "no change";
-        document.getElementById("age-" + slug).className = "age";
+        $id("age-" + key).textContent = "no change";
+        $id("age-" + key).className = "age";
       }
     };
     probe.onerror = () => {
       s.fails++;
-      const a = document.getElementById("age-" + slug);
+      const a = $id("age-" + key);
       a.textContent = "fetch err ×" + s.fails; a.className = "age dead";
     };
-    probe.src = `${BASE}${slug}.jpg?_=${t}`;
-  }
+    probe.src = bust;
+  });
 }
 
-document.getElementById("strip-" + "lodge"); // no-op guard
-for (const [, slug] of CAMS) {
-  document.getElementById("strip-" + slug).onclick = (e) => {
-    if (e.target.tagName !== "CANVAS") return;
-    const i = [...e.currentTarget.children].indexOf(e.target);
-    clearInterval(state[slug].player); state[slug].player = null;
-    document.getElementById("play-" + slug).textContent = "▶ play";
-    show(slug, i);
-  };
-}
-
-const clock = () => document.getElementById("clock").textContent =
-  new Date().toLocaleTimeString() + " local";
+const clock = () => $id("clock").textContent = new Date().toLocaleTimeString() + " local";
 clock(); setInterval(clock, 1000);
 
 let timer = null;
 function schedule() {
   clearInterval(timer);
-  const ms = +document.getElementById("iv").value;
-  if (ms > 0) timer = setInterval(poll, ms);
+  const ms = +$id("iv").value;
+  if (ms > 0 && current.cams.some(c => c.url)) timer = setInterval(poll, ms);
 }
-document.getElementById("iv").onchange = schedule;
-document.getElementById("now").onclick = poll;
-document.getElementById("fs").onclick = () => document.documentElement.requestFullscreen?.();
+$id("iv").onchange = schedule;
+$id("now").onclick = poll;
+$id("fs").onclick = () => document.documentElement.requestFullscreen?.();
 
 // iOS standalone (home-screen) apps boot with a stale layout viewport and stay
 // zoomed/misaligned until WebKit is forced to recompute. Rewriting the viewport
@@ -323,39 +430,63 @@ function nudgeViewport() {
 window.addEventListener("pageshow", nudgeViewport);
 window.addEventListener("load", nudgeViewport);
 
-poll();
-schedule();
-
-// ---- Lodge conditions & forecast panel ----
-// Resort report (base depth, season total, lodge temp/wind, open/closed status) is
-// server-rendered on timberlinelodge.com/conditions with no CORS headers. Primary
-// path: data/conditions.json, scraped server-side hourly by .github/workflows/snow-report.yml
-// and served same-origin from Pages (no CORS, no proxy dependency). Fallback chain:
-// live proxy scrape -> localStorage last-good -> open-meteo model data (labeled).
-// NWS forecast is fetched directly (api.weather.gov is CORS-friendly).
-const RESORT_URL = "https://timberlinelodge.com/conditions/";
+// ---------------------------------------------------- conditions & forecast
+// Resort numbers are scraped server-side hourly into data/conditions.json
+// (LXC cron + GitHub Action backup) and served same-origin from Pages. Fallback
+// chain per resort: hourly JSON -> (timberline only) live proxy scrape ->
+// localStorage last-good -> open-meteo model data (labeled). NWS forecast is
+// fetched directly from the browser (api.weather.gov is CORS-friendly).
 const CONDITIONS_JSON = "data/conditions.json";
-const NWS_FC_URL = "https://api.weather.gov/gridpoints/PQR/142,89/forecast"; // Timberline Lodge gridpoint
-const OM_URL = "https://api.open-meteo.com/v1/forecast?latitude=45.3311&longitude=-121.7113" +
-  "&current=temperature_2m,apparent_temperature,wind_speed_10m,weather_code" +
-  "&hourly=snow_depth&timezone=America%2FLos_Angeles&forecast_days=1";
-const $id = id => document.getElementById(id);
 const condCache = {
   get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
+let condDoc = null;
+
+function windHph(raw) {
+  const m = /^([\d.]+)\s*([NSEW]+)$/i.exec(raw || "");
+  return m ? m[1] + " mph " + m[2] : (raw || "");
+}
 
 function setCondAge(ts, offlineLabel) {
   const el = $id("condAge");
   if (!ts) { el.textContent = offlineLabel || "no data"; el.className = "age dead"; return; }
   const mins = Math.round((Date.now() - ts) / 60000);
   el.textContent = mins < 2 ? "live" : mins + "m ago";
-  // hourly action cadence: fresh <= ~1.7h, stale <= 6h
+  // hourly job cadence: fresh <= ~1.7h, stale <= 6h
   el.className = "age " + (mins <= 100 ? "fresh" : mins <= 360 ? "stale" : "dead");
 }
 
+async function loadCondDoc() {
+  if (condDoc) return condDoc;
+  const r = await fetch(`${CONDITIONS_JSON}?t=${Date.now()}`, { cache: "no-store" });
+  if (!r.ok) throw new Error("http " + r.status);
+  condDoc = await r.json();
+  if (!condDoc.resorts) throw new Error("legacy shape");
+  return condDoc;
+}
+
+function renderCond(d, note) {
+  $id("cTemp").textContent = d.temp || "--";
+  $id("cWind").textContent = (d.wind_label ? d.wind_label + " " : "") + (d.wind || "--");
+  const box = $id("cStats");
+  box.innerHTML = "";
+  for (const [lab, val] of (d.stats || [])) {
+    const cell = document.createElement("div");
+    const b = document.createElement("b"); b.textContent = val;
+    const l = document.createElement("label"); l.textContent = lab;
+    cell.append(b, l);
+    box.appendChild(cell);
+  }
+  const st = $id("cStatus");
+  st.textContent = d.status || "resort report unavailable";
+  st.className = "cond-status" + (/closed/i.test(d.status || "") ? " closed" : /open|lifting/i.test(d.status || "") ? " open" : "");
+  $id("condUpdated").textContent = "resort report " + (note || "") + " · " + new Date(d.ts || Date.now()).toLocaleTimeString();
+  setCondAge(d.ts);
+}
+
 async function fetchResortHtml() {
-  const enc = encodeURIComponent(RESORT_URL);
+  const enc = encodeURIComponent(current.srcUrl);
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 15000);
   let lastErr;
@@ -369,7 +500,17 @@ async function fetchResortHtml() {
   return raw;
 }
 
-function parseResort(html) {
+// mirrors scripts/fetch_conditions.py's timberline normalization, for the
+// live-proxy fallback path only
+function normalizeTimberline(items, status) {
+  const it = { ...items };
+  const temp = it["Lodge Temp"] || ""; delete it["Lodge Temp"];
+  const wind = it["Wind (MPH)"] || ""; delete it["Wind (MPH)"];
+  return { temp, temp_label: "lodge temp", wind: windHph(wind), wind_label: "lodge wind",
+           stats: Object.entries(it), status, ts: Date.now() };
+}
+
+function parseTimberline(html) {
   const doc = new DOMParser().parseFromString(html, "text/html");
   const items = {};
   doc.querySelectorAll(".conditions__item").forEach(it => {
@@ -380,32 +521,14 @@ function parseResort(html) {
   let status = "";
   const upd = doc.querySelector(".latest-updates-text-block__text p");
   if (upd) status = upd.textContent.replace(/\s+/g, " ").trim();
-  return { items, status, ts: Date.now() };
-}
-
-function renderResort(d, note) {
-  const it = d.items || {};
-  const find = pre => { const k = Object.keys(it).find(k => k.startsWith(pre)); return k ? it[k] : null; };
-  $id("cTemp").textContent = find("Lodge Temp") || "--";
-  let w = find("Wind") || "--";
-  const wm = w.match(/^([\d.]+)\s*([NSEW]+)$/i);
-  if (wm) w = wm[1] + " mph " + wm[2];
-  $id("cWind").textContent = "lodge wind " + w;
-  $id("cBase").textContent = find("Base Depth") || "--";
-  $id("cSeason").textContent = find("Season Total") || "--";
-  $id("c24").textContent = find("24 Hours") || "--";
-  $id("cSince").textContent = find("Since 5am") || "--";
-  $id("cBaseL").textContent = "base depth @ 6,000′";
-  const st = $id("cStatus");
-  st.textContent = d.status || "resort report unavailable";
-  st.className = "cond-status" + (/closed/i.test(d.status || "") ? " closed" : /open|lifting/i.test(d.status || "") ? " open" : "");
-  $id("condUpdated").textContent = "resort report " + (note || "") + " · " + new Date(d.ts).toLocaleTimeString();
-  setCondAge(d.ts);
+  return { items, status };
 }
 
 async function loadOpenMeteoFallback() {
   try {
-    const j = await (await fetch(OM_URL)).json();
+    const j = await (await fetch(`https://api.open-meteo.com/v1/forecast?${current.om}` +
+      "&current=temperature_2m,apparent_temperature,wind_speed_10m,weather_code" +
+      "&hourly=snow_depth&timezone=America%2FLos_Angeles&forecast_days=1")).json();
     const c = j.current;
     const f = x => Math.round(x * 9 / 5 + 32);
     const WMO = [[0,"clear"],[1,"mainly clear"],[2,"partly cloudy"],[3,"overcast"],[45,"fog"],[48,"rime fog"],[51,"drizzle"],[53,"drizzle"],[55,"drizzle"],[56,"freezing drizzle"],[57,"freezing drizzle"],[61,"light rain"],[63,"rain"],[65,"heavy rain"],[66,"freezing rain"],[67,"freezing rain"],[71,"light snow"],[73,"snow"],[75,"heavy snow"],[77,"snow grains"],[80,"rain showers"],[81,"rain showers"],[82,"heavy showers"],[85,"snow showers"],[86,"snow showers"],[95,"thunderstorm"],[96,"thunderstorm"],[99,"thunderstorm"]];
@@ -414,8 +537,7 @@ async function loadOpenMeteoFallback() {
     $id("cWind").textContent = `wind ${Math.round(c.wind_speed_10m * 0.621)} mph · feels ${f(c.apparent_temperature)}°F · ${wx} (model)`;
     const sd = (j.hourly && j.hourly.snow_depth || []).filter(v => v != null);
     if (sd.length) {
-      $id("cBase").textContent = Math.round(sd[sd.length - 1] * 39.37) + '"';
-      $id("cBaseL").textContent = "snow depth (model)";
+      $id("cStats").innerHTML = `<div><b>${Math.round(sd[sd.length - 1] * 39.37)}"</b><label>snow depth (model)</label></div>`;
     }
     $id("cStatus").textContent = "resort report unreachable — showing open-meteo model data";
     $id("cStatus").className = "cond-status";
@@ -424,39 +546,39 @@ async function loadOpenMeteoFallback() {
   } catch (e) { /* leave placeholders */ }
 }
 
-async function loadConditionsJson() {
-  const r = await fetch(`${CONDITIONS_JSON}?t=${Date.now()}`, { cache: "no-store" });
-  if (!r.ok) throw new Error("http " + r.status);
-  const j = await r.json();
-  if (!j || !j.items || !Object.keys(j.items).length) throw new Error("empty payload");
-  let ts = j.fetched_at ? Date.parse(j.fetched_at) : NaN;
-  if (isNaN(ts)) ts = Date.now();
-  return { items: j.items, status: j.status || "", ts };
-}
-
 async function loadResort() {
+  const rid = current.id;
+  const ck = "sc-cond-" + rid, fk = "sc-fc-" + rid;
+  $id("cStatus").textContent = "loading resort report…";
+  $id("cStatus").className = "cond-status";
   try {
-    const d = await loadConditionsJson();   // primary: hourly-committed same-origin JSON
-    condCache.set("tl-cond-v1", d);
-    renderResort(d, "· hourly job");
+    const doc = await loadCondDoc();
+    const d = doc.resorts[rid];
+    if (!d || !(d.temp || d.stats || d.status)) throw new Error("empty payload");
+    let ts = d.fetched_at ? Date.parse(d.fetched_at) : NaN;
+    if (isNaN(ts)) ts = Date.now();
+    const entry = { ...d, ts, note: d.stale ? "· last-good (stale)" : "· hourly job" };
+    condCache.set(ck, entry);
+    renderCond(entry, entry.note);
     return;
-  } catch (e) { /* fall through to live proxy scrape */ }
-  try {
-    const html = await fetchResortHtml();   // fallback: live scrape via public proxy
-    const d = parseResort(html);
-    if (!Object.keys(d.items).length) throw new Error("unparsed page");
-    condCache.set("tl-cond-v1", d);
-    renderResort(d, "· live proxy");
-  } catch (e) {
-    const c = condCache.get("tl-cond-v1");
-    if (c) renderResort(c, "(cached)");
-    else {
-      $id("cStatus").textContent = "resort report unreachable — see timberlinelodge.com/conditions";
-      $id("cStatus").className = "cond-status";
-      setCondAge(null, "offline");
-      loadOpenMeteoFallback();
-    }
+  } catch (e) { /* fall through */ }
+  if (current.proxyScrape) {
+    try {
+      const html = await fetchResortHtml();
+      const p = parseTimberline(html);
+      if (!Object.keys(p.items).length) throw new Error("unparsed page");
+      const d = normalizeTimberline(p.items, p.status);
+      condCache.set(ck, d);
+      renderCond(d, "· live proxy");
+      return;
+    } catch (e) { /* fall through */ }
   }
+  const c = condCache.get(ck);
+  if (c) { renderCond(c, "(cached)"); return; }
+  $id("cStatus").textContent = "resort report unreachable — see " + current.srcLabel;
+  $id("cStatus").className = "cond-status";
+  setCondAge(null, "offline");
+  loadOpenMeteoFallback();
 }
 
 function renderForecast(periods, cached) {
@@ -464,7 +586,7 @@ function renderForecast(periods, cached) {
   box.innerHTML = "";
   const head = document.createElement("div");
   head.className = "cond-sub";
-  head.textContent = "NWS forecast — Timberline Lodge alpine" + (cached ? " · cached" : "");
+  head.textContent = "NWS forecast — " + current.nwsLabel + (cached ? " · cached" : "");
   box.appendChild(head);
   for (const p of (periods || []).slice(0, 5)) {
     const row = document.createElement("div");
@@ -472,20 +594,21 @@ function renderForecast(periods, cached) {
     const nm = document.createElement("span"); nm.className = "nm"; nm.textContent = p.name;
     const tp = document.createElement("span"); tp.className = "tp"; tp.textContent = p.temperature + "°" + p.temperatureUnit;
     const wn = document.createElement("span"); wn.className = "wn"; wn.textContent = p.windSpeed + " " + p.windDirection;
-    const fx = document.createElement("span"); fx.className = "fx"; fx.textContent = p.shortForecast;
+    const fx = document.createElement("span"); fx.textContent = p.shortForecast;
     row.append(nm, tp, wn, fx);
     box.appendChild(row);
   }
 }
 
 async function loadForecast() {
+  const fk = "sc-fc-" + current.id;
   try {
-    const j = await (await fetch(NWS_FC_URL, { headers: { Accept: "application/geo+json" } })).json();
+    const j = await (await fetch(current.nws, { headers: { Accept: "application/geo+json" } })).json();
     const periods = j.properties.periods;
-    condCache.set("tl-fc-v1", { periods, ts: Date.now() });
+    condCache.set(fk, { periods, ts: Date.now() });
     renderForecast(periods, false);
   } catch (e) {
-    const c = condCache.get("tl-fc-v1");
+    const c = condCache.get(fk);
     if (c) renderForecast(c.periods, true);
     else $id("cFc").innerHTML = '<div class="cond-sub">forecast unavailable</div>';
   }
@@ -493,12 +616,30 @@ async function loadForecast() {
 
 function refreshCond() { loadResort(); loadForecast(); }
 $id("condRefresh").onclick = refreshCond;
-(function initCond() {
-  const cc = condCache.get("tl-cond-v1"); if (cc) renderResort(cc, "(cached)");
-  const fc = condCache.get("tl-fc-v1"); if (fc) renderForecast(fc.periods, true);
+
+// ------------------------------------------------------------------ routing
+function show(id) {
+  current = RESORTS.find(r => r.id === id) || RESORTS[0];
+  document.querySelectorAll("#rail .rbtn").forEach(b =>
+    b.classList.toggle("active", b.dataset.r === current.id));
+  $id("hdName").textContent = current.name;
+  $id("condTitle").textContent = current.name + " conditions & forecast";
+  $id("resortNote").textContent = current.note;
+  const link = $id("condSrcLink");
+  link.href = current.srcUrl; link.textContent = current.srcLabel;
+  buildCards(current);
+  if (current.cadence && [...$id("iv").options].some(o => o.value == current.cadence))
+    $id("iv").value = String(current.cadence);
+  schedule();
+  poll();
   refreshCond();
-  setInterval(refreshCond, 15 * 60 * 1000);
-})();
+  if (location.hash !== "#" + current.id) history.replaceState(null, "", "#" + current.id);
+}
+document.querySelectorAll("#rail .rbtn").forEach(b => { b.onclick = () => show(b.dataset.r); });
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+show(location.hash.slice(1) || "timberline");
+setInterval(refreshCond, 15 * 60 * 1000);
 </script>
 </body>
 </html>

@@ -1,14 +1,121 @@
 {
-  "source": "https://timberlinelodge.com/conditions/",
-  "fetched_at": "2026-12-14T20:13:02+00:00",
-  "items": {
-    "Lodge Temp": "35°",
-    "Wind (MPH)": "15NW",
-    "Since 5am": "0”",
-    "24 Hours": "3”",
-    "72 Hours": "7”",
-    "Base Depth at 6,000'": "28”",
-    "Season Total": "52”"
-  },
-  "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow."
+  "generated_at": "2026-12-14T21:01:05+00:00",
+  "resorts": {
+    "timberline": {
+      "source": "https://timberlinelodge.com/conditions/",
+      "temp": "35°",
+      "temp_label": "lodge temp",
+      "wind": "15 mph NW",
+      "wind_label": "lodge wind",
+      "stats": [
+        [
+          "Since 5am",
+          "0”"
+        ],
+        [
+          "24 Hours",
+          "3”"
+        ],
+        [
+          "72 Hours",
+          "7”"
+        ],
+        [
+          "Base Depth at 6,000'",
+          "28”"
+        ],
+        [
+          "Season Total",
+          "52”"
+        ]
+      ],
+      "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
+      "fetched_at": "2026-12-14T21:01:05+00:00"
+    },
+    "skibowl": {
+      "source": "https://skibowl.com/winter-condition-and-lift-status/",
+      "temp": "36°",
+      "temp_label": "resort report",
+      "wind": "3 mph",
+      "wind_label": "wind",
+      "stats": [
+        [
+          "Snow Depth",
+          "17″"
+        ],
+        [
+          "24h snow",
+          "0″"
+        ],
+        [
+          "48h snow",
+          "0″"
+        ],
+        [
+          "Year to Date",
+          "17″"
+        ],
+        [
+          "Lifts",
+          "0 open / 8 closed"
+        ]
+      ],
+      "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
+      "fetched_at": "2026-12-14T21:01:05+00:00"
+    },
+    "bachelor": {
+      "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
+      "temp": "30°F",
+      "temp_label": "summit sensor",
+      "wind": "47–65 mph NW",
+      "wind_label": "summit sensor",
+      "stats": [
+        [
+          "Base Depth",
+          "22″"
+        ],
+        [
+          "24h snow",
+          "3″"
+        ],
+        [
+          "48h snow",
+          "3″"
+        ],
+        [
+          "72h snow",
+          "6″"
+        ],
+        [
+          "Season Total",
+          "18″"
+        ]
+      ],
+      "status": "Monday, December 14th 7:30 a.m. Good morning and welcome to the full start of the 26/27 ski season! We are now officially open for passholders and the public alike, and are excited to get season underway in earnest. Our daily ascent started with a slow slog through a soupy layer of fog that burned off at around 5500' t",
+      "fetched_at": "2026-12-14T21:01:05+00:00"
+    },
+    "meadows": {
+      "source": "https://www.skihood.com/api/weather/report",
+      "temp": "33°F",
+      "temp_label": "summit · Top of Cascade Express",
+      "wind": "41 mph SW",
+      "wind_label": "summit wind",
+      "stats": [
+        [
+          "Base",
+          "36°F · wind 4 mph S"
+        ],
+        [
+          "Mid",
+          "36°F · wind 34 mph W"
+        ],
+        [
+          "Summit",
+          "33°F · wind 41 mph SW"
+        ]
+      ],
+      "status": "Welcome to the first Monday of the 2026-27 season! A few misty/light rain showers this morning, turning partly cloudy with some sun breaks ahead of the next storm system expected later in the day. Gusty west winds turn more out of the Southwest later in the day. We are open from 9 AM to 4 PM. Come on up!",
+      "fetched_at": "2026-12-14T21:01:05+00:00"
+    }
+  }
 }
