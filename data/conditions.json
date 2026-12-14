@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:01:05+00:00",
+  "generated_at": "2026-12-14T21:04:01+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-14T21:01:05+00:00"
+      "fetched_at": "2026-12-14T21:04:01+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,7 +61,7 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-14T21:01:05+00:00"
+      "fetched_at": "2026-12-14T21:04:01+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
@@ -92,7 +92,7 @@
         ]
       ],
       "status": "Monday, December 14th 7:30 a.m. Good morning and welcome to the full start of the 26/27 ski season! We are now officially open for passholders and the public alike, and are excited to get season underway in earnest. Our daily ascent started with a slow slog through a soupy layer of fog that burned off at around 5500' t",
-      "fetched_at": "2026-12-14T21:01:05+00:00"
+      "fetched_at": "2026-12-14T21:04:01+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -115,7 +115,7 @@
         ]
       ],
       "status": "Welcome to the first Monday of the 2026-27 season! A few misty/light rain showers this morning, turning partly cloudy with some sun breaks ahead of the next storm system expected later in the day. Gusty west winds turn more out of the Southwest later in the day. We are open from 9 AM to 4 PM. Come on up!",
-      "fetched_at": "2026-12-14T21:01:05+00:00"
+      "fetched_at": "2026-12-14T21:04:01+00:00"
     }
   }
 }
