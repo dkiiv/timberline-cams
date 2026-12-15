@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:13:02+00:00",
+  "generated_at": "2026-12-15T12:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-15T11:13:02+00:00"
+      "fetched_at": "2026-12-15T12:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,13 +61,13 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-15T11:13:02+00:00"
+      "fetched_at": "2026-12-15T12:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "17°F",
+      "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "10–21 mph S",
+      "wind": "16–28 mph SW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -92,30 +92,30 @@
         ]
       ],
       "status": "Monday, December 14th 7:30 a.m. Good morning and welcome to the full start of the 26/27 ski season! We are now officially open for passholders and the public alike, and are excited to get season underway in earnest. Our daily ascent started with a slow slog through a soupy layer of fog that burned off at around 5500' t",
-      "fetched_at": "2026-12-15T11:13:02+00:00"
+      "fetched_at": "2026-12-15T12:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "19°F",
+      "temp": "18°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "28°F · wind 27 mph W"
+          "27°F · wind 27 mph W"
         ],
         [
           "Mid",
-          "21°F · wind 35 mph W"
+          "20°F · wind 31 mph W"
         ],
         [
           "Summit",
-          "19°F · wind 0 mph"
+          "18°F · wind 0 mph"
         ]
       ],
       "status": "Thanks for joining us on the mountain for the first Monday of the season! Join us tomorrow (12/15) for what is looking like a snowy Provide to Ride event. We will be open from 9 AM to 4 PM. Come on up!",
-      "fetched_at": "2026-12-15T11:13:02+00:00"
+      "fetched_at": "2026-12-15T12:13:02+00:00"
     }
   }
 }
