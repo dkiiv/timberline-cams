@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:36:57+00:00",
+  "generated_at": "2026-12-15T09:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-15T08:36:57+00:00"
+      "fetched_at": "2026-12-15T09:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,7 +61,7 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-15T08:36:57+00:00"
+      "fetched_at": "2026-12-15T09:13:03+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
@@ -92,7 +92,7 @@
         ]
       ],
       "status": "Monday, December 14th 7:30 a.m. Good morning and welcome to the full start of the 26/27 ski season! We are now officially open for passholders and the public alike, and are excited to get season underway in earnest. Our daily ascent started with a slow slog through a soupy layer of fog that burned off at around 5500' t",
-      "fetched_at": "2026-12-15T08:36:57+00:00"
+      "fetched_at": "2026-12-15T09:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -103,7 +103,7 @@
       "stats": [
         [
           "Base",
-          "34°F · wind 27 mph W"
+          "32°F · wind 27 mph W"
         ],
         [
           "Mid",
@@ -115,7 +115,7 @@
         ]
       ],
       "status": "Thanks for joining us on the mountain for the first Monday of the season! Join us tomorrow (12/15) for what is looking like a snowy Provide to Ride event. We will be open from 9 AM to 4 PM. Come on up!",
-      "fetched_at": "2026-12-15T08:36:57+00:00"
+      "fetched_at": "2026-12-15T09:13:03+00:00"
     }
   }
 }
