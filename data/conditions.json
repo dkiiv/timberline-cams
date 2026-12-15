@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:13:02+00:00",
+  "generated_at": "2026-12-15T15:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-15T14:13:02+00:00"
+      "fetched_at": "2026-12-15T15:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,38 +61,38 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-15T14:13:02+00:00"
+      "fetched_at": "2026-12-15T15:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "19–32 mph S",
+      "wind": "21–32 mph SW",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "22″"
+          "25″"
         ],
         [
           "24h snow",
-          "3″"
+          "5″"
         ],
         [
           "48h snow",
-          "3″"
+          "8″"
         ],
         [
           "72h snow",
-          "6″"
+          "8″"
         ],
         [
           "Season Total",
-          "18″"
+          "54″"
         ]
       ],
-      "status": "Monday, December 14th 7:30 a.m. Good morning and welcome to the full start of the 26/27 ski season! We are now officially open for passholders and the public alike, and are excited to get season underway in earnest. Our daily ascent started with a slow slog through a soupy layer of fog that burned off at around 5500' t",
-      "fetched_at": "2026-12-15T14:13:02+00:00"
+      "status": "7:00 Update: Powder alert! We received 5\" of fresh snowfall overnight! We are experiencing strong winds, which could impact lift operations this morning. We will post updates as we get info from our ops teams. The temps are forecast to stay in the 20's throughout the day with cloud coverage and wind tapering into the a",
+      "fetched_at": "2026-12-15T15:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -107,7 +107,7 @@
         ],
         [
           "Mid",
-          "19°F · wind 30 mph W"
+          "19°F · wind 31 mph W"
         ],
         [
           "Summit",
@@ -115,7 +115,7 @@
         ]
       ],
       "status": "Thanks for joining us on the mountain for the first Tuesday of the season! Today we're hosting a snowy Provide to Ride event, with some high winds to help keep your tracks covered. Bring 24 cans of food or two hams and we'll spot you a ticket, or purchase a special $59 ticket to support FISH. We will be open from 9 AM ",
-      "fetched_at": "2026-12-15T14:13:02+00:00"
+      "fetched_at": "2026-12-15T15:13:02+00:00"
     }
   }
 }
