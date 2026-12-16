@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:13:03+00:00",
+  "generated_at": "2026-12-16T04:17:24+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-16T04:13:03+00:00"
+      "fetched_at": "2026-12-16T04:17:24+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,7 +61,7 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-16T04:13:03+00:00"
+      "fetched_at": "2026-12-16T04:17:24+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
@@ -92,7 +92,7 @@
         ]
       ],
       "status": "Tuesday, December 15th 7:30 a.m. It's another fine start to the morning at the Mt. Bachelor Nordic Center! It's currently 22 at West Village rising to just above freezing today, with cloudy skies lingering just a little longer before they let go. And props to Ullr for giving said clouds a nice squeeze overnight. We man",
-      "fetched_at": "2026-12-16T04:13:03+00:00"
+      "fetched_at": "2026-12-16T04:17:24+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -115,7 +115,7 @@
         ]
       ],
       "status": "Thank you for joining us for what was an absolutely incredible Provide to Ride event today! Y'all are amazing and FISH Food Bank is stoked with all the donations you brought. Join us tomorrow (12/16) for the first Wednesday of the season, which looks like another great day of sunbreaks and some snow. We will be open fr",
-      "fetched_at": "2026-12-16T04:13:03+00:00"
+      "fetched_at": "2026-12-16T04:17:24+00:00"
     }
   }
 }
