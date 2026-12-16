@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T14:13:02+00:00",
+  "generated_at": "2026-12-16T15:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "23°",
+      "temp": "31°",
       "temp_label": "lodge temp",
-      "wind": "13 mph NW",
+      "wind": "3 mph NW",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "2”"
+          "0”"
         ],
         [
           "24 Hours",
-          "7”"
+          "2”"
         ],
         [
           "72 Hours",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-16T14:13:02+00:00"
+      "fetched_at": "2026-12-16T15:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,61 +61,61 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-16T14:13:02+00:00"
+      "fetched_at": "2026-12-16T15:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "17°F",
+      "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "42–64 mph W",
+      "wind": "43–66 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "25″"
+          "23″"
         ],
         [
           "24h snow",
-          "5″"
+          "1″"
         ],
         [
           "48h snow",
-          "8″"
+          "6″"
         ],
         [
           "72h snow",
-          "8″"
+          "9″"
         ],
         [
           "Season Total",
-          "23″"
+          "55″"
         ]
       ],
-      "status": "Tuesday, December 15th 7:30 a.m. It's another fine start to the morning at the Mt. Bachelor Nordic Center! It's currently 22 at West Village rising to just above freezing today, with cloudy skies lingering just a little longer before they let go. And props to Ullr for giving said clouds a nice squeeze overnight. We man",
-      "fetched_at": "2026-12-16T14:13:02+00:00"
+      "status": "7:00 Update: Good morning, Mt. Bachelor! We are looking to start the day partly cloudy, and temps in the 30's all day. Winds will likely be ramping up in the afternoon with a storm expected around 3 PM that should bring 2-3\" of snow! We will post updates as the next storm moves in. The Cone Uphill Route and Common Corr",
+      "fetched_at": "2026-12-16T15:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "32°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "22 mph S",
+      "wind": "25 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "25°F · wind 2 mph SW"
+          "25°F · wind 1 mph E"
         ],
         [
           "Mid",
-          "36°F · wind 15 mph SW"
+          "35°F · wind 15 mph SW"
         ],
         [
           "Summit",
-          "32°F · wind 22 mph S"
+          "32°F · wind 25 mph S"
         ]
       ],
       "status": "Welcome to the first Wednesday of the season at Your Mountain Home! With snowflakes in the forecast for this afternoon, and light winds on the slopes this morning, our sights are set on opening day for the Mount Hood Express lift. We are open from 9 AM to 4 PM today so you can snag your share of stoke!",
-      "fetched_at": "2026-12-16T14:13:02+00:00"
+      "fetched_at": "2026-12-16T15:13:02+00:00"
     }
   }
 }
