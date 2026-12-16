@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:56:25+00:00",
+  "generated_at": "2026-12-16T16:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-16T15:56:25+00:00"
+      "fetched_at": "2026-12-16T16:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,13 +61,13 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-16T15:56:25+00:00"
+      "fetched_at": "2026-12-16T16:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "43–66 mph W",
+      "wind": "48–66 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -92,7 +92,7 @@
         ]
       ],
       "status": "Wednesday, December 16th. 7:30am. Good morning, Nordies! This happy hump day kicks off the second half of the week with a lovely, partly cloudy sky and moderate morning air temperature of 39°F with barely an increase. A light breeze and several inches of those fabulous flakes start to move in later in the afternoon. Th",
-      "fetched_at": "2026-12-16T15:56:25+00:00"
+      "fetched_at": "2026-12-16T16:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -115,7 +115,7 @@
         ]
       ],
       "status": "Welcome to the first Wednesday of the season at Your Mountain Home! With snowflakes in the forecast for this afternoon, and light winds on the slopes this morning, our sights are set on opening day for the Mount Hood Express lift. We are open from 9 AM to 4 PM today so you can snag your share of stoke!",
-      "fetched_at": "2026-12-16T15:56:25+00:00"
+      "fetched_at": "2026-12-16T16:13:02+00:00"
     }
   }
 }
