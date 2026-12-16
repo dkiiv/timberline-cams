@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:13:03+00:00",
+  "generated_at": "2026-12-16T14:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-16T13:13:03+00:00"
+      "fetched_at": "2026-12-16T14:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,13 +61,13 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-16T13:13:03+00:00"
+      "fetched_at": "2026-12-16T14:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "17°F",
       "temp_label": "summit sensor",
-      "wind": "36–59 mph W",
+      "wind": "42–64 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -92,30 +92,30 @@
         ]
       ],
       "status": "Tuesday, December 15th 7:30 a.m. It's another fine start to the morning at the Mt. Bachelor Nordic Center! It's currently 22 at West Village rising to just above freezing today, with cloudy skies lingering just a little longer before they let go. And props to Ullr for giving said clouds a nice squeeze overnight. We man",
-      "fetched_at": "2026-12-16T13:13:03+00:00"
+      "fetched_at": "2026-12-16T14:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "32°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "19 mph S",
+      "wind": "22 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "21°F · wind 2 mph W"
+          "25°F · wind 2 mph SW"
         ],
         [
           "Mid",
-          "36°F · wind 13 mph SW"
+          "36°F · wind 15 mph SW"
         ],
         [
           "Summit",
-          "32°F · wind 19 mph S"
+          "32°F · wind 22 mph S"
         ]
       ],
-      "status": "Thank you for joining us for what was an absolutely incredible Provide to Ride event today! Y'all are amazing and FISH Food Bank is stoked with all the donations you brought. Join us tomorrow (12/16) for the first Wednesday of the season, which looks like another great day of sunbreaks and some snow. We will be open fr",
-      "fetched_at": "2026-12-16T13:13:03+00:00"
+      "status": "Welcome to the first Wednesday of the season at Your Mountain Home! With snowflakes in the forecast for this afternoon, and light winds on the slopes this morning, our sights are set on opening day for the Mount Hood Express lift. We are open from 9 AM to 4 PM today so you can snag your share of stoke!",
+      "fetched_at": "2026-12-16T14:13:02+00:00"
     }
   }
 }
