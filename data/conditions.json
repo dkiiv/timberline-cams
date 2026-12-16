@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:13:02+00:00",
+  "generated_at": "2026-12-16T02:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-16T01:13:02+00:00"
+      "fetched_at": "2026-12-16T02:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,13 +61,13 @@
         ]
       ],
       "status": "Overcast. Light rain forecasted. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-16T01:13:02+00:00"
+      "fetched_at": "2026-12-16T02:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "19°F",
+      "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "28–44 mph N",
+      "wind": "26–39 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -92,30 +92,30 @@
         ]
       ],
       "status": "Tuesday, December 15th 7:30 a.m. It's another fine start to the morning at the Mt. Bachelor Nordic Center! It's currently 22 at West Village rising to just above freezing today, with cloudy skies lingering just a little longer before they let go. And props to Ullr for giving said clouds a nice squeeze overnight. We man",
-      "fetched_at": "2026-12-16T01:13:02+00:00"
+      "fetched_at": "2026-12-16T02:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "27°F",
+      "temp": "32°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "30 mph SW",
+      "wind": "29 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "25°F · wind 4 mph S"
+          "21°F · wind 4 mph SE"
         ],
         [
           "Mid",
-          "27°F · wind 12 mph NW"
+          "24°F · wind 12 mph NW"
         ],
         [
           "Summit",
-          "27°F · wind 30 mph SW"
+          "32°F · wind 29 mph SW"
         ]
       ],
       "status": "Thank you for joining us for what was an absolutely incredible Provide to Ride event today! Y'all are amazing and FISH Food Bank is stoked with all the donations you brought. Join us tomorrow (12/16) for the first Wednesday of the season, which looks like another great day of sunbreaks and some snow. We will be open fr",
-      "fetched_at": "2026-12-16T01:13:02+00:00"
+      "fetched_at": "2026-12-16T02:13:02+00:00"
     }
   }
 }
