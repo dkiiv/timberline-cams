@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:12:19+00:00",
+  "generated_at": "2026-12-17T17:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-17T17:12:19+00:00"
+      "fetched_at": "2026-12-17T17:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
-      "fetched_at": "2026-12-17T17:12:19+00:00"
+      "fetched_at": "2026-12-17T17:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "Good Morning! Light snow, clouds, and fog to start the morning. A couple fresh inches have fallen since last night. We don't expect much additional accumulation today. We are open today from 9 AM to 4 PM. Come on up!!",
-      "fetched_at": "2026-12-17T17:12:19+00:00"
+      "fetched_at": "2026-12-17T17:13:02+00:00"
     }
   }
 }
