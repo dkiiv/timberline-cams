@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:13:02+00:00",
+  "generated_at": "2026-12-17T21:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-17T20:13:02+00:00"
+      "fetched_at": "2026-12-17T21:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "15°F",
+      "temp": "16°F",
       "temp_label": "summit sensor",
-      "wind": "39–57 mph NW",
+      "wind": "39–60 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
-      "fetched_at": "2026-12-17T20:13:02+00:00"
+      "fetched_at": "2026-12-17T21:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "23°F",
+      "temp": "24°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "25 mph SW",
+      "wind": "26 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "28°F · wind 23 mph W"
+          "27°F · wind 18 mph W"
         ],
         [
           "Summit",
-          "23°F · wind 25 mph SW"
+          "24°F · wind 26 mph SW"
         ]
       ],
       "status": "Happy Thursday! We're stoked to have Mt. Hood Express and Shooting Star open - come on up for some hot laps. We're open until 4 PM!",
-      "fetched_at": "2026-12-17T20:13:02+00:00"
+      "fetched_at": "2026-12-17T21:13:02+00:00"
     }
   }
 }
