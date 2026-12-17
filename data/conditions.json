@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T23:13:02+00:00",
+  "generated_at": "2026-12-17T00:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "29°",
+      "temp": "28°",
       "temp_label": "lodge temp",
-      "wind": "10 mph W",
+      "wind": "13 mph W",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "0”"
+          "2”"
         ],
         [
           "24 Hours",
@@ -18,7 +18,7 @@
         ],
         [
           "72 Hours",
-          "9”"
+          "11”"
         ],
         [
           "Base Depth at 6,000'",
@@ -26,11 +26,11 @@
         ],
         [
           "Season Total",
-          "60”"
+          "62”"
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-16T23:13:02+00:00"
+      "fetched_at": "2026-12-17T00:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,13 +61,13 @@
         ]
       ],
       "status": "Overcast. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-16T23:13:02+00:00"
+      "fetched_at": "2026-12-17T00:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "20°F",
       "temp_label": "summit sensor",
-      "wind": "32–62 mph WNW",
+      "wind": "26–59 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -92,30 +92,30 @@
         ]
       ],
       "status": "Wednesday, December 16th. 7:30am. Good morning, Nordies! This happy hump day kicks off the second half of the week with a lovely, partly cloudy sky and moderate morning air temperature of 39°F with barely an increase. A light breeze and several inches of those fabulous flakes start to move in later in the afternoon. Th",
-      "fetched_at": "2026-12-16T23:13:02+00:00"
+      "fetched_at": "2026-12-17T00:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "27 mph S",
+      "wind": "16 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "34°F · wind 8 mph S"
+          "32°F · wind 8 mph S"
         ],
         [
           "Mid",
-          "25°F · wind 25 mph SW"
+          "25°F · wind 21 mph SW"
         ],
         [
           "Summit",
-          "24°F · wind 27 mph S"
+          "23°F · wind 16 mph S"
         ]
       ],
-      "status": "Happy Wednesday! Our hump day included getting MHX open and now it's lightly snowing so we're stoked! We're open until 4 PM today so you can snag your share of stoke too!",
-      "fetched_at": "2026-12-16T23:13:02+00:00"
+      "status": "Thanks to everyone who came up today. We'll be open tomorrow from 9 AM to 4 PM.",
+      "fetched_at": "2026-12-17T00:13:02+00:00"
     }
   }
 }
