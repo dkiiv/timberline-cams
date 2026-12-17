@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:13:02+00:00",
+  "generated_at": "2026-12-17T18:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-17T17:13:02+00:00"
+      "fetched_at": "2026-12-17T18:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "29–43 mph WNW",
+      "wind": "28–48 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,18 +93,18 @@
         ]
       ],
       "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
-      "fetched_at": "2026-12-17T17:13:02+00:00"
+      "fetched_at": "2026-12-17T18:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "21°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "23 mph SW",
+      "wind": "22 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 0 mph"
+          "32°F · wind 0 mph"
         ],
         [
           "Mid",
@@ -112,11 +112,11 @@
         ],
         [
           "Summit",
-          "24°F · wind 23 mph SW"
+          "21°F · wind 22 mph SW"
         ]
       ],
       "status": "Good Morning! Light snow, clouds, and fog to start the morning. A couple fresh inches have fallen since last night. We don't expect much additional accumulation today. We are open today from 9 AM to 4 PM. Come on up!!",
-      "fetched_at": "2026-12-17T17:13:02+00:00"
+      "fetched_at": "2026-12-17T18:13:03+00:00"
     }
   }
 }
