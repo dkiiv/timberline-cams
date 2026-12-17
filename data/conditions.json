@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:13:02+00:00",
+  "generated_at": "2026-12-17T16:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-17T15:13:02+00:00"
+      "fetched_at": "2026-12-17T16:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,13 +61,13 @@
         ]
       ],
       "status": "Overcast. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-17T15:13:02+00:00"
+      "fetched_at": "2026-12-17T16:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "20°F",
+      "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "14–28 mph S",
+      "wind": "31–42 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -88,34 +88,34 @@
         ],
         [
           "Season Total",
-          "57″"
+          "26″"
         ]
       ],
-      "status": "7:00AM Update: We received 1\" of fresh snow overnight! We are looking at clear to partly cloudy skies throughout the day with temps in the mid 20's to start and reaching into the low 30's by midday. Expect moderate winds. We plan to expand our operating footprint this morning by adding Sunrise chairlift, Lodge, and par",
-      "fetched_at": "2026-12-17T15:13:02+00:00"
+      "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
+      "fetched_at": "2026-12-17T16:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "21°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "9 mph SW",
+      "wind": "10 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "28°F · wind 1 mph SW"
+          "28°F · wind 0 mph"
         ],
         [
           "Mid",
-          "23°F · wind 25 mph W"
+          "24°F · wind 24 mph W"
         ],
         [
           "Summit",
-          "21°F · wind 9 mph SW"
+          "23°F · wind 10 mph SW"
         ]
       ],
       "status": "Good Morning! Light snow, clouds, and fog to start the morning. A couple fresh inches have fallen since last night. We don't expect much additional accumulation today. We are open today from 9 AM to 4 PM. Come on up!!",
-      "fetched_at": "2026-12-17T15:13:02+00:00"
+      "fetched_at": "2026-12-17T16:13:02+00:00"
     }
   }
 }
