@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:13:02+00:00",
+  "generated_at": "2026-12-17T08:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-17T07:13:02+00:00"
+      "fetched_at": "2026-12-17T08:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -61,7 +61,7 @@
         ]
       ],
       "status": "Overcast. · All lifts closed — Waiting for snow to fall.",
-      "fetched_at": "2026-12-17T07:13:02+00:00"
+      "fetched_at": "2026-12-17T08:13:02+00:00"
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
@@ -92,30 +92,30 @@
         ]
       ],
       "status": "Wednesday, December 16th. 7:30am. Good morning, Nordies! This happy hump day kicks off the second half of the week with a lovely, partly cloudy sky and moderate morning air temperature of 39°F with barely an increase. A light breeze and several inches of those fabulous flakes start to move in later in the afternoon. Th",
-      "fetched_at": "2026-12-17T07:13:02+00:00"
+      "fetched_at": "2026-12-17T08:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "17 mph S",
+      "wind": "16 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 11 mph S"
+          "30°F · wind 8 mph SW"
         ],
         [
           "Mid",
-          "25°F · wind 25 mph W"
+          "25°F · wind 28 mph W"
         ],
         [
           "Summit",
-          "24°F · wind 17 mph S"
+          "23°F · wind 16 mph SW"
         ]
       ],
       "status": "Thanks to everyone who came up today. We'll be open tomorrow from 9 AM to 4 PM.",
-      "fetched_at": "2026-12-17T07:13:02+00:00"
+      "fetched_at": "2026-12-17T08:13:02+00:00"
     }
   }
 }
