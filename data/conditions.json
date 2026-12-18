@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:58:16+00:00",
+  "generated_at": "2026-12-18T15:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T14:58:16+00:00"
+      "fetched_at": "2026-12-18T15:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -77,15 +77,15 @@
         ],
         [
           "24h snow",
-          "3″"
+          "1″"
         ],
         [
           "48h snow",
-          "4″"
+          "3″"
         ],
         [
           "72h snow",
-          "9″"
+          "4″"
         ],
         [
           "Season Total",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "7:00 Update: Another 1\" of snow overnight and we're seeing continued light snowfall as of 7 AM. Today's forecast shows cloudy skies and moderate winds with a chance for mixed precipitation throughout the day. Check back here for updates throughout morning as conditions change. The Half Pipe is closed for the [ Dirksen ",
-      "fetched_at": "2026-12-18T14:58:16+00:00"
+      "fetched_at": "2026-12-18T15:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "36°F · wind 19 mph W"
+          "36°F · wind 19 mph SW"
         ],
         [
           "Mid",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "Good morning!! It's a very stormy start to the day with a mix of heavy rain, sleet, and wet snow from the base area to mid-mountain, with W/SW winds gusting over 50 mph. Lift operations may be impacted today with this storm, so please keep a close eye on lift statuses on the Skihood.com website. The storm is expected t",
-      "fetched_at": "2026-12-18T14:58:16+00:00"
+      "fetched_at": "2026-12-18T15:13:02+00:00"
     }
   }
 }
