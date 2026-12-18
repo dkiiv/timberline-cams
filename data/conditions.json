@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T00:13:03+00:00",
+  "generated_at": "2026-12-18T01:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
       "temp": "28°",
       "temp_label": "lodge temp",
-      "wind": "7 mph NW",
+      "wind": "12 mph NW",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T00:13:03+00:00"
+      "fetched_at": "2026-12-18T01:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "17°F",
       "temp_label": "summit sensor",
-      "wind": "36–55 mph NW",
+      "wind": "40–64 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
-      "fetched_at": "2026-12-18T00:13:03+00:00"
+      "fetched_at": "2026-12-18T01:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "27°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "30 mph SW",
+      "wind": "31 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "36°F · wind 2 mph S"
+          "34°F · wind 4 mph S"
         ],
         [
           "Mid",
-          "30°F · wind 20 mph W"
+          "29°F · wind 26 mph W"
         ],
         [
           "Summit",
-          "27°F · wind 30 mph SW"
+          "27°F · wind 31 mph SW"
         ]
       ],
       "status": "The storm arrives tomorrow and we are SO ready for it! We will be open from 9 AM to 4 PM and should see MHX, Star, Buttercup, Ballroom and Easy Rider all turning for your stormy skiing delight 😀",
-      "fetched_at": "2026-12-18T00:13:03+00:00"
+      "fetched_at": "2026-12-18T01:13:02+00:00"
     }
   }
 }
