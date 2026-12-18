@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:13:03+00:00",
+  "generated_at": "2026-12-18T18:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T17:13:03+00:00"
+      "fetched_at": "2026-12-18T18:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Friday, December 18th 7:30 a.m. XC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential t",
-      "fetched_at": "2026-12-18T17:13:03+00:00"
+      "fetched_at": "2026-12-18T18:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "27°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "39 mph SW",
+      "wind": "42 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "34°F · wind 14 mph SW"
+          "34°F · wind 12 mph SW"
         ],
         [
           "Mid",
-          "28°F · wind 29 mph W"
+          "25°F · wind 33 mph W"
         ],
         [
           "Summit",
-          "27°F · wind 39 mph SW"
+          "23°F · wind 42 mph SW"
         ]
       ],
-      "status": "Good morning! It's starting to turn to snow and we are still seeing some strong winds. Come on up for some storm riding today!",
-      "fetched_at": "2026-12-18T17:13:03+00:00"
+      "status": "Good morning! The snow is coming down and we already picked up another inch this morning. We will have MHX, Shooting Star, Buttercup, Easy Rider and Ballroom for today.",
+      "fetched_at": "2026-12-18T18:13:02+00:00"
     }
   }
 }
