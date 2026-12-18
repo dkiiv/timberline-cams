@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T14:13:02+00:00",
+  "generated_at": "2026-12-18T14:58:16+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "28°",
+      "temp": "42°",
       "temp_label": "lodge temp",
-      "wind": "12 mph NW",
+      "wind": "5 mph E",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -14,7 +14,7 @@
         ],
         [
           "24 Hours",
-          "4”"
+          "0”"
         ],
         [
           "72 Hours",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T14:13:02+00:00"
+      "fetched_at": "2026-12-18T14:58:16+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -73,33 +73,33 @@
       "stats": [
         [
           "Base Depth",
-          "26″"
+          "27″"
         ],
         [
           "24h snow",
-          "2″"
-        ],
-        [
-          "48h snow",
           "3″"
         ],
         [
+          "48h snow",
+          "4″"
+        ],
+        [
           "72h snow",
-          "8″"
+          "9″"
         ],
         [
           "Season Total",
-          "26″"
+          "58″"
         ]
       ],
-      "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
-      "fetched_at": "2026-12-18T14:13:02+00:00"
+      "status": "7:00 Update: Another 1\" of snow overnight and we're seeing continued light snowfall as of 7 AM. Today's forecast shows cloudy skies and moderate winds with a chance for mixed precipitation throughout the day. Check back here for updates throughout morning as conditions change. The Half Pipe is closed for the [ Dirksen ",
+      "fetched_at": "2026-12-18T14:58:16+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "29°F",
+      "temp": "30°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "46 mph S",
+      "wind": "48 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -112,11 +112,11 @@
         ],
         [
           "Summit",
-          "29°F · wind 46 mph S"
+          "30°F · wind 48 mph SW"
         ]
       ],
       "status": "Good morning!! It's a very stormy start to the day with a mix of heavy rain, sleet, and wet snow from the base area to mid-mountain, with W/SW winds gusting over 50 mph. Lift operations may be impacted today with this storm, so please keep a close eye on lift statuses on the Skihood.com website. The storm is expected t",
-      "fetched_at": "2026-12-18T14:13:02+00:00"
+      "fetched_at": "2026-12-18T14:58:16+00:00"
     }
   }
 }
