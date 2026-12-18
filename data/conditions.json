@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:13:02+00:00",
+  "generated_at": "2026-12-18T23:39:44+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T23:13:02+00:00"
+      "fetched_at": "2026-12-18T23:39:44+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Friday, December 18th 7:30 a.m. XC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential t",
-      "fetched_at": "2026-12-18T23:13:02+00:00"
+      "fetched_at": "2026-12-18T23:39:44+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "26 mph S",
+      "wind": "27 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "25°F · wind 23 mph SW"
+          "25°F · wind 24 mph W"
         ],
         [
           "Summit",
-          "24°F · wind 26 mph S"
+          "23°F · wind 27 mph S"
         ]
       ],
-      "status": "Good afternoon! The snow has trailed off a bit, but forecasts are still looking promising heading into this evening. We have MHX, Shooting Star, Buttercup, Easy Rider and Ballroom for you today.",
-      "fetched_at": "2026-12-18T23:13:02+00:00"
+      "status": "Thanks to everyone who came up today! We're expecting a fun, busy and snowy day tomorrow and it will be the first day of night operations so we'll be open 9 AM to 9 PM!",
+      "fetched_at": "2026-12-18T23:39:44+00:00"
     }
   }
 }
