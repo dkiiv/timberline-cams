@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:13:02+00:00",
+  "generated_at": "2026-12-18T09:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T08:13:02+00:00"
+      "fetched_at": "2026-12-18T09:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Thursday, December 17th. 7:30am. Happy first Thursday of the season fellow snow-mates! After a blustery dusting of +2\" of the crystalline goodness since yesterday afternoon, the trails are refreshed with a clean topcoat to usher us swiftly toward the weekend! This morning kicks off with an air temperature of 22°F at th",
-      "fetched_at": "2026-12-18T08:13:02+00:00"
+      "fetched_at": "2026-12-18T09:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "26°F",
+      "temp": "27°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "12 mph SW",
+      "wind": "22 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "36°F · wind 14 mph SW"
+          "36°F · wind 15 mph SW"
         ],
         [
           "Mid",
-          "27°F · wind 26 mph W"
+          "28°F · wind 25 mph W"
         ],
         [
           "Summit",
-          "26°F · wind 12 mph SW"
+          "27°F · wind 22 mph SW"
         ]
       ],
       "status": "The storm arrives tomorrow and we are SO ready for it! We will be open from 9 AM to 4 PM and should see MHX, Star, Buttercup, Ballroom and Easy Rider all turning for your stormy skiing delight 😀",
-      "fetched_at": "2026-12-18T08:13:02+00:00"
+      "fetched_at": "2026-12-18T09:13:02+00:00"
     }
   }
 }
