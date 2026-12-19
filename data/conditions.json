@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:01:07+00:00",
+  "generated_at": "2026-12-19T05:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-19T05:01:07+00:00"
+      "fetched_at": "2026-12-19T05:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "24°F",
+      "temp": "25°F",
       "temp_label": "summit sensor",
-      "wind": "4–6 mph SW",
+      "wind": "4–7 mph WSW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Friday, December 18th 7:30 a.m. XC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential t",
-      "fetched_at": "2026-12-19T05:01:07+00:00"
+      "fetched_at": "2026-12-19T05:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "Thanks to everyone who came up today! We're expecting a fun, busy and snowy day tomorrow and it will be the first day of night operations so we'll be open 9 AM to 9 PM!",
-      "fetched_at": "2026-12-19T05:01:07+00:00"
+      "fetched_at": "2026-12-19T05:13:03+00:00"
     }
   }
 }
