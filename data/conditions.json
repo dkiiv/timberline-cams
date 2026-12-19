@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T14:13:03+00:00",
+  "generated_at": "2026-12-19T15:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
       "temp": "29°",
       "temp_label": "lodge temp",
-      "wind": "16 mph W",
+      "wind": "9 mph NW",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "1”"
+          "2”"
         ],
         [
           "24 Hours",
-          "3”"
+          "8”"
         ],
         [
           "72 Hours",
-          "6”"
+          "9”"
         ],
         [
           "Base Depth at 6,000'",
-          "38”"
+          "45”"
         ],
         [
           "Season Total",
-          "65”"
+          "73”"
         ]
       ],
-      "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-19T14:13:03+00:00"
+      "status": "WE ARE IN FULL OPERATION! Winter is underway at Timberline! ​​​​We’re excited to get back on snow, we will open more terrain as snow allows!",
+      "fetched_at": "2026-12-19T15:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -73,27 +73,27 @@
       "stats": [
         [
           "Base Depth",
-          "27″"
+          "29″"
         ],
         [
           "24h snow",
-          "1″"
-        ],
-        [
-          "48h snow",
-          "3″"
-        ],
-        [
-          "72h snow",
           "4″"
         ],
         [
+          "48h snow",
+          "5″"
+        ],
+        [
+          "72h snow",
+          "7″"
+        ],
+        [
           "Season Total",
-          "27″"
+          "62″"
         ]
       ],
-      "status": "Friday, December 18th 7:30 a.m. XC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential t",
-      "fetched_at": "2026-12-19T14:13:03+00:00"
+      "status": "7:00 AM Update: Good Morning Mt. Bachelor! We received another 3\" of snow overnight which has turned into rain this morning and we expect to see mixed precipitation throughout the day today with strong winds. Weather permitting, Rainbow, Alpenglow and Early Riser open for the season today! The Half Pipe is closed for t",
+      "fetched_at": "2026-12-19T15:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "30°F · wind 8 mph W"
+          "30°F · wind 6 mph S"
         ],
         [
           "Mid",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "It's the happiest of Saturdays: IT'S DUMPING!!! We have 8\" fresh overnight, and a foot or so forecast today with more tonight. Get up here for some fresh tracks in a moderately windy snowglobe. Bring a shovel so you can escape the parking lot. We're open 9am-9pm today - night skiing is game on too!",
-      "fetched_at": "2026-12-19T14:13:03+00:00"
+      "fetched_at": "2026-12-19T15:13:02+00:00"
     }
   }
 }
