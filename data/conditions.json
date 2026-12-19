@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:52:15+00:00",
+  "generated_at": "2026-12-19T16:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-19T15:52:15+00:00"
+      "fetched_at": "2026-12-19T16:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Saturday, December 19th 7:30 a.m. Happy Saturday, Nord's! It's certainly been a \"grab-bag\" of weather the last 24 hours with a mix of dense, saturated snow and intermittent periods of liquid precipitation. We're hanging on at West Village with temps starting out just above freezing looking to rise to the upper 30's by ",
-      "fetched_at": "2026-12-19T15:52:15+00:00"
+      "fetched_at": "2026-12-19T16:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "30°F · wind 6 mph S"
+          "30°F · wind 4 mph S"
         ],
         [
           "Mid",
@@ -115,8 +115,8 @@
           "25°F · wind 11 mph SW"
         ]
       ],
-      "status": "It's the happiest of Saturdays: IT'S DUMPING!!! We have 9\" fresh overnight, and a foot or so forecast today with more tonight. Get up here for some fresh tracks in a moderately windy snowglobe. Bring a shovel so you can escape the parking lot. We're open 9 AM - 9 PM today - night skiing is game on too!",
-      "fetched_at": "2026-12-19T15:52:15+00:00"
+      "status": "It's the happiest of Saturdays: IT'S DUMPING!!! We have 9\" fresh overnight, and a foot or so forecast today with more tonight. Please be aware that chains or traction tires are required for the drive up. Bring a shovel so you can escape the parking lot. We're open 9 AM - 9 PM today - night skiing is game on too!",
+      "fetched_at": "2026-12-19T16:13:02+00:00"
     }
   }
 }
