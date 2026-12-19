@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:13:03+00:00",
+  "generated_at": "2026-12-19T03:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-19T02:13:03+00:00"
+      "fetched_at": "2026-12-19T03:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Friday, December 18th 7:30 a.m. XC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential t",
-      "fetched_at": "2026-12-19T02:13:03+00:00"
+      "fetched_at": "2026-12-19T03:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "24°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "23 mph S",
+      "wind": "21 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "32°F · wind 17 mph W"
+          "34°F · wind 19 mph W"
         ],
         [
           "Mid",
-          "26°F · wind 24 mph SW"
+          "24°F · wind 25 mph SW"
         ],
         [
           "Summit",
-          "24°F · wind 23 mph S"
+          "24°F · wind 21 mph S"
         ]
       ],
       "status": "Thanks to everyone who came up today! We're expecting a fun, busy and snowy day tomorrow and it will be the first day of night operations so we'll be open 9 AM to 9 PM!",
-      "fetched_at": "2026-12-19T02:13:03+00:00"
+      "fetched_at": "2026-12-19T03:13:02+00:00"
     }
   }
 }
