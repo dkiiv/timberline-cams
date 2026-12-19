@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:47:53+00:00",
+  "generated_at": "2026-12-19T20:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-19T19:47:53+00:00"
+      "fetched_at": "2026-12-19T20:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "29°F",
+      "temp": "30°F",
       "temp_label": "summit sensor",
-      "wind": "22–55 mph WNW",
+      "wind": "27–55 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Saturday, December 19th 7:30 a.m. Happy Saturday, Nord's! It's certainly been a \"grab-bag\" of weather the last 24 hours with a mix of dense, saturated snow and intermittent periods of liquid precipitation. We're hanging on at West Village with temps starting out just above freezing looking to rise to the upper 30's by ",
-      "fetched_at": "2026-12-19T19:47:53+00:00"
+      "fetched_at": "2026-12-19T20:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "8:57 AM: Main and Sunrise lots full. Parking HRM - you will need to ride a shuttle to the Main lodge. It's the happiest of Saturdays: IT'S DUMPING!!! We have 9\" fresh overnight, and a foot or so forecast today with more tonight. Please be aware that chains or traction tires are required for the drive up. Bring a shovel",
-      "fetched_at": "2026-12-19T19:47:53+00:00"
+      "fetched_at": "2026-12-19T20:13:03+00:00"
     }
   }
 }
