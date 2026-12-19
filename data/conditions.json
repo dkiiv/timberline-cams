@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T21:13:03+00:00",
+  "generated_at": "2026-12-19T22:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
       "temp": "28°",
       "temp_label": "lodge temp",
-      "wind": "9 mph NW",
+      "wind": "3 mph NW",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "10”"
+          "11”"
         ],
         [
           "24 Hours",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-19T21:13:03+00:00"
+      "fetched_at": "2026-12-19T22:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "30°F",
       "temp_label": "summit sensor",
-      "wind": "24–50 mph NW",
+      "wind": "34–67 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Saturday, December 19th 7:30 a.m. Happy Saturday, Nord's! It's certainly been a \"grab-bag\" of weather the last 24 hours with a mix of dense, saturated snow and intermittent periods of liquid precipitation. We're hanging on at West Village with temps starting out just above freezing looking to rise to the upper 30's by ",
-      "fetched_at": "2026-12-19T21:13:03+00:00"
+      "fetched_at": "2026-12-19T22:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "25°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "0 mph",
+      "wind": "0 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "26°F · wind 25 mph W"
+          "26°F · wind 33 mph W"
         ],
         [
           "Summit",
-          "25°F · wind 0 mph"
+          "25°F · wind 0 mph SW"
         ]
       ],
       "status": "1:09 PM: The Main lot has reopened - come on up! HRE is open for uphill traffic only. Please be aware that chains or traction tires are required for the drive up. Bring a shovel so you can escape the parking lot. We're open 9 AM - 9 PM today - night skiing is game on too!",
-      "fetched_at": "2026-12-19T21:13:03+00:00"
+      "fetched_at": "2026-12-19T22:13:02+00:00"
     }
   }
 }
