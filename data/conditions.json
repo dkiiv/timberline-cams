@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T23:39:44+00:00",
+  "generated_at": "2026-12-19T00:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "28°",
+      "temp": "29°",
       "temp_label": "lodge temp",
-      "wind": "17 mph NW",
+      "wind": "16 mph W",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "0”"
+          "1”"
         ],
         [
           "24 Hours",
@@ -26,11 +26,11 @@
         ],
         [
           "Season Total",
-          "64”"
+          "65”"
         ]
       ],
       "status": "Open daily 9am–4pm. Winter is underway at Timberline! ​​​​We’re excited to get back on snow and will open more terrain as conditions allow.",
-      "fetched_at": "2026-12-18T23:39:44+00:00"
+      "fetched_at": "2026-12-19T00:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "--",
+      "temp": "26°F",
       "temp_label": "summit sensor",
-      "wind": "--",
+      "wind": "3–5 mph SSW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Friday, December 18th 7:30 a.m. XC Skiers have no fear - it's still snowing up here! Although, with a particularly capricious bent in Mother Nature's weather presentation today, our suggestion is to fuel up, gear up, and head up! While we're currently enjoying light snow under low-hanging clouds, there is a potential t",
-      "fetched_at": "2026-12-18T23:39:44+00:00"
+      "fetched_at": "2026-12-19T00:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "34°F · wind 14 mph W"
+          "34°F · wind 15 mph W"
         ],
         [
           "Mid",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "Thanks to everyone who came up today! We're expecting a fun, busy and snowy day tomorrow and it will be the first day of night operations so we'll be open 9 AM to 9 PM!",
-      "fetched_at": "2026-12-18T23:39:44+00:00"
+      "fetched_at": "2026-12-19T00:13:03+00:00"
     }
   }
 }
