@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T14:13:03+00:00",
+  "generated_at": "2026-12-20T14:27:29+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "26°",
+      "temp": "29°",
       "temp_label": "lodge temp",
-      "wind": "2 mph W",
+      "wind": "1 mph W",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "13”"
+          "0”"
         ],
         [
           "24 Hours",
@@ -18,19 +18,19 @@
         ],
         [
           "72 Hours",
-          "22”"
+          "42”"
         ],
         [
           "Base Depth at 6,000'",
-          "56”"
+          "61”"
         ],
         [
           "Season Total",
-          "83”"
+          "104”"
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-20T14:13:03+00:00"
+      "fetched_at": "2026-12-20T14:27:29+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Saturday, December 19th 7:30 a.m. Happy Saturday, Nord's! It's certainly been a \"grab-bag\" of weather the last 24 hours with a mix of dense, saturated snow and intermittent periods of liquid precipitation. We're hanging on at West Village with temps starting out just above freezing looking to rise to the upper 30's by ",
-      "fetched_at": "2026-12-20T14:13:03+00:00"
+      "fetched_at": "2026-12-20T14:27:29+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "What a storm!!!!!! This is the biggest, bestest snowstorm in a couple of years. Deep pow everywhere! Light to moderate wind. Come on up for fresh tracks! Chains/traction tires are required. HRM is open. Practice deep snow safety.❄️❄️❄️",
-      "fetched_at": "2026-12-20T14:13:03+00:00"
+      "fetched_at": "2026-12-20T14:27:29+00:00"
     }
   }
 }
