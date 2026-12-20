@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:13:03+00:00",
+  "generated_at": "2026-12-20T18:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION! Timberline Road is closed, please utilize the Resort Shuttle from Summit Pass to Timberline.",
-      "fetched_at": "2026-12-20T17:13:03+00:00"
+      "fetched_at": "2026-12-20T18:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "23°F",
       "temp_label": "summit sensor",
-      "wind": "61–94 mph WSW",
+      "wind": "64–93 mph WSW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Sunday, December 20th. 7:30am. Good morning, Nords! We start the day off with a balmy air temperature of 34°F at the lodge, increasing to about 43°F as the day unfolds, with a snow prediction in the afternoon/evening forecast. The rain continued throughout last night, giving us a current snow temp of 25°F/-4°C with a f",
-      "fetched_at": "2026-12-20T17:13:03+00:00"
+      "fetched_at": "2026-12-20T18:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "27°F",
+      "temp": "29°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "38 mph S",
+      "wind": "43 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "25°F · wind 7 mph E"
+          "27°F · wind 6 mph E"
         ],
         [
           "Mid",
-          "28°F · wind 25 mph SW"
+          "29°F · wind 29 mph SW"
         ],
         [
           "Summit",
-          "27°F · wind 38 mph S"
+          "29°F · wind 43 mph S"
         ]
       ],
-      "status": "8:33 AM: Main lot full. Parking Sunrise & HRM. This is the biggest, bestest snowstorm in a couple of years. Deep pow everywhere! Light to moderate wind. Come on up for fresh tracks! Chains/traction tires are required - put chains on in designated chain up areas. HRM is open. Practice deep snow safety.❄️❄️❄️",
-      "fetched_at": "2026-12-20T17:13:03+00:00"
+      "status": "9:17 AM: Main and Sunrise lots full. Parking HRM. This is the biggest, bestest snowstorm in a couple of years. Deep pow everywhere! Light to moderate wind. Come on up for fresh tracks! Chains/traction tires are required - put chains on in designated chain up areas. HRM is open. Practice deep snow safety.❄️❄️❄️",
+      "fetched_at": "2026-12-20T18:13:02+00:00"
     }
   }
 }
