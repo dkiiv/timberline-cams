@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:13:02+00:00",
+  "generated_at": "2026-12-20T22:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-20T21:13:02+00:00"
+      "fetched_at": "2026-12-20T22:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "25°F",
       "temp_label": "summit sensor",
-      "wind": "73–96 mph WSW",
+      "wind": "80–113 mph WSW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Sunday, December 20th. 7:30am. Good morning, Nords! We start the day off with a balmy air temperature of 34°F at the lodge, increasing to about 43°F as the day unfolds, with a snow prediction in the afternoon/evening forecast. The rain continued throughout last night, giving us a current snow temp of 25°F/-4°C with a f",
-      "fetched_at": "2026-12-20T21:13:02+00:00"
+      "fetched_at": "2026-12-20T22:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "31°F",
+      "temp": "32°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "35 mph S",
+      "wind": "33 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "29°F · wind 19 mph SW"
+          "26°F · wind 14 mph SW"
         ],
         [
           "Summit",
-          "31°F · wind 35 mph S"
+          "32°F · wind 33 mph S"
         ]
       ],
       "status": "11:45 AM: Main Lot has re-opened, all lots are open. This is the biggest, bestest snowstorm in a couple of years. Deep pow everywhere! Light to moderate wind. Come on up for fresh tracks! Chains/traction tires are required - put chains on in designated chain up areas. HRM is open. Practice deep snow safety.❄️❄️❄️",
-      "fetched_at": "2026-12-20T21:13:02+00:00"
+      "fetched_at": "2026-12-20T22:13:03+00:00"
     }
   }
 }
