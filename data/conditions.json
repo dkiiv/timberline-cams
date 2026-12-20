@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:13:03+00:00",
+  "generated_at": "2026-12-20T01:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-20T00:13:03+00:00"
+      "fetched_at": "2026-12-20T01:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "29°F",
+      "temp": "--",
       "temp_label": "summit sensor",
-      "wind": "22–136 mph WNW",
+      "wind": "--",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Saturday, December 19th 7:30 a.m. Happy Saturday, Nord's! It's certainly been a \"grab-bag\" of weather the last 24 hours with a mix of dense, saturated snow and intermittent periods of liquid precipitation. We're hanging on at West Village with temps starting out just above freezing looking to rise to the upper 30's by ",
-      "fetched_at": "2026-12-20T00:13:03+00:00"
+      "fetched_at": "2026-12-20T01:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "26°F",
+      "temp": "27°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "27 mph SW",
+      "wind": "18 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "28°F · wind 2 mph NE"
+          "27°F · wind 2 mph NE"
         ],
         [
           "Mid",
-          "27°F · wind 33 mph W"
+          "28°F · wind 30 mph W"
         ],
         [
           "Summit",
-          "26°F · wind 27 mph SW"
+          "27°F · wind 18 mph SW"
         ]
       ],
       "status": "2:24 PM: Patrol is allowing folks to ski/ride down to their vehicles in the HRM lot until 4;15PM, there will be a patroller posted at the gate. Please be aware that chains or traction tires are required for the drive up. Bring a shovel so you can escape the parking lot. We're open until 9 PM today - night skiing is gam",
-      "fetched_at": "2026-12-20T00:13:03+00:00"
+      "fetched_at": "2026-12-20T01:13:03+00:00"
     }
   }
 }
