@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:27:29+00:00",
+  "generated_at": "2026-12-20T15:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-20T14:27:29+00:00"
+      "fetched_at": "2026-12-20T15:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -73,50 +73,50 @@
       "stats": [
         [
           "Base Depth",
-          "29″"
+          "25″"
         ],
         [
           "24h snow",
-          "4″"
+          "0″"
         ],
         [
           "48h snow",
-          "5″"
+          "4″"
         ],
         [
           "72h snow",
-          "7″"
+          "5″"
         ],
         [
           "Season Total",
-          "31″"
+          "62″"
         ]
       ],
-      "status": "Saturday, December 19th 7:30 a.m. Happy Saturday, Nord's! It's certainly been a \"grab-bag\" of weather the last 24 hours with a mix of dense, saturated snow and intermittent periods of liquid precipitation. We're hanging on at West Village with temps starting out just above freezing looking to rise to the upper 30's by ",
-      "fetched_at": "2026-12-20T14:27:29+00:00"
+      "status": "7:00 AM Update: Happy Sunday! While rain continued partially overnight, we are now seeing mostly clear skies and are expecting snow later this afternoon. To start the morning, conditions on hill will be saturated and firm. Strong winds could impact operations today. Check back here for updates throughout the morning. T",
+      "fetched_at": "2026-12-20T15:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "23°F",
+      "temp": "25°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "17 mph S",
+      "wind": "32 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "25°F · wind 9 mph W"
+          "25°F · wind 9 mph NE"
         ],
         [
           "Mid",
-          "21°F · wind 1 mph E"
+          "25°F · wind 14 mph SW"
         ],
         [
           "Summit",
-          "23°F · wind 17 mph S"
+          "25°F · wind 32 mph S"
         ]
       ],
-      "status": "What a storm!!!!!! This is the biggest, bestest snowstorm in a couple of years. Deep pow everywhere! Light to moderate wind. Come on up for fresh tracks! Chains/traction tires are required. HRM is open. Practice deep snow safety.❄️❄️❄️",
-      "fetched_at": "2026-12-20T14:27:29+00:00"
+      "status": "What a storm!!!!!! This is the biggest, bestest snowstorm in a couple of years. Deep pow everywhere! Light to moderate wind. Come on up for fresh tracks! Chains/traction tires are required - put chains on in designated chain up areas. HRM is open. Practice deep snow safety.❄️❄️❄️",
+      "fetched_at": "2026-12-20T15:13:02+00:00"
     }
   }
 }
