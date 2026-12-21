@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:00:08+00:00",
+  "generated_at": "2026-12-21T15:13:03+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-21T15:00:08+00:00"
+      "fetched_at": "2026-12-21T15:13:03+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,12 +68,12 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "8°F",
       "temp_label": "summit sensor",
-      "wind": "12–31 mph NW",
+      "wind": "8–20 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "25″"
+          "33″"
         ],
         [
           "24h snow",
@@ -81,19 +81,19 @@
         ],
         [
           "48h snow",
-          "4″"
+          "0″"
         ],
         [
           "72h snow",
-          "5″"
+          "4″"
         ],
         [
           "Season Total",
-          "31″"
+          "62″"
         ]
       ],
-      "status": "Sunday, December 20th. 7:30am. Good morning, Nords! We start the day off with a balmy air temperature of 34°F at the lodge, increasing to about 43°F as the day unfolds, with a snow prediction in the afternoon/evening forecast. The rain continued throughout last night, giving us a current snow temp of 25°F/-4°C with a f",
-      "fetched_at": "2026-12-21T15:00:08+00:00"
+      "status": "7:00 AM Update: Powder Alert! Last night's snowfall delivered 8\" to the base with free refills and fresh tracks expected all day! Strong winds overnight created varying snow depths, so some areas will be much deeper than 8\" while other areas will be scoured and icy. It's still coming down hard and we could get another ",
+      "fetched_at": "2026-12-21T15:13:03+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "5:10 AM: Good morning! It's been a very stormy night with high winds, blizzard conditions, heavy snowfall, reports of fallen trees, and minimal grooming. Crews are busy assessing conditions across the resort and clearing debris. Delayed openings of some lifts are entirely possible. Stormy conditions are expected to con",
-      "fetched_at": "2026-12-21T15:00:08+00:00"
+      "fetched_at": "2026-12-21T15:13:03+00:00"
     }
   }
 }
