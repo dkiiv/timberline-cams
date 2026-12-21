@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:13:02+00:00",
+  "generated_at": "2026-12-21T17:13:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-21T16:13:02+00:00"
+      "fetched_at": "2026-12-21T17:13:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "8°F",
       "temp_label": "summit sensor",
-      "wind": "8–20 mph NW",
+      "wind": "8–17 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Monday, December 21st 7:30 a.m. Good morning and happy Winter Solstice! And what a picturesque and poetic start to \"official\" winter it is, with the shortest day of the year providing no shortage of fresh powder! We're taking this as a positive sign and certainly appreciate the wintery momentum as we move into the meat",
-      "fetched_at": "2026-12-21T16:13:02+00:00"
+      "fetched_at": "2026-12-21T17:13:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "12°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "0 mph",
+      "wind": "0 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "19°F · wind 25 mph SW"
+          "21°F · wind 24 mph SW"
         ],
         [
           "Mid",
-          "14°F · wind 27 mph SW"
+          "13°F · wind 26 mph W"
         ],
         [
           "Summit",
-          "12°F · wind 0 mph"
+          "12°F · wind 0 mph S"
         ]
       ],
-      "status": "7:54 AM: Good morning! It's been a very stormy night with high winds, blizzard conditions, heavy snowfall, reports of fallen trees, and minimal grooming. Crews are busy assessing conditions across the resort and clearing debris. FYI, a tree fell on our telemtry, so we are going old school and taking snow total readings",
-      "fetched_at": "2026-12-21T16:13:02+00:00"
+      "status": "8:55 AM: Good morning! It's been a very stormy night with high winds, blizzard conditions, heavy snowfall, reports of fallen trees, and minimal grooming. Our team crushed this morning, though, and we are starting out with Ballroom, Buttercup, Easy Rider, and MHX (Stadium and Star are delayed). HRE is closed due to a tr",
+      "fetched_at": "2026-12-21T17:13:02+00:00"
     }
   }
 }
