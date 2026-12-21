@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:13:03+00:00",
+  "generated_at": "2026-12-21T22:35:04+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-21T22:13:03+00:00"
+      "fetched_at": "2026-12-21T22:35:04+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Monday, December 21st 7:30 a.m. Good morning and happy Winter Solstice! And what a picturesque and poetic start to \"official\" winter it is, with the shortest day of the year providing no shortage of fresh powder! We're taking this as a positive sign and certainly appreciate the wintery momentum as we move into the meat",
-      "fetched_at": "2026-12-21T22:13:03+00:00"
+      "fetched_at": "2026-12-21T22:35:04+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "12:07 PM: Looks like another lovely snowy afternoon in store for us! Our scheduled operating hours today are 9 AM to 4 PM. Be sure to practice deep snow safety and ski or ride with a partner. ❄️❄️❄️",
-      "fetched_at": "2026-12-21T22:13:03+00:00"
+      "fetched_at": "2026-12-21T22:35:04+00:00"
     }
   }
 }
