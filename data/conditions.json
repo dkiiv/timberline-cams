@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:56:37+00:00",
+  "generated_at": "2026-12-22T11:28:26+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-22T10:56:37+00:00"
+      "fetched_at": "2026-12-22T11:28:26+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "9°F",
+      "temp": "8°F",
       "temp_label": "summit sensor",
-      "wind": "11–24 mph NNW",
+      "wind": "8–19 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Monday, December 21st 7:30 a.m. Good morning and happy Winter Solstice! And what a picturesque and poetic start to \"official\" winter it is, with the shortest day of the year providing no shortage of fresh powder! We're taking this as a positive sign and certainly appreciate the wintery momentum as we move into the meat",
-      "fetched_at": "2026-12-22T10:56:37+00:00"
+      "fetched_at": "2026-12-22T11:28:26+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "19°F · wind 12 mph W"
+          "19°F · wind 11 mph W"
         ],
         [
           "Mid",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "3:17 PM: Thanks for another incredible snowy day on the slopes! After more snow tonight, it looks like we'll have somewhat of a break in the weather tomorrow. We will be open 9 AM - 4 PM for what should shape up to be a terrific Tuesday. Be sure to practice deep snow safety and ski or ride with a partner. ❄️❄️❄️",
-      "fetched_at": "2026-12-22T10:56:37+00:00"
+      "fetched_at": "2026-12-22T11:28:26+00:00"
     }
   }
 }
