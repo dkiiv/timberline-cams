@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:59:06+00:00",
+  "generated_at": "2026-12-22T15:59:42+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-22T14:59:06+00:00"
+      "fetched_at": "2026-12-22T15:59:42+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,32 +68,32 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "8°F",
       "temp_label": "summit sensor",
-      "wind": "7–17 mph NW",
+      "wind": "10–23 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "33″"
+          "41″"
         ],
         [
           "24h snow",
-          "8″"
+          "9″"
         ],
         [
           "48h snow",
-          "8″"
+          "17″"
         ],
         [
           "72h snow",
-          "12″"
+          "17″"
         ],
         [
           "Season Total",
-          "39″"
+          "48″"
         ]
       ],
-      "status": "Monday, December 21st 7:30 a.m. Good morning and happy Winter Solstice! And what a picturesque and poetic start to \"official\" winter it is, with the shortest day of the year providing no shortage of fresh powder! We're taking this as a positive sign and certainly appreciate the wintery momentum as we move into the meat",
-      "fetched_at": "2026-12-22T14:59:06+00:00"
+      "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
+      "fetched_at": "2026-12-22T15:59:42+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,19 +104,19 @@
       "stats": [
         [
           "Base",
-          "19°F · wind 9 mph W"
+          "19°F · wind 8 mph SW"
         ],
         [
           "Mid",
-          "13°F · wind 19 mph W"
+          "13°F · wind 20 mph W"
         ],
         [
           "Summit",
           "11°F · wind 0 mph SW"
         ]
       ],
-      "status": "According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Weather at 5am: orographic snow flurries, moderately strong wind. Forecast: increasing sun with decreasing wind. Get. Up. Here! We're open 9am-4pm today. Chains/traction tires required. It's not zero degrees a",
-      "fetched_at": "2026-12-22T14:59:06+00:00"
+      "status": "*HWY 35 closed below Whiskey Creek. 282 through Odell is open.* According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Weather at 5am: orographic snow flurries, moderately strong wind. Forecast: increasing sun with decreasing wind. Get. Up. Here! We're open 9am-4p",
+      "fetched_at": "2026-12-22T15:59:42+00:00"
     }
   }
 }
