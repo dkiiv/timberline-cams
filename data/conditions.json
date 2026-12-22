@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T13:58:29+00:00",
+  "generated_at": "2026-12-22T14:59:06+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "18°",
+      "temp": "17°",
       "temp_label": "lodge temp",
       "wind": "11 mph W",
       "wind_label": "lodge wind",
@@ -14,23 +14,23 @@
         ],
         [
           "24 Hours",
-          "6”"
+          "14”"
         ],
         [
           "72 Hours",
-          "27”"
+          "41”"
         ],
         [
           "Base Depth at 6,000'",
-          "66”"
+          "75”"
         ],
         [
           "Season Total",
-          "110”"
+          "124”"
         ]
       ],
       "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-22T13:58:29+00:00"
+      "fetched_at": "2026-12-22T14:59:06+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "8°F",
       "temp_label": "summit sensor",
-      "wind": "6–17 mph NW",
+      "wind": "7–17 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Monday, December 21st 7:30 a.m. Good morning and happy Winter Solstice! And what a picturesque and poetic start to \"official\" winter it is, with the shortest day of the year providing no shortage of fresh powder! We're taking this as a positive sign and certainly appreciate the wintery momentum as we move into the meat",
-      "fetched_at": "2026-12-22T13:58:29+00:00"
+      "fetched_at": "2026-12-22T14:59:06+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "10°F",
+      "temp": "11°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "18°F · wind 9 mph W"
+          "19°F · wind 9 mph W"
         ],
         [
           "Mid",
-          "12°F · wind 21 mph W"
+          "13°F · wind 19 mph W"
         ],
         [
           "Summit",
-          "10°F · wind 0 mph SW"
+          "11°F · wind 0 mph SW"
         ]
       ],
-      "status": "According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Weather at 5am: orographic snow flurries, moderately strong wind. Forecast: increasing sun with decreasing wind. Get. Up. Here! We're open 9am-4pm today. Chains/traction tires required. It's not zero degrees at the base - it's approxima",
-      "fetched_at": "2026-12-22T13:58:29+00:00"
+      "status": "According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Weather at 5am: orographic snow flurries, moderately strong wind. Forecast: increasing sun with decreasing wind. Get. Up. Here! We're open 9am-4pm today. Chains/traction tires required. It's not zero degrees a",
+      "fetched_at": "2026-12-22T14:59:06+00:00"
     }
   }
 }
