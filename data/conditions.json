@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T18:00:57+00:00",
+  "generated_at": "2026-12-22T19:01:35+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "20°",
+      "temp": "21°",
       "temp_label": "lodge temp",
       "wind": "7 mph SW",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "2”"
+          "3”"
         ],
         [
           "24 Hours",
-          "15”"
+          "16”"
         ],
         [
           "72 Hours",
-          "42”"
+          "43”"
         ],
         [
           "Base Depth at 6,000'",
-          "76”"
+          "77”"
         ],
         [
           "Season Total",
-          "125”"
+          "126”"
         ]
       ],
       "status": "Alpine Trail is open to Government Camp as an alternative to the shuttle. Minimal grooming and variable conditions. Not recommended for beginners. Use caution.",
-      "fetched_at": "2026-12-22T18:00:57+00:00"
+      "fetched_at": "2026-12-22T19:01:35+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "8°F",
+      "temp": "10°F",
       "temp_label": "summit sensor",
-      "wind": "14–24 mph ESE",
+      "wind": "14–25 mph ESE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-22T18:00:57+00:00"
+      "fetched_at": "2026-12-22T19:01:35+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "15°F",
+      "temp": "17°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "0 mph S",
+      "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "16°F · wind 18 mph W"
+          "16°F · wind 19 mph W"
         ],
         [
           "Summit",
-          "15°F · wind 0 mph S"
+          "17°F · wind 0 mph"
         ]
       ],
-      "status": "8:55 AM: Ballroom, Buttercup, Easy Rider, MHX, Star, and Stadium are open. Main Lot and Sunrise full, parking HRM. According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Weather at 8 AM: orographic snow flurries, moderately strong wind. Forecast: increasing sun wi",
-      "fetched_at": "2026-12-22T18:00:57+00:00"
+      "status": "10:52 AM: The wind and flurries have started to die down and the sun is starting to break through the clouds. Beautiful! Main, Sunrise, and HRM lots are full; parking Twilight. According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. wind. Forecast: increasing sun w",
+      "fetched_at": "2026-12-22T19:01:35+00:00"
     }
   }
 }
