@@ -4,7 +4,7 @@
 # reliable path). Scrapes timberlinelodge.com/conditions -> data/conditions.json
 # -> commits + pushes so GitHub Pages serves it same-origin.
 set -u
-REPO=/home/user/timberline-cams-site
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOG="$REPO/.refresh.log"
 cd "$REPO" || exit 1
 {
@@ -19,7 +19,7 @@ cd "$REPO" || exit 1
     if ! git diff --cached --quiet; then
       git -c user.name=snow-report-bot \
           -c user.email=snow-report-bot@users.noreply.github.com \
-          commit -m "chore: hourly snow report refresh (lxc cron $(date -u '+%F %H:%M') UTC)" >>"$LOG" 2>&1
+          commit -m "chore: hourly snow report refresh (cron $(date -u '+%F %H:%M') UTC)" >>"$LOG" 2>&1
       if git push origin main >>"$LOG" 2>&1; then
         echo "pushed OK"
       else
