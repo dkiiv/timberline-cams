@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:14:51+00:00",
+  "generated_at": "2026-12-22T20:02:13+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Alpine Trail is open to Government Camp as an alternative to the shuttle. Minimal grooming and variable conditions. Not recommended for beginners. Use caution.",
-      "fetched_at": "2026-12-22T19:14:51+00:00"
+      "fetched_at": "2026-12-22T20:02:13+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-22T19:14:51+00:00"
+      "fetched_at": "2026-12-22T20:02:13+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "17°F",
+      "temp": "20°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "0 mph",
+      "wind": "0 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "25°F · wind 7 mph S"
+          "27°F · wind 7 mph SE"
         ],
         [
           "Mid",
-          "16°F · wind 19 mph W"
+          "17°F · wind 15 mph W"
         ],
         [
           "Summit",
-          "17°F · wind 0 mph"
+          "20°F · wind 0 mph SW"
         ]
       ],
       "status": "10:52 AM: Main, Sunrise, and HRM lots are full; parking Twilight. The wind and flurries have started to die down and the sun is starting to break through the clouds. Beautiful! According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Forecast: increasing sun with de",
-      "fetched_at": "2026-12-22T19:14:51+00:00"
+      "fetched_at": "2026-12-22T20:02:13+00:00"
     }
   }
 }
