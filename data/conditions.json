@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:59:42+00:00",
+  "generated_at": "2026-12-22T17:00:20+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -29,8 +29,8 @@
           "124”"
         ]
       ],
-      "status": "WE ARE IN FULL OPERATION!",
-      "fetched_at": "2026-12-22T15:59:42+00:00"
+      "status": "Molly's, Pucci, and Flood are on standy due to power and communication issues.",
+      "fetched_at": "2026-12-22T17:00:20+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "8°F",
       "temp_label": "summit sensor",
-      "wind": "10–23 mph WNW",
+      "wind": "14–24 mph SE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-22T15:59:42+00:00"
+      "fetched_at": "2026-12-22T17:00:20+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "11°F",
+      "temp": "13°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "0 mph SW",
+      "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "19°F · wind 8 mph SW"
+          "21°F · wind 7 mph S"
         ],
         [
           "Mid",
-          "13°F · wind 20 mph W"
+          "15°F · wind 15 mph W"
         ],
         [
           "Summit",
-          "11°F · wind 0 mph SW"
+          "13°F · wind 0 mph"
         ]
       ],
-      "status": "*HWY 35 closed below Whiskey Creek. 282 through Odell is open.* According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Weather at 5am: orographic snow flurries, moderately strong wind. Forecast: increasing sun with decreasing wind. Get. Up. Here! We're open 9am-4p",
-      "fetched_at": "2026-12-22T15:59:42+00:00"
+      "status": "8:46 AM: Main Lot full, parking HRM. According to one of our rather stoic groomers, \"IT'S SICK. IT'S A POWDER PARADISE.\" Practice deep snow safety. Weather at 8 AM: orographic snow flurries, moderately strong wind. Forecast: increasing sun with decreasing wind. Get. Up. Here! We're open 9 AM -4 PM today. Chains/tractio",
+      "fetched_at": "2026-12-22T17:00:20+00:00"
     }
   }
 }
