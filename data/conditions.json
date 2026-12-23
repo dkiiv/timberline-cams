@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:55:21+00:00",
+  "generated_at": "2026-12-23T15:14:00+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays. Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T14:55:21+00:00"
+      "fetched_at": "2026-12-23T15:14:00+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "13°F",
+      "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "14–25 mph N",
+      "wind": "14–23 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -77,11 +77,11 @@
         ],
         [
           "24h snow",
-          "10″"
+          "1″"
         ],
         [
           "48h snow",
-          "18″"
+          "10″"
         ],
         [
           "72h snow",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "7:00 Update: It's a cold one this morning, with temps in the teens that should rise to the mid-twenties by the afternoon. We are expecting partly cloudy skies with moderate winds today, and a chance of snow overnight. We are excited to have added Cloudchaser and Outback to the lineup and are expecting to spin a total o",
-      "fetched_at": "2026-12-23T14:55:21+00:00"
+      "fetched_at": "2026-12-23T15:14:00+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -115,8 +115,8 @@
           "19°F · wind 24 mph SW"
         ]
       ],
-      "status": "5:55AM: Partly cloudy sky, moderate wind, and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9am-9pm today. Christmas Eve: 9am-4pm. Chains/traction tires required for the drive. Please come to the main/Sunrise lots until they're full. Then",
-      "fetched_at": "2026-12-23T14:55:21+00:00"
+      "status": "6:59AM: Overcast, foggy up high, light snow, and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9am-9pm today. Christmas Eve: 9am-4pm. Chains/traction tires required for the drive. Please come to the main/Sunrise lots until they're full. T",
+      "fetched_at": "2026-12-23T15:14:00+00:00"
     }
   }
 }
