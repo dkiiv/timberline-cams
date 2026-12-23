@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T20:38:16+00:00",
+  "generated_at": "2026-12-23T21:17:44+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "22°",
+      "temp": "27°",
       "temp_label": "lodge temp",
       "wind": "2 mph SW",
       "wind_label": "lodge wind",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T20:38:16+00:00"
+      "fetched_at": "2026-12-23T21:17:44+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "15°F",
+      "temp": "16°F",
       "temp_label": "summit sensor",
-      "wind": "12–23 mph N",
+      "wind": "15–26 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
-      "fetched_at": "2026-12-23T20:38:16+00:00"
+      "fetched_at": "2026-12-23T21:17:44+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "28°F · wind 1 mph SW"
+          "30°F · wind 2 mph SW"
         ],
         [
           "Mid",
@@ -115,8 +115,8 @@
           "23°F · wind 29 mph S"
         ]
       ],
-      "status": "8:55 AM: Main & Sunrise lots full. Parking HRM. Overcast, foggy up high and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9 AM - 9 PM today. Christmas Eve: 9 AM - 4 PM. Chains/traction tires required for the drive.",
-      "fetched_at": "2026-12-23T20:38:16+00:00"
+      "status": "12:51 PM: The Main lot has reopened. Mostly clear skies and light wind. We're open until 9 PM so come on up!",
+      "fetched_at": "2026-12-23T21:17:44+00:00"
     }
   }
 }
