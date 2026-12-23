@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:07:06+00:00",
+  "generated_at": "2026-12-23T05:07:43+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays. Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T04:07:06+00:00"
+      "fetched_at": "2026-12-23T05:07:43+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "11°F",
       "temp_label": "summit sensor",
-      "wind": "10–20 mph NNW",
+      "wind": "10–17 mph NNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-23T04:07:06+00:00"
+      "fetched_at": "2026-12-23T05:07:43+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "16°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "21 mph SW",
+      "wind": "12 mph W",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "17°F · wind 13 mph NW"
+          "16°F · wind 3 mph NE"
         ],
         [
           "Summit",
-          "16°F · wind 21 mph SW"
+          "16°F · wind 12 mph W"
         ]
       ],
       "status": "3:45 PM: Thanks for joining us on yet another epic powder day at Meadows. What a winter! Looks like we'll have a break in the weather during the day before the snow spigot turns back on tomorrow (12/23). We will be open from 9 AM - 9 PM. Reminder, no overnight RV Parking Tuesday nights; RV row will open back up Wednesd",
-      "fetched_at": "2026-12-23T04:07:06+00:00"
+      "fetched_at": "2026-12-23T05:07:43+00:00"
     }
   }
 }
