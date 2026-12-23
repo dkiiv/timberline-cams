@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:04:03+00:00",
+  "generated_at": "2026-12-23T00:04:40+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays. Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-22T23:04:03+00:00"
+      "fetched_at": "2026-12-23T00:04:40+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "12–26 mph NNW",
+      "wind": "11–22 mph NNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-22T23:04:03+00:00"
+      "fetched_at": "2026-12-23T00:04:40+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "17°F",
+      "temp": "16°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "16 mph SW",
+      "wind": "29 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 4 mph S"
+          "25°F · wind 4 mph S"
         ],
         [
           "Mid",
-          "16°F · wind 24 mph W"
+          "16°F · wind 26 mph W"
         ],
         [
           "Summit",
-          "17°F · wind 16 mph SW"
+          "16°F · wind 29 mph SW"
         ]
       ],
-      "status": "2:45 PM: Reminder, no overnight RV Parking Tuesday nights; RV row will open back up Wednesdays at 6 AM. All lots are open. The wind and flurries have started to die down and the sun is starting to break through the clouds. Beautiful! At 1pm Patrol will allow guests to ski/ride back down to their vehicles in the HRM par",
-      "fetched_at": "2026-12-22T23:04:03+00:00"
+      "status": "3:45 PM: Thanks for joining us on yet another epic powder day at Meadows. What a winter! Looks like we'll have a break in the weather during the day before the snow spigot turns back on tomorrow (12/23). We will be open from 9 AM - 9 PM. Reminder, no overnight RV Parking Tuesday nights; RV row will open back up Wednesd",
+      "fetched_at": "2026-12-23T00:04:40+00:00"
     }
   }
 }
