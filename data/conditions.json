@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:10:52+00:00",
+  "generated_at": "2026-12-23T11:11:30+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays. Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T10:10:52+00:00"
+      "fetched_at": "2026-12-23T11:11:30+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "11°F",
+      "temp": "12°F",
       "temp_label": "summit sensor",
-      "wind": "10–19 mph N",
+      "wind": "10–22 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-23T10:10:52+00:00"
+      "fetched_at": "2026-12-23T11:11:30+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "15°F",
+      "temp": "16°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "2 mph NW",
+      "wind": "5 mph NW",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "21°F · wind 1 mph SW"
+          "21°F · wind 0 mph"
         ],
         [
           "Mid",
-          "17°F · wind 1 mph N"
+          "17°F · wind 4 mph N"
         ],
         [
           "Summit",
-          "15°F · wind 2 mph NW"
+          "16°F · wind 5 mph NW"
         ]
       ],
       "status": "3:45 PM: Thanks for joining us on yet another epic powder day at Meadows. What a winter! Looks like we'll have a break in the weather during the day before the snow spigot turns back on tomorrow (12/23). We will be open from 9 AM - 9 PM. Reminder, no overnight RV Parking Tuesday nights; RV row will open back up Wednesd",
-      "fetched_at": "2026-12-23T10:10:52+00:00"
+      "fetched_at": "2026-12-23T11:11:30+00:00"
     }
   }
 }
