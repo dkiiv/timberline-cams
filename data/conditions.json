@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:17:44+00:00",
+  "generated_at": "2026-12-23T22:18:21+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T21:17:44+00:00"
+      "fetched_at": "2026-12-23T22:18:21+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "16°F",
+      "temp": "17°F",
       "temp_label": "summit sensor",
-      "wind": "15–26 mph N",
+      "wind": "16–28 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
-      "fetched_at": "2026-12-23T21:17:44+00:00"
+      "fetched_at": "2026-12-23T22:18:21+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "23°F",
+      "temp": "22°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "29 mph S",
+      "wind": "33 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "22°F · wind 16 mph SW"
+          "22°F · wind 18 mph SW"
         ],
         [
           "Summit",
-          "23°F · wind 29 mph S"
+          "22°F · wind 33 mph S"
         ]
       ],
       "status": "12:51 PM: The Main lot has reopened. Mostly clear skies and light wind. We're open until 9 PM so come on up!",
-      "fetched_at": "2026-12-23T21:17:44+00:00"
+      "fetched_at": "2026-12-23T22:18:21+00:00"
     }
   }
 }
