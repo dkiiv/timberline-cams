@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:14:00+00:00",
+  "generated_at": "2026-12-23T16:14:38+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays. Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T15:14:00+00:00"
+      "fetched_at": "2026-12-23T16:14:38+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "14°F",
+      "temp": "13°F",
       "temp_label": "summit sensor",
-      "wind": "14–23 mph NW",
+      "wind": "13–23 mph NNE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -89,17 +89,17 @@
         ],
         [
           "Season Total",
-          "79″"
+          "49″"
         ]
       ],
-      "status": "7:00 Update: It's a cold one this morning, with temps in the teens that should rise to the mid-twenties by the afternoon. We are expecting partly cloudy skies with moderate winds today, and a chance of snow overnight. We are excited to have added Cloudchaser and Outback to the lineup and are expecting to spin a total o",
-      "fetched_at": "2026-12-23T15:14:00+00:00"
+      "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
+      "fetched_at": "2026-12-23T16:14:38+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "19°F",
+      "temp": "20°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "24 mph SW",
+      "wind": "22 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "21°F · wind 14 mph W"
+          "21°F · wind 13 mph W"
         ],
         [
           "Summit",
-          "19°F · wind 24 mph SW"
+          "20°F · wind 22 mph SW"
         ]
       ],
-      "status": "6:59AM: Overcast, foggy up high, light snow, and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9am-9pm today. Christmas Eve: 9am-4pm. Chains/traction tires required for the drive. Please come to the main/Sunrise lots until they're full. T",
-      "fetched_at": "2026-12-23T15:14:00+00:00"
+      "status": "7:59 AM: Overcast, foggy up high and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9 AM - 9 PM today. Christmas Eve: 9 AM - 4 PM. Chains/traction tires required for the drive. Please come to the Main/Sunrise lots until they're full. Then ",
+      "fetched_at": "2026-12-23T16:14:38+00:00"
     }
   }
 }
