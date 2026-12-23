@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:17:07+00:00",
+  "generated_at": "2026-12-23T20:38:16+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T20:17:07+00:00"
+      "fetched_at": "2026-12-23T20:38:16+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
-      "fetched_at": "2026-12-23T20:17:07+00:00"
+      "fetched_at": "2026-12-23T20:38:16+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "24 mph S",
+      "wind": "29 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "22°F · wind 13 mph SW"
+          "22°F · wind 16 mph SW"
         ],
         [
           "Summit",
-          "24°F · wind 24 mph S"
+          "23°F · wind 29 mph S"
         ]
       ],
       "status": "8:55 AM: Main & Sunrise lots full. Parking HRM. Overcast, foggy up high and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9 AM - 9 PM today. Christmas Eve: 9 AM - 4 PM. Chains/traction tires required for the drive.",
-      "fetched_at": "2026-12-23T20:17:07+00:00"
+      "fetched_at": "2026-12-23T20:38:16+00:00"
     }
   }
 }
