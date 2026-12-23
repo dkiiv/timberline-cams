@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-23T14:13:23+00:00",
+  "generated_at": "2026-12-23T14:55:21+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
       "temp": "22°",
       "temp_label": "lodge temp",
-      "wind": "9 mph SW",
+      "wind": "2 mph SW",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "4”"
+          "0”"
         ],
         [
           "24 Hours",
-          "17”"
+          "4”"
         ],
         [
           "72 Hours",
-          "44”"
+          "17”"
         ],
         [
           "Base Depth at 6,000'",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays. Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T14:13:23+00:00"
+      "fetched_at": "2026-12-23T14:55:21+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -73,33 +73,33 @@
       "stats": [
         [
           "Base Depth",
-          "41″"
+          "38″"
         ],
         [
           "24h snow",
-          "9″"
+          "10″"
         ],
         [
           "48h snow",
-          "17″"
+          "18″"
         ],
         [
           "72h snow",
-          "17″"
+          "18″"
         ],
         [
           "Season Total",
-          "48″"
+          "79″"
         ]
       ],
-      "status": "Tuesday, December 22nd, 7:30 a.m. Lingering elements of the last storm cycle began to disperse overnight, and we anticipate the last remnants to dither throughout the morning leaving us with an overcast afternoon of delightful XC skiing! We managed another 5\" during groom ops, and there's really no adequate way to expr",
-      "fetched_at": "2026-12-23T14:13:23+00:00"
+      "status": "7:00 Update: It's a cold one this morning, with temps in the teens that should rise to the mid-twenties by the afternoon. We are expecting partly cloudy skies with moderate winds today, and a chance of snow overnight. We are excited to have added Cloudchaser and Outback to the lineup and are expecting to spin a total o",
+      "fetched_at": "2026-12-23T14:55:21+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "19°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "19 mph SW",
+      "wind": "24 mph SW",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "22°F · wind 11 mph W"
+          "21°F · wind 14 mph W"
         ],
         [
           "Summit",
-          "19°F · wind 19 mph SW"
+          "19°F · wind 24 mph SW"
         ]
       ],
       "status": "5:55AM: Partly cloudy sky, moderate wind, and five-star packed powder groom on the ground. Snow returns this evening... in the meantime, a gorgeous day is on tap. We're open 9am-9pm today. Christmas Eve: 9am-4pm. Chains/traction tires required for the drive. Please come to the main/Sunrise lots until they're full. Then",
-      "fetched_at": "2026-12-23T14:13:23+00:00"
+      "fetched_at": "2026-12-23T14:55:21+00:00"
     }
   }
 }
