@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:33:15+00:00",
+  "generated_at": "2026-12-24T23:33:53+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -10,7 +10,7 @@
       "stats": [
         [
           "Since 5am",
-          "4”"
+          "6”"
         ],
         [
           "24 Hours",
@@ -26,11 +26,11 @@
         ],
         [
           "Season Total",
-          "131”"
+          "133”"
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-24T22:33:15+00:00"
+      "fetched_at": "2026-12-24T23:33:53+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "December 24th. 7:30am. Merry X-Mas Eve, Nordies! We start this lovely long holiday weekend junior off with an air temperature of 26°F at the lodge, increasing to about 31°F before the afternoon weather rolls in. Breezy, overcast skies are welcoming us in this morning, with a fury of fabulous flakes predicted to usher i",
-      "fetched_at": "2026-12-24T22:33:15+00:00"
+      "fetched_at": "2026-12-24T23:33:53+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,19 +104,19 @@
       "stats": [
         [
           "Base",
-          "30°F · wind 9 mph NE"
+          "30°F · wind 11 mph SW"
         ],
         [
           "Mid",
-          "26°F · wind 41 mph SW"
+          "25°F · wind 27 mph SW"
         ],
         [
           "Summit",
           "26°F · wind 0 mph"
         ]
       ],
-      "status": "11:09 AM: The Main lot has reopened. It's lightly snowing and fairly quiet up here. We're open until 4 PM. Come on up and join us for a great day on the slopes!!",
-      "fetched_at": "2026-12-24T22:33:15+00:00"
+      "status": "2:40 PM: Big shoutout to everyone who joined us for a snowy Christmas Eve up on the slopes! We will be open from 9 AM to 9 PM for an equally snowy Christmas Day 🎄🎄",
+      "fetched_at": "2026-12-24T23:33:53+00:00"
     }
   }
 }
