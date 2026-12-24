@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:27:42+00:00",
+  "generated_at": "2026-12-24T14:28:19+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-24T13:27:42+00:00"
+      "fetched_at": "2026-12-24T14:28:19+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "17°F",
       "temp_label": "summit sensor",
-      "wind": "34–73 mph WNW",
+      "wind": "32–69 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
-      "fetched_at": "2026-12-24T13:27:42+00:00"
+      "fetched_at": "2026-12-24T14:28:19+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -108,7 +108,7 @@
         ],
         [
           "Mid",
-          "24°F · wind 24 mph SW"
+          "25°F · wind 26 mph SW"
         ],
         [
           "Summit",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "5:05 AM: Good morning!! The Eve of Christmas brings forth a stormy day, with snow (mostly) and gusty winds. We are open from 9 AM to 4 PM. Come on up and join us for a great day on the slopes!!",
-      "fetched_at": "2026-12-24T13:27:42+00:00"
+      "fetched_at": "2026-12-24T14:28:19+00:00"
     }
   }
 }
