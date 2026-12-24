@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:20:50+00:00",
+  "generated_at": "2026-12-24T03:21:27+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-24T02:20:50+00:00"
+      "fetched_at": "2026-12-24T03:21:27+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "30–63 mph WNW",
+      "wind": "30–65 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
-      "fetched_at": "2026-12-24T02:20:50+00:00"
+      "fetched_at": "2026-12-24T03:21:27+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "35 mph S",
+      "wind": "43 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "23°F · wind 19 mph SW"
+          "25°F · wind 22 mph SW"
         ],
         [
           "Summit",
-          "23°F · wind 35 mph S"
+          "23°F · wind 43 mph S"
         ]
       ],
       "status": "3:17 PM: The sun is going down and the lights are turning up. We're open until 9 PM for your skiing and riding pleasure!",
-      "fetched_at": "2026-12-24T02:20:50+00:00"
+      "fetched_at": "2026-12-24T03:21:27+00:00"
     }
   }
 }
