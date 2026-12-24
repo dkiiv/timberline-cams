@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:18:58+00:00",
+  "generated_at": "2026-12-24T00:19:35+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-23T23:18:58+00:00"
+      "fetched_at": "2026-12-24T00:19:35+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "16°F",
+      "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "31–70 mph WNW",
+      "wind": "32–62 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Wednesday, December 23rd. 7:30am. Happy Holiday Humpday fellow Snow-Stars! We start the day off with a crisp air temperature of 14°F at the lodge, increasing to about 26°F as the day unfolds, with a partly cloudy, wispy skies predicted throughout the day. Overnight temperatures stayed nice and cold, giving us a snow te",
-      "fetched_at": "2026-12-23T23:18:58+00:00"
+      "fetched_at": "2026-12-24T00:19:35+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "22°F",
+      "temp": "23°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "36 mph S",
+      "wind": "38 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "28°F · wind 2 mph SW"
+          "30°F · wind 2 mph SW"
         ],
         [
           "Mid",
-          "22°F · wind 18 mph SW"
+          "23°F · wind 19 mph W"
         ],
         [
           "Summit",
-          "22°F · wind 36 mph S"
+          "23°F · wind 38 mph S"
         ]
       ],
-      "status": "12:51 PM: The Main lot has reopened. Mostly clear skies and light wind. We're open until 9 PM so come on up!",
-      "fetched_at": "2026-12-23T23:18:58+00:00"
+      "status": "3:17 PM: The sun is going down and the lights are turning up. We're open until 9 PM for your skiing and riding pleasure!",
+      "fetched_at": "2026-12-24T00:19:35+00:00"
     }
   }
 }
