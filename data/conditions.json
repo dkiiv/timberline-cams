@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:29:33+00:00",
+  "generated_at": "2026-12-24T17:30:10+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-24T16:29:33+00:00"
+      "fetched_at": "2026-12-24T17:30:10+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "16°F",
       "temp_label": "summit sensor",
-      "wind": "31–71 mph W",
+      "wind": "39–80 mph WSW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "December 24th. 7:30am. Merry X-Mas Eve, Nordies! We start this lovely long holiday weekend junior off with an air temperature of 26°F at the lodge, increasing to about 31°F before the afternoon weather rolls in. Breezy, overcast skies are welcoming us in this morning, with a fury of fabulous flakes predicted to usher i",
-      "fetched_at": "2026-12-24T16:29:33+00:00"
+      "fetched_at": "2026-12-24T17:30:10+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "24°F · wind 32 mph SW"
+          "25°F · wind 29 mph SW"
         ],
         [
           "Summit",
           "24°F · wind 0 mph"
         ]
       ],
-      "status": "8:11 AM: Good morning!! The Eve of Christmas brings forth a stormy day, with snow (mostly) and gusty winds. We are open from 9 AM to 4 PM. Come on up and join us for a great day on the slopes!!",
-      "fetched_at": "2026-12-24T16:29:33+00:00"
+      "status": "8:55 AM: Main Lot full. Parking Sunrise. Good morning!! The Eve of Christmas brings forth a stormy day, with snow (mostly) and gusty winds. We are open from 9 AM to 4 PM. Come on up and join us for a great day on the slopes!!",
+      "fetched_at": "2026-12-24T17:30:10+00:00"
     }
   }
 }
