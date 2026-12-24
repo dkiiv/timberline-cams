@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:28:56+00:00",
+  "generated_at": "2026-12-24T16:26:44+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-24T15:28:56+00:00"
+      "fetched_at": "2026-12-24T16:26:44+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "16°F",
       "temp_label": "summit sensor",
-      "wind": "31–72 mph W",
+      "wind": "31–71 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -89,11 +89,11 @@
         ],
         [
           "Season Total",
-          "79″"
+          "49″"
         ]
       ],
-      "status": "7:00 Update: Happy Holidays! We received a trace of snow overnight and are expecting 6\"-10\" throughout the day. Today's forecast calls for cloudy skies and temps in the twenties with strong winds in the morning that will decrease into the afternoon. Santa Claus will be on the slopes today from 10 AM to 2 PM passing out",
-      "fetched_at": "2026-12-24T15:28:56+00:00"
+      "status": "December 24th. 7:30am. Merry X-Mas Eve, Nordies! We start this lovely long holiday weekend junior off with an air temperature of 26°F at the lodge, increasing to about 31°F before the afternoon weather rolls in. Breezy, overcast skies are welcoming us in this morning, with a fury of fabulous flakes predicted to usher i",
+      "fetched_at": "2026-12-24T16:26:44+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "24°F · wind 29 mph SW"
+          "24°F · wind 32 mph SW"
         ],
         [
           "Summit",
           "24°F · wind 0 mph"
         ]
       ],
-      "status": "5:05 AM: Good morning!! The Eve of Christmas brings forth a stormy day, with snow (mostly) and gusty winds. We are open from 9 AM to 4 PM. Come on up and join us for a great day on the slopes!!",
-      "fetched_at": "2026-12-24T15:28:56+00:00"
+      "status": "8:11 AM: Good morning!! The Eve of Christmas brings forth a stormy day, with snow (mostly) and gusty winds. We are open from 9 AM to 4 PM. Come on up and join us for a great day on the slopes!!",
+      "fetched_at": "2026-12-24T16:26:44+00:00"
     }
   }
 }
