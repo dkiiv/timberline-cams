@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:42:01+00:00",
+  "generated_at": "2026-12-25T13:42:39+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T12:42:01+00:00"
+      "fetched_at": "2026-12-25T13:42:39+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "12–19 mph N",
+      "wind": "14–21 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "December 24th. 7:30am. Merry X-Mas Eve, Nordies! We start this lovely long holiday weekend junior off with an air temperature of 26°F at the lodge, increasing to about 31°F before the afternoon weather rolls in. Breezy, overcast skies are welcoming us in this morning, with a fury of fabulous flakes predicted to usher i",
-      "fetched_at": "2026-12-25T12:42:01+00:00"
+      "fetched_at": "2026-12-25T13:42:39+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "21°F · wind 18 mph SW"
+          "21°F · wind 16 mph SW"
         ],
         [
           "Summit",
           "20°F · wind 0 mph"
         ]
       ],
-      "status": "2:40 PM: Big shoutout to everyone who joined us for a snowy Christmas Eve up on the slopes! We will be open from 9 AM to 9 PM for an equally snowy Christmas Day 🎄🎄",
-      "fetched_at": "2026-12-25T12:42:01+00:00"
+      "status": "5:00 AM: Merry Christmas from our Meadows family to yours! After a few morning flurries, expect a bluebird day with a couple inches of fresh snow overnight and plenty of sunshine throughout most of the day. Breezy west winds during the morning will calm during the afternoon hours. We are open from 9 AM to 9 PM. Come on",
+      "fetched_at": "2026-12-25T13:42:39+00:00"
     }
   }
 }
