@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:35:07+00:00",
+  "generated_at": "2026-12-25T02:30:31+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T01:35:07+00:00"
+      "fetched_at": "2026-12-25T02:30:31+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,18 +93,18 @@
         ]
       ],
       "status": "December 24th. 7:30am. Merry X-Mas Eve, Nordies! We start this lovely long holiday weekend junior off with an air temperature of 26°F at the lodge, increasing to about 31°F before the afternoon weather rolls in. Breezy, overcast skies are welcoming us in this morning, with a fury of fabulous flakes predicted to usher i",
-      "fetched_at": "2026-12-25T01:35:07+00:00"
+      "fetched_at": "2026-12-25T02:30:31+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "23°F",
+      "temp": "22°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 11 mph S"
+          "30°F · wind 12 mph S"
         ],
         [
           "Mid",
@@ -112,11 +112,11 @@
         ],
         [
           "Summit",
-          "23°F · wind 0 mph"
+          "22°F · wind 0 mph"
         ]
       ],
       "status": "2:40 PM: Big shoutout to everyone who joined us for a snowy Christmas Eve up on the slopes! We will be open from 9 AM to 9 PM for an equally snowy Christmas Day 🎄🎄",
-      "fetched_at": "2026-12-25T01:35:07+00:00"
+      "fetched_at": "2026-12-25T02:30:31+00:00"
     }
   }
 }
