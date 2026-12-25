@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-25T14:43:16+00:00",
+  "generated_at": "2026-12-25T15:43:54+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "28°",
+      "temp": "25°",
       "temp_label": "lodge temp",
-      "wind": "11 mph W",
+      "wind": "9 mph W",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "7”"
+          "0”"
         ],
         [
           "24 Hours",
-          "7”"
+          "9”"
         ],
         [
           "72 Hours",
-          "17”"
+          "14”"
         ],
         [
           "Base Depth at 6,000'",
@@ -26,11 +26,11 @@
         ],
         [
           "Season Total",
-          "134”"
+          "143”"
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T14:43:16+00:00"
+      "fetched_at": "2026-12-25T15:43:54+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,32 +68,32 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "14–21 mph N",
+      "wind": "14–23 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "36″"
+          "38″"
         ],
         [
           "24h snow",
-          "0″"
+          "4″"
         ],
         [
           "48h snow",
-          "1″"
+          "4″"
         ],
         [
           "72h snow",
-          "10″"
+          "5″"
         ],
         [
           "Season Total",
-          "49″"
+          "53″"
         ]
       ],
-      "status": "December 24th. 7:30am. Merry X-Mas Eve, Nordies! We start this lovely long holiday weekend junior off with an air temperature of 26°F at the lodge, increasing to about 31°F before the afternoon weather rolls in. Breezy, overcast skies are welcoming us in this morning, with a fury of fabulous flakes predicted to usher i",
-      "fetched_at": "2026-12-25T14:43:16+00:00"
+      "status": "Friday, December 25th. 7:30am 'Twas the night before Christmas, when all through the lodge Not a creature was stirring, except for one podge. He arrived in the darkness and donned a warm hat Inspected the conditions and fired up the cat. Two inches of fresh powder frosted the mountain in white The air temp read 23 whil",
+      "fetched_at": "2026-12-25T15:43:54+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,11 +104,11 @@
       "stats": [
         [
           "Base",
-          "27°F · wind 7 mph SW"
+          "27°F · wind 6 mph SE"
         ],
         [
           "Mid",
-          "22°F · wind 15 mph SW"
+          "21°F · wind 15 mph SW"
         ],
         [
           "Summit",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "5:00 AM: Merry Christmas from our Meadows family to yours! After a few morning flurries, expect a bluebird day with a couple inches of fresh snow overnight and plenty of sunshine throughout most of the day. Breezy west winds during the morning will calm during the afternoon hours. We are open from 9 AM to 9 PM. Come on",
-      "fetched_at": "2026-12-25T14:43:16+00:00"
+      "fetched_at": "2026-12-25T15:43:54+00:00"
     }
   }
 }
