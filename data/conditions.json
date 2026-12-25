@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:41:28+00:00",
+  "generated_at": "2026-12-25T17:45:10+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T17:41:28+00:00"
+      "fetched_at": "2026-12-25T17:45:10+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Friday, December 25th. 7:30am 'Twas the night before Christmas, when all through the lodge Not a creature was stirring, except for one podge. He arrived in the darkness and donned a warm hat Inspected the conditions and fired up the cat. Two inches of fresh powder frosted the mountain in white The air temp read 23 whil",
-      "fetched_at": "2026-12-25T17:41:28+00:00"
+      "fetched_at": "2026-12-25T17:45:10+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "8:59 AM: Merry Christmas from our Meadows family to yours! After a few morning flurries, expect a bluebird day with a couple inches of fresh snow overnight and plenty of sunshine throughout most of the day. Breezy west winds during the morning will calm during the afternoon hours. We are open until 9 PM. Come on up and",
-      "fetched_at": "2026-12-25T17:41:28+00:00"
+      "fetched_at": "2026-12-25T17:45:10+00:00"
     }
   }
 }
