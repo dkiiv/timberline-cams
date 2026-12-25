@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:46:24+00:00",
+  "generated_at": "2026-12-25T20:47:02+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T19:46:24+00:00"
+      "fetched_at": "2026-12-25T20:47:02+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "16°F",
+      "temp": "17°F",
       "temp_label": "summit sensor",
-      "wind": "12–23 mph NNW",
+      "wind": "11–22 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Friday, December 25th. 7:30am 'Twas the night before Christmas, when all through the lodge Not a creature was stirring, except for one podge. He arrived in the darkness and donned a warm hat Inspected the conditions and fired up the cat. Two inches of fresh powder frosted the mountain in white The air temp read 23 whil",
-      "fetched_at": "2026-12-25T19:46:24+00:00"
+      "fetched_at": "2026-12-25T20:47:02+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "25°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 6 mph S"
+          "30°F · wind 4 mph S"
         ],
         [
           "Mid",
-          "23°F · wind 15 mph W"
+          "24°F · wind 20 mph W"
         ],
         [
           "Summit",
-          "24°F · wind 0 mph"
+          "25°F · wind 0 mph"
         ]
       ],
-      "status": "11:09 AM: Main lot full. Parking Sunrise. Merry Christmas from our Meadows family to yours! We are open until 9 PM. Come on up and celebrate a beautiful day on the slopes with us!! 🎄🎄",
-      "fetched_at": "2026-12-25T19:46:24+00:00"
+      "status": "12:26 PM: Main lot full. Parking Sunrise. Merry Christmas from our Meadows family to yours! HRE is open! We are open until 9 PM. Come on up and celebrate a beautiful day on the slopes with us!! 🎄🎄",
+      "fetched_at": "2026-12-25T20:47:02+00:00"
     }
   }
 }
