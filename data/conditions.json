@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:44:31+00:00",
+  "generated_at": "2026-12-25T17:41:28+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T16:44:31+00:00"
+      "fetched_at": "2026-12-25T17:41:28+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "14–23 mph N",
+      "wind": "14–25 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Friday, December 25th. 7:30am 'Twas the night before Christmas, when all through the lodge Not a creature was stirring, except for one podge. He arrived in the darkness and donned a warm hat Inspected the conditions and fired up the cat. Two inches of fresh powder frosted the mountain in white The air temp read 23 whil",
-      "fetched_at": "2026-12-25T16:44:31+00:00"
+      "fetched_at": "2026-12-25T17:41:28+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "20°F",
+      "temp": "22°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 6 mph SE"
+          "28°F · wind 6 mph SE"
         ],
         [
           "Mid",
-          "22°F · wind 16 mph SW"
+          "22°F · wind 14 mph SW"
         ],
         [
           "Summit",
-          "20°F · wind 0 mph"
+          "22°F · wind 0 mph"
         ]
       ],
-      "status": "5:00 AM: Merry Christmas from our Meadows family to yours! After a few morning flurries, expect a bluebird day with a couple inches of fresh snow overnight and plenty of sunshine throughout most of the day. Breezy west winds during the morning will calm during the afternoon hours. We are open from 9 AM to 9 PM. Come on",
-      "fetched_at": "2026-12-25T16:44:31+00:00"
+      "status": "8:59 AM: Merry Christmas from our Meadows family to yours! After a few morning flurries, expect a bluebird day with a couple inches of fresh snow overnight and plenty of sunshine throughout most of the day. Breezy west winds during the morning will calm during the afternoon hours. We are open until 9 PM. Come on up and",
+      "fetched_at": "2026-12-25T17:41:28+00:00"
     }
   }
 }
