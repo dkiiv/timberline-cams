@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T09:48:51+00:00",
+  "generated_at": "2026-12-26T16:18:28+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "22°",
+      "temp": "25°",
       "temp_label": "lodge temp",
       "wind": "7 mph NE",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "6”"
+          "1”"
         ],
         [
           "24 Hours",
-          "12”"
+          "6”"
         ],
         [
           "72 Hours",
-          "17”"
+          "29”"
         ],
         [
           "Base Depth at 6,000'",
-          "81”"
+          "74”"
         ],
         [
           "Season Total",
-          "150”"
+          "156”"
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-26T09:48:51+00:00"
+      "fetched_at": "2026-12-26T16:18:28+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -77,46 +77,46 @@
         ],
         [
           "24h snow",
-          "4″"
+          "3″"
         ],
         [
           "48h snow",
-          "4″"
+          "7″"
         ],
         [
           "72h snow",
-          "5″"
+          "7″"
         ],
         [
           "Season Total",
-          "53″"
+          "86″"
         ]
       ],
-      "status": "Friday, December 25th. 7:30am 'Twas the night before Christmas, when all through the lodge Not a creature was stirring, except for one podge. He arrived in the darkness and donned a warm hat Inspected the conditions and fired up the cat. Two inches of fresh powder frosted the mountain in white The air temp read 23 whil",
-      "fetched_at": "2026-12-26T09:48:51+00:00"
+      "status": "7:00 AM Update: Good Morning Mt. Bachelor! We're seeing very strong winds this morning that are expected to die down in the next few hours. We received 2\" overnight, with the potential for an additional 6\" or more today! We expect a busy holiday weekend, with activities for everyone happening across the resort. [Backco",
+      "fetched_at": "2026-12-26T16:18:28+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "20°F",
+      "temp": "21°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "3 mph SE",
+      "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "25°F · wind 19 mph N"
+          "28°F · wind 7 mph NE"
         ],
         [
           "Mid",
-          "21°F · wind 10 mph SW"
+          "22°F · wind 17 mph SW"
         ],
         [
           "Summit",
-          "20°F · wind 3 mph SE"
+          "21°F · wind 0 mph"
         ]
       ],
-      "status": "2:04 PM: The Main lot has reopened. Merry Christmas from our Meadows family to yours! We are open until 9 PM. Come on up and celebrate a beautiful day on the slopes with us!! 🎄🎄",
-      "fetched_at": "2026-12-26T09:48:51+00:00"
+      "status": "4:50 AM: It's snowing, and it's not going to stop today! Come on up and join us for a snowy day on the slopes. We're here 9 AM - 9 PM. HRE lift is back and opens at 8:30 AM. See you soon! Value passes work starting at 1 PM - today is a peak day.",
+      "fetched_at": "2026-12-26T16:18:28+00:00"
     }
   }
 }
