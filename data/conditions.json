@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:18:28+00:00",
+  "generated_at": "2026-12-26T20:49:51+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-26T16:18:28+00:00"
+      "fetched_at": "2026-12-26T20:49:51+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "--",
+      "temp": "20°F",
       "temp_label": "summit sensor",
-      "wind": "--",
+      "wind": "10–31 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -89,34 +89,34 @@
         ],
         [
           "Season Total",
-          "86″"
+          "56″"
         ]
       ],
-      "status": "7:00 AM Update: Good Morning Mt. Bachelor! We're seeing very strong winds this morning that are expected to die down in the next few hours. We received 2\" overnight, with the potential for an additional 6\" or more today! We expect a busy holiday weekend, with activities for everyone happening across the resort. [Backco",
-      "fetched_at": "2026-12-26T16:18:28+00:00"
+      "status": "Saturday, December 26th 7:30 a.m. Good morning from the Mt. Bachelor Nordic Center! We hope you had a wonderful Christmas filled with good company, good cheer, and a little holiday magic. The holiday weekend is still in full swing, and we're looking forward to welcoming you back to the trails for some great winter skii",
+      "fetched_at": "2026-12-26T20:49:51+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "21°F",
+      "temp": "26°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "28°F · wind 7 mph NE"
+          "30°F · wind 8 mph SE"
         ],
         [
           "Mid",
-          "22°F · wind 17 mph SW"
+          "24°F · wind 29 mph SW"
         ],
         [
           "Summit",
-          "21°F · wind 0 mph"
+          "26°F · wind 0 mph"
         ]
       ],
-      "status": "4:50 AM: It's snowing, and it's not going to stop today! Come on up and join us for a snowy day on the slopes. We're here 9 AM - 9 PM. HRE lift is back and opens at 8:30 AM. See you soon! Value passes work starting at 1 PM - today is a peak day.",
-      "fetched_at": "2026-12-26T16:18:28+00:00"
+      "status": "12:26 PM: Main lot full. Parking Sunrise and HRM. It's been lightly snowing most of the day. Come on up and join us for a snowy day on the slopes. See you soon! Value passes work starting at 1 PM - today is a Peak Day. We're open until 9 PM.",
+      "fetched_at": "2026-12-26T20:49:51+00:00"
     }
   }
 }
