@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T22:48:01+00:00",
+  "generated_at": "2026-12-26T02:56:50+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "29°",
+      "temp": "24°",
       "temp_label": "lodge temp",
-      "wind": "2 mph SW",
+      "wind": "4 mph E",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-25T22:48:01+00:00"
+      "fetched_at": "2026-12-26T02:56:50+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "19°F",
+      "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "12–24 mph NNE",
+      "wind": "9–15 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Friday, December 25th. 7:30am 'Twas the night before Christmas, when all through the lodge Not a creature was stirring, except for one podge. He arrived in the darkness and donned a warm hat Inspected the conditions and fired up the cat. Two inches of fresh powder frosted the mountain in white The air temp read 23 whil",
-      "fetched_at": "2026-12-25T22:48:01+00:00"
+      "fetched_at": "2026-12-26T02:56:50+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "25°F",
+      "temp": "18°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 1 mph S"
+          "27°F · wind 2 mph N"
         ],
         [
           "Mid",
-          "23°F · wind 17 mph SW"
+          "21°F · wind 16 mph SW"
         ],
         [
           "Summit",
-          "25°F · wind 0 mph"
+          "18°F · wind 0 mph"
         ]
       ],
       "status": "2:04 PM: The Main lot has reopened. Merry Christmas from our Meadows family to yours! We are open until 9 PM. Come on up and celebrate a beautiful day on the slopes with us!! 🎄🎄",
-      "fetched_at": "2026-12-25T22:48:01+00:00"
+      "fetched_at": "2026-12-26T02:56:50+00:00"
     }
   }
 }
