@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:07:27+00:00",
+  "generated_at": "2026-12-27T14:29:11+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-27T07:07:27+00:00"
+      "fetched_at": "2026-12-27T14:29:11+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "14°F",
+      "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "16–31 mph NW",
+      "wind": "15–30 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Saturday, December 26th 7:30 a.m. Good morning from the Mt. Bachelor Nordic Center! We hope you had a wonderful Christmas filled with good company, good cheer, and a little holiday magic. The holiday weekend is still in full swing, and we're looking forward to welcoming you back to the trails for some great winter skii",
-      "fetched_at": "2026-12-27T07:07:27+00:00"
+      "fetched_at": "2026-12-27T14:29:11+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "19°F",
+      "temp": "21°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 15 mph SE"
+          "27°F · wind 4 mph SW"
         ],
         [
           "Mid",
-          "21°F · wind 25 mph SW"
+          "22°F · wind 20 mph W"
         ],
         [
           "Summit",
-          "19°F · wind 0 mph"
+          "21°F · wind 0 mph"
         ]
       ],
-      "status": "3:33 PM: It was a fun, snowy and quiet day on the mountain. We are turning on the night lights so you can ski and ride until 9 PM tonight!",
-      "fetched_at": "2026-12-27T07:07:27+00:00"
+      "status": "5:28 AM: Cloudy sky and moderately strong wind. Stellar groom, dry weather, and sunshine in the forecast... Wow! HRE lift opens at 8:30am. Value passes work after 1pm. Resort hours: 9am-9pm. See you soon!",
+      "fetched_at": "2026-12-27T14:29:11+00:00"
     }
   }
 }
