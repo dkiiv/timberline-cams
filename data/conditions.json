@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-27T14:29:11+00:00",
+  "generated_at": "2026-12-27T19:41:13+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "28°",
+      "temp": "25°",
       "temp_label": "lodge temp",
-      "wind": "14 mph W",
+      "wind": "8 mph NW",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "1”"
+          "0”"
         ],
         [
           "24 Hours",
-          "6”"
+          "10”"
         ],
         [
           "72 Hours",
-          "29”"
+          "16”"
         ],
         [
           "Base Depth at 6,000'",
-          "74”"
+          "78”"
         ],
         [
           "Season Total",
-          "156”"
+          "166”"
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-27T14:29:11+00:00"
+      "fetched_at": "2026-12-27T19:41:13+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,57 +66,57 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "15°F",
+      "temp": "16°F",
       "temp_label": "summit sensor",
-      "wind": "15–30 mph N",
+      "wind": "11–19 mph NNE",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "38″"
+          "41″"
         ],
         [
           "24h snow",
-          "3″"
+          "6″"
         ],
         [
           "48h snow",
-          "7″"
+          "9″"
         ],
         [
           "72h snow",
-          "7″"
+          "13″"
         ],
         [
           "Season Total",
-          "56″"
+          "62″"
         ]
       ],
-      "status": "Saturday, December 26th 7:30 a.m. Good morning from the Mt. Bachelor Nordic Center! We hope you had a wonderful Christmas filled with good company, good cheer, and a little holiday magic. The holiday weekend is still in full swing, and we're looking forward to welcoming you back to the trails for some great winter skii",
-      "fetched_at": "2026-12-27T14:29:11+00:00"
+      "status": "Sunday, December 27th. 7:30am. Good morning and happy Sunday, fellow Nords! Today is shaping up to be one for the books as our snow saints have graced us with a refreshing 2\" of luscious white wonder overnight❄️! With partly cloudy skies, a current air temperature of 23°F and a high of 30°F, it's going to be a true sno",
+      "fetched_at": "2026-12-27T19:41:13+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "21°F",
+      "temp": "25°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 4 mph SW"
+          "30°F · wind 4 mph SE"
         ],
         [
           "Mid",
-          "22°F · wind 20 mph W"
+          "24°F · wind 11 mph SW"
         ],
         [
           "Summit",
-          "21°F · wind 0 mph"
+          "25°F · wind 0 mph"
         ]
       ],
-      "status": "5:28 AM: Cloudy sky and moderately strong wind. Stellar groom, dry weather, and sunshine in the forecast... Wow! HRE lift opens at 8:30am. Value passes work after 1pm. Resort hours: 9am-9pm. See you soon!",
-      "fetched_at": "2026-12-27T14:29:11+00:00"
+      "status": "9:14 AM: Main and Sunrise lots full. Parking HRM. Cloudy sky. lighttttt flurries and moderate wind. Stellar groom, dry weather, and sunshine in the forecast... Wow! HRE lift opens at 8:30 AM. Value passes work after 1 PM. Resort hours: 9 AM - 9 PM. See you soon!",
+      "fetched_at": "2026-12-27T19:41:13+00:00"
     }
   }
 }
