@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T19:41:13+00:00",
+  "generated_at": "2026-12-27T23:46:41+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "25°",
+      "temp": "27°",
       "temp_label": "lodge temp",
-      "wind": "8 mph NW",
+      "wind": "6 mph SE",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-27T19:41:13+00:00"
+      "fetched_at": "2026-12-27T23:46:41+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "16°F",
       "temp_label": "summit sensor",
-      "wind": "11–19 mph NNE",
+      "wind": "11–19 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Sunday, December 27th. 7:30am. Good morning and happy Sunday, fellow Nords! Today is shaping up to be one for the books as our snow saints have graced us with a refreshing 2\" of luscious white wonder overnight❄️! With partly cloudy skies, a current air temperature of 23°F and a high of 30°F, it's going to be a true sno",
-      "fetched_at": "2026-12-27T19:41:13+00:00"
+      "fetched_at": "2026-12-27T23:46:41+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "25°F",
+      "temp": "24°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "0 mph",
+      "wind": "5 mph S",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 4 mph SE"
+          "32°F · wind 6 mph NE"
         ],
         [
           "Mid",
-          "24°F · wind 11 mph SW"
+          "21°F · wind 8 mph SW"
         ],
         [
           "Summit",
-          "25°F · wind 0 mph"
+          "24°F · wind 5 mph S"
         ]
       ],
-      "status": "9:14 AM: Main and Sunrise lots full. Parking HRM. Cloudy sky. lighttttt flurries and moderate wind. Stellar groom, dry weather, and sunshine in the forecast... Wow! HRE lift opens at 8:30 AM. Value passes work after 1 PM. Resort hours: 9 AM - 9 PM. See you soon!",
-      "fetched_at": "2026-12-27T19:41:13+00:00"
+      "status": "3:03 PM: What a day so far! We had Vista and Jacks Woods open. And now we're gearing up for riding under the lights. We're open until 9 PM. See you soon!",
+      "fetched_at": "2026-12-27T23:46:41+00:00"
     }
   }
 }
