@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:46:41+00:00",
+  "generated_at": "2026-12-28T06:12:53+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-27T23:46:41+00:00"
+      "fetched_at": "2026-12-28T06:12:53+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "16°F",
+      "temp": "17°F",
       "temp_label": "summit sensor",
-      "wind": "11–19 mph N",
+      "wind": "69–86 mph SW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Sunday, December 27th. 7:30am. Good morning and happy Sunday, fellow Nords! Today is shaping up to be one for the books as our snow saints have graced us with a refreshing 2\" of luscious white wonder overnight❄️! With partly cloudy skies, a current air temperature of 23°F and a high of 30°F, it's going to be a true sno",
-      "fetched_at": "2026-12-27T23:46:41+00:00"
+      "fetched_at": "2026-12-28T06:12:53+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "21°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "5 mph S",
+      "wind": "1 mph SE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "32°F · wind 6 mph NE"
+          "28°F · wind 12 mph N"
         ],
         [
           "Mid",
-          "21°F · wind 8 mph SW"
+          "22°F · wind 11 mph SW"
         ],
         [
           "Summit",
-          "24°F · wind 5 mph S"
+          "21°F · wind 1 mph SE"
         ]
       ],
       "status": "3:03 PM: What a day so far! We had Vista and Jacks Woods open. And now we're gearing up for riding under the lights. We're open until 9 PM. See you soon!",
-      "fetched_at": "2026-12-27T23:46:41+00:00"
+      "fetched_at": "2026-12-28T06:12:53+00:00"
     }
   }
 }
