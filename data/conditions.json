@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T17:11:28+00:00",
+  "generated_at": "2026-12-29T22:43:19+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "28°",
+      "temp": "27°",
       "temp_label": "lodge temp",
-      "wind": "4 mph S",
+      "wind": "12 mph E",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-29T17:11:28+00:00"
+      "fetched_at": "2026-12-29T22:43:19+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "17°F",
+      "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "5–11 mph NNW",
+      "wind": "14–38 mph N",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,18 +93,18 @@
         ]
       ],
       "status": "Tuesday, December 29th. 7:30am. Good morning, fellow snow seekers! Wowza, today is shaping up to be a stunning display of striking strides and gorgeous glides! With cloudy, breezy skies and lightly falling flakes throughout the day, we start off with an air temperature of 26°F and a high of 33°F before the day wraps up",
-      "fetched_at": "2026-12-29T17:11:28+00:00"
+      "fetched_at": "2026-12-29T22:43:19+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "25°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "11 mph NE",
+      "wind": "14 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 8 mph E"
+          "30°F · wind 12 mph E"
         ],
         [
           "Mid",
@@ -112,11 +112,11 @@
         ],
         [
           "Summit",
-          "24°F · wind 11 mph NE"
+          "25°F · wind 14 mph NE"
         ]
       ],
-      "status": "8:29AM: Main lot is full, parking Sunrise and HRM. A touch of fresh snow overnight has our grooming crew sporting some big smiles on this Tuesday morning, as the forecast calls for more accumulation today which will bury their beautiful corduroy creations. Off the groom it's deep snow safety season, so bring a buddy an",
-      "fetched_at": "2026-12-29T17:11:28+00:00"
+      "status": "1pm : All lots are open. Heather Canyon is open Twilight to Lift Line. It is snowing!! Off the groom it's deep snow safety season, so bring a buddy and join us for some spectacular snow riding! We're here from 9 AM to 4 PM today, with Nordic open, too. We'll see you soon!",
+      "fetched_at": "2026-12-29T22:43:19+00:00"
     }
   }
 }
