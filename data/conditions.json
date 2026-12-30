@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-30T13:55:38+00:00",
+  "generated_at": "2026-12-30T14:56:16+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "27°",
+      "temp": "25°",
       "temp_label": "lodge temp",
-      "wind": "SE",
+      "wind": "5 mph E",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "4”"
+          "0”"
         ],
         [
           "24 Hours",
-          "5”"
+          "4”"
         ],
         [
           "72 Hours",
-          "6”"
+          "5”"
         ],
         [
           "Base Depth at 6,000'",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T13:55:38+00:00"
+      "fetched_at": "2026-12-30T14:56:16+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,57 +66,57 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "16°F",
+      "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "10–18 mph E",
+      "wind": "12–19 mph NE",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "41″"
+          "44″"
         ],
         [
           "24h snow",
-          "2″"
+          "5″"
         ],
         [
           "48h snow",
-          "4″"
+          "7″"
         ],
         [
           "72h snow",
-          "10″"
+          "13″"
         ],
         [
           "Season Total",
-          "66″"
+          "99″"
         ]
       ],
-      "status": "Tuesday, December 29th. 7:30am. Good morning, fellow snow seekers! Wowza, today is shaping up to be a stunning display of striking strides and gorgeous glides! With cloudy, breezy skies and lightly falling flakes throughout the day, we start off with an air temperature of 26°F and a high of 33°F before the day wraps up",
-      "fetched_at": "2026-12-30T13:55:38+00:00"
+      "status": "7:00 Update: We received a trace of snow overnight and are expecting snow showers throughout the day. The skies will be cloudy with temps in the mid-twenties all day. Strong winds are expected again this morning and may impact lift operations, check back here for updates. Lava Tube carpet is open to the public and loca",
+      "fetched_at": "2026-12-30T14:56:16+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "21°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "18 mph NE",
+      "wind": "12 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 2 mph SW"
+          "27°F · wind 4 mph W"
         ],
         [
           "Mid",
-          "22°F · wind 14 mph SW"
+          "22°F · wind 10 mph SW"
         ],
         [
           "Summit",
-          "21°F · wind 18 mph NE"
+          "21°F · wind 12 mph NE"
         ]
       ],
       "status": "5:15 AM: Good morning! Clear skies, moderate winds, and cool temperatures are setting us up for an excellent day of schussing on the slopes. The groom is very nice packed powder, with just a touch of snow on top in places. Off the groom there's fresh snow over tracked snow, with deep stashes in places that call for som",
-      "fetched_at": "2026-12-30T13:55:38+00:00"
+      "fetched_at": "2026-12-30T14:56:16+00:00"
     }
   }
 }
