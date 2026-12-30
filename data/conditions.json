@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:00:46+00:00",
+  "generated_at": "2026-12-30T23:01:24+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T22:00:46+00:00"
+      "fetched_at": "2026-12-30T23:01:24+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "19°F",
+      "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "15–66 mph W",
+      "wind": "23–125 mph WSW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-30T22:00:46+00:00"
+      "fetched_at": "2026-12-30T23:01:24+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "27°F",
+      "temp": "26°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "22 mph NE",
+      "wind": "32 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 6 mph SW"
+          "30°F · wind 9 mph SW"
         ],
         [
           "Mid",
-          "25°F · wind 20 mph SW"
+          "24°F · wind 26 mph SW"
         ],
         [
           "Summit",
-          "27°F · wind 22 mph NE"
+          "26°F · wind 32 mph NE"
         ]
       ],
       "status": "1:32 PM: Main Lot has reopened; all lots are now open. We're open until 9 PM today so you can shred to your heart's content. Grab your buddy and your gear and get up here! A reminder that it is a Peak Day, so Value Passes are valid starting at 1 PM. Please note that we have very limited availability for walk-in rentals",
-      "fetched_at": "2026-12-30T22:00:46+00:00"
+      "fetched_at": "2026-12-30T23:01:24+00:00"
     }
   }
 }
