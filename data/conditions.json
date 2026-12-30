@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:48:38+00:00",
+  "generated_at": "2026-12-30T03:29:27+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T02:48:38+00:00"
+      "fetched_at": "2026-12-30T03:29:27+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "19°F",
       "temp_label": "summit sensor",
-      "wind": "20–79 mph NE",
+      "wind": "16–122 mph NW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 29th. 7:30am. Good morning, fellow snow seekers! Wowza, today is shaping up to be a stunning display of striking strides and gorgeous glides! With cloudy, breezy skies and lightly falling flakes throughout the day, we start off with an air temperature of 26°F and a high of 33°F before the day wraps up",
-      "fetched_at": "2026-12-30T02:48:38+00:00"
+      "fetched_at": "2026-12-30T03:29:27+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "24°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "17 mph NE",
+      "wind": "18 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 7 mph SE"
+          "30°F · wind 4 mph SE"
         ],
         [
           "Mid",
-          "25°F · wind 16 mph SW"
+          "25°F · wind 14 mph SW"
         ],
         [
           "Summit",
-          "24°F · wind 17 mph NE"
+          "24°F · wind 18 mph NE"
         ]
       ],
       "status": "3:05 PM: Thanks for joining us on this snowy Tuesday! We'll be open Wednesday from 9 AM - 9 PM. A reminder that it is a Peak Day, so Value Passes are valid starting at 1 PM. Please note that we have very limited availability for walk-in rentals and demos, so we recommend reserving online in advance. Off the groom it's ",
-      "fetched_at": "2026-12-30T02:48:38+00:00"
+      "fetched_at": "2026-12-30T03:29:27+00:00"
     }
   }
 }
