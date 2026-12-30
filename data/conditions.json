@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:58:48+00:00",
+  "generated_at": "2026-12-30T19:27:31+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T18:58:48+00:00"
+      "fetched_at": "2026-12-30T19:27:31+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "17°F",
+      "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "4–6 mph NNE",
+      "wind": "8–23 mph ESE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-30T18:58:48+00:00"
+      "fetched_at": "2026-12-30T19:27:31+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "28°F · wind 8 mph SE"
+          "30°F · wind 8 mph S"
         ],
         [
           "Mid",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "10:46 AM: Vista is now open! Increasing snowfall. Main and Sunrise lots are full; parking HRM. We have mostly cloudy skies, light to moderate winds, and cool temperatures setting us up for an excellent day of schussing on the slopes. The groom is very nice packed powder, with just a touch of snow on top in places. Off ",
-      "fetched_at": "2026-12-30T18:58:48+00:00"
+      "fetched_at": "2026-12-30T19:27:31+00:00"
     }
   }
 }
