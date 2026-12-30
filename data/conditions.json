@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-29T22:43:19+00:00",
+  "generated_at": "2026-12-30T00:47:23+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
       "temp": "27°",
       "temp_label": "lodge temp",
-      "wind": "12 mph E",
+      "wind": "11 mph SE",
       "wind_label": "lodge wind",
       "stats": [
         [
           "Since 5am",
-          "0”"
+          "4”"
         ],
         [
           "24 Hours",
-          "1”"
+          "5”"
         ],
         [
           "72 Hours",
-          "1”"
+          "6”"
         ],
         [
           "Base Depth at 6,000'",
-          "74”"
+          "80”"
         ],
         [
           "Season Total",
-          "167”"
+          "172”"
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-29T22:43:19+00:00"
+      "fetched_at": "2026-12-30T00:47:23+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "18°F",
       "temp_label": "summit sensor",
-      "wind": "14–38 mph N",
+      "wind": "9–15 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 29th. 7:30am. Good morning, fellow snow seekers! Wowza, today is shaping up to be a stunning display of striking strides and gorgeous glides! With cloudy, breezy skies and lightly falling flakes throughout the day, we start off with an air temperature of 26°F and a high of 33°F before the day wraps up",
-      "fetched_at": "2026-12-29T22:43:19+00:00"
+      "fetched_at": "2026-12-30T00:47:23+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "25°F",
+      "temp": "24°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "14 mph NE",
+      "wind": "16 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "30°F · wind 12 mph E"
+          "30°F · wind 9 mph E"
         ],
         [
           "Mid",
-          "24°F · wind 10 mph SW"
+          "24°F · wind 14 mph SW"
         ],
         [
           "Summit",
-          "25°F · wind 14 mph NE"
+          "24°F · wind 16 mph NE"
         ]
       ],
-      "status": "1pm : All lots are open. Heather Canyon is open Twilight to Lift Line. It is snowing!! Off the groom it's deep snow safety season, so bring a buddy and join us for some spectacular snow riding! We're here from 9 AM to 4 PM today, with Nordic open, too. We'll see you soon!",
-      "fetched_at": "2026-12-29T22:43:19+00:00"
+      "status": "3:05 PM: Thanks for joining us on this snowy Tuesday! We'll be open Wednesday from 9 AM - 9 PM. A reminder that it is a Peak Day, so Value Passes are valid starting at 1 PM. Please note that we have very limited availability for walk-in rentals and demos, so we recommend reserving online in advance. Off the groom it's ",
+      "fetched_at": "2026-12-30T00:47:23+00:00"
     }
   }
 }
