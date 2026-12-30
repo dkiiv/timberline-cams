@@ -9,7 +9,7 @@ right of the conditions panel; deep-linkable with `#timberline`, `#skibowl`,
 
 | Resort | Cams | Conditions source | NWS gridpoint |
 |---|---|---|---|
-| Timberline Lodge | 8 JPEG polls (`timberlinelodge.com/snowcameras/`, ~20s cadence) + timelapse buffer | scrape `timberlinelodge.com/conditions/` | PQR/142,89 |
+| Timberline Lodge | 8 JPEG polls (`timberlinelodge.com/snowcameras/`, ~20s cadence) + 1 TripCheck road cam (US26 at Government Camp, `pid624`, updates every few min) + timelapse buffer | scrape `timberlinelodge.com/conditions/` | PQR/142,89 |
 | Mt. Hood Skibowl | 3 **provider video embeds** (Nest ×2, Verkada ×1 — no public still endpoint, so no timelapse) | JetEngine table on `skibowl.com/winter-condition-and-lift-status/` (staff-updated; WAF needs a curl-like UA) | PQR/141,88 |
 | Mt. Bachelor | 9 JPEG polls from the resort's own cam API (`api.mtbachelor.com/api/v1/cams/mtn/<id>`) + 2 TripCheck road cams | daily hand-written report + sensor table (`api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports` / `/sensors`) | PDT/23,40 |
 | Mt. Hood Meadows | 8 JPEG polls (wetmet.net frame.php ×7 + hdrelay snowstake snapshot) behind `skihood.com`'s webcam API | `www.skihood.com/api/weather/report` (3 elevation zones + daily bulletin; **no base depth published**) | PQR/144,88 |
@@ -40,7 +40,10 @@ Manual refresh of the job: `gh workflow run snow-report.yml -R dkiiv/timberline-
 ## Cam notes
 
 - Timberline publishes still frames only (~20s server-side refresh), so its wall is
-  a ~3 fps live view with a real-frame timelapse scrubber per card.
+  a ~3 fps live view with a real-frame timelapse scrubber per card. Its 9th tile is
+  ODOT TripCheck's US26 at Government Camp road cam (MP 54), from the same TripCheck
+  index the Bachelor road cams come from; it refreshes only every few minutes, so the
+  20s poll shows "no change" most ticks.
 - Bachelor's cam IDs were mapped from their webcams page; id 14 is the West Village
   snow stake (identified visually from a contact sheet of the unnamed API ids).
   Ids 4/6/7/15 were lens-iced-out at capture time and are deliberately excluded.

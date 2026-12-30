@@ -134,7 +134,7 @@
     </div>
   </section>
   <nav id="rail" aria-label="resorts">
-    <button class="rbtn" data-r="timberline">Timberline<small>lodge cams · 8</small></button>
+    <button class="rbtn" data-r="timberline">Timberline<small>lodge cams + road · 9</small></button>
     <button class="rbtn" data-r="skibowl">Ski Bowl<small>live video embeds</small></button>
     <button class="rbtn" data-r="bachelor">Mt. Bachelor<small>snapshot cams + road</small></button>
     <button class="rbtn" data-r="meadows">Meadows<small>wetmet snapshots</small></button>
@@ -153,12 +153,17 @@ const RESORTS = [
     note: "timberlinelodge.com publishes still frames only — no HLS/RTSP/video endpoint exists publicly " +
           "(verified against the page source, the /snowcameras/ dir, and every cam aggregator). Frames refresh " +
           "server-side ~every 20s, so this wall is a ~3 fps live view. Each card also buffers real frames: scrub " +
-          "or play them as a timelapse. Click a frame to solo-fullscreen it.",
+          "or play them as a timelapse. Click a frame to solo-fullscreen it. The ninth tile is ODOT TripCheck's " +
+          "US26 at Government Camp road cam (MP 54) — it refreshes only every few minutes, so it reads 'no change' " +
+          "between updates.",
     cams: [
       ["Timberline Lodge", "lodge"], ["Pucci", "pucci"], ["Magic Mile", "FloodEast"],
       ["Jeff Flood", "FloodSouth"], ["Palmer / Silcox", "palmerbottom"], ["Cascades (Bruno's)", "brunotop"],
       ["Snow Stake", "snowstake"], ["Summit Pass", "summit"],
-    ].map(([name, slug]) => ({ name, url: TL_BASE + slug + ".jpg" })),
+    ].map(([name, slug]) => ({ name, url: TL_BASE + slug + ".jpg" }))
+     .concat([
+      { name: "US26 at Government Camp (road cam)", url: "https://tripcheck.com/RoadCams/cams/GovernmentCamp_pid624.jpg" },
+     ]),
     srcUrl: "https://timberlinelodge.com/conditions/", srcLabel: "timberlinelodge.com/conditions",
     nws: "https://api.weather.gov/gridpoints/PQR/142,89/forecast", nwsLabel: "Timberline Lodge alpine",
     om: "latitude=45.3311&longitude=-121.7113",
