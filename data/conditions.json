@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T19:59:27+00:00",
+  "generated_at": "2026-12-30T21:00:05+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "25°",
+      "temp": "28°",
       "temp_label": "lodge temp",
-      "wind": "5 mph E",
+      "wind": "9 mph SW",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T19:59:27+00:00"
+      "fetched_at": "2026-12-30T21:00:05+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "18°F",
+      "temp": "19°F",
       "temp_label": "summit sensor",
-      "wind": "8–23 mph ESE",
+      "wind": "12–38 mph W",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,13 +93,13 @@
         ]
       ],
       "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-30T19:59:27+00:00"
+      "fetched_at": "2026-12-30T21:00:05+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "24°F",
+      "temp": "25°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "12 mph NE",
+      "wind": "13 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "24°F · wind 8 mph SW"
+          "24°F · wind 10 mph SW"
         ],
         [
           "Summit",
-          "24°F · wind 12 mph NE"
+          "25°F · wind 13 mph NE"
         ]
       ],
-      "status": "11:35 AM: HRM lot is full; parking Twilight. Vista is now on a visibility standby and is closed. Increasing snowfall. Main and Sunrise lots are full; parking HRM. We have mostly cloudy skies, light to moderate winds, and cool temperatures setting us up for an excellent day of schussing on the slopes. The groom is very ",
-      "fetched_at": "2026-12-30T19:59:27+00:00"
+      "status": "12:50 PM: HRM lot is full; parking Twilight. Vista is now on a visibility standby and is closed. Increasing snowfall. Off the groom there's fresh snow over tracked snow, with deep stashes in places that call for some extra caution. We're open until 9 PM today so you can shred to your heart's content. Grab your buddy an",
+      "fetched_at": "2026-12-30T21:00:05+00:00"
     }
   }
 }
