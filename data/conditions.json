@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:57:33+00:00",
+  "generated_at": "2026-12-30T17:58:11+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T16:57:33+00:00"
+      "fetched_at": "2026-12-30T17:58:11+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-30T16:57:33+00:00"
+      "fetched_at": "2026-12-30T17:58:11+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "21°F",
+      "temp": "22°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "4 mph NE",
+      "wind": "12 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 7 mph NE"
+          "28°F · wind 8 mph E"
         ],
         [
           "Mid",
-          "22°F · wind 1 mph SE"
+          "23°F · wind 4 mph S"
         ],
         [
           "Summit",
-          "21°F · wind 4 mph NE"
+          "22°F · wind 12 mph NE"
         ]
       ],
-      "status": "8:29 AM: Main & Sunrise lots full. Parking HRM. Hood River Express now open! We have mostly cloudy skies, light to moderate winds, and cool temperatures setting us up for an excellent day of schussing on the slopes. The groom is very nice packed powder, with just a touch of snow on top in places. Off the groom there's ",
-      "fetched_at": "2026-12-30T16:57:33+00:00"
+      "status": "9:23 AM: Stadium is open and Heather is now open Twilight through lift line. Main and Sunrise lots are full; parking HRM. We have mostly cloudy skies, light to moderate winds, and cool temperatures setting us up for an excellent day of schussing on the slopes. The groom is very nice packed powder, with just a touch of ",
+      "fetched_at": "2026-12-30T17:58:11+00:00"
     }
   }
 }
