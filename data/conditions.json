@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:56:54+00:00",
+  "generated_at": "2026-12-30T16:57:33+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-30T15:56:54+00:00"
+      "fetched_at": "2026-12-30T16:57:33+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "15°F",
+      "temp": "--",
       "temp_label": "summit sensor",
-      "wind": "13–22 mph N",
+      "wind": "--",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -89,34 +89,34 @@
         ],
         [
           "Season Total",
-          "99″"
+          "69″"
         ]
       ],
-      "status": "7:30 Update: All scheduled lifts are expected to spin at 9 AM. 7:00 Update: We received a trace of snow overnight and are expecting snow showers throughout the day. The skies will be cloudy with temps in the mid-twenties all day. Strong winds are expected again this morning and may impact lift operations, check back he",
-      "fetched_at": "2026-12-30T15:56:54+00:00"
+      "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
+      "fetched_at": "2026-12-30T16:57:33+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
       "temp": "21°F",
       "temp_label": "summit · Top of Cascade Express",
-      "wind": "7 mph NE",
+      "wind": "4 mph NE",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 7 mph N"
+          "27°F · wind 7 mph NE"
         ],
         [
           "Mid",
-          "22°F · wind 2 mph S"
+          "22°F · wind 1 mph SE"
         ],
         [
           "Summit",
-          "21°F · wind 7 mph NE"
+          "21°F · wind 4 mph NE"
         ]
       ],
-      "status": "5:15 AM: Good morning! Clear skies, moderate winds, and cool temperatures are setting us up for an excellent day of schussing on the slopes. The groom is very nice packed powder, with just a touch of snow on top in places. Off the groom there's fresh snow over tracked snow, with deep stashes in places that call for som",
-      "fetched_at": "2026-12-30T15:56:54+00:00"
+      "status": "8:29 AM: Main & Sunrise lots full. Parking HRM. Hood River Express now open! We have mostly cloudy skies, light to moderate winds, and cool temperatures setting us up for an excellent day of schussing on the slopes. The groom is very nice packed powder, with just a touch of snow on top in places. Off the groom there's ",
+      "fetched_at": "2026-12-30T16:57:33+00:00"
     }
   }
 }
