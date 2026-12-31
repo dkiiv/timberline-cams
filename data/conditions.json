@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:10:52+00:00",
+  "generated_at": "2026-12-31T15:11:29+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -29,8 +29,8 @@
           "172”"
         ]
       ],
-      "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-31T14:10:52+00:00"
+      "status": "Happy New Year! Open Daily 9am - 4pm.",
+      "fetched_at": "2026-12-31T15:11:29+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,34 +66,34 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "12°F",
+      "temp": "13°F",
       "temp_label": "summit sensor",
-      "wind": "13–20 mph ENE",
+      "wind": "13–21 mph NE",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "44″"
+          "47″"
         ],
         [
           "24h snow",
-          "3″"
+          "4″"
         ],
         [
           "48h snow",
-          "5″"
-        ],
-        [
-          "72h snow",
           "7″"
         ],
         [
+          "72h snow",
+          "9″"
+        ],
+        [
           "Season Total",
-          "69″"
+          "103″"
         ]
       ],
-      "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-31T14:10:52+00:00"
+      "status": "7:00 AM Update: Happy New Year's Eve! We received 1\" of fresh snow overnight. Today's forecast is for moderate winds, temps in the low to mid twenties and snow showers throughout out the day. The Nordic Center will be hosting a New Year's Eve Luminaria, tonight, from 5PM-8PM, check [here](https://www.mtbachelor.com/nor",
+      "fetched_at": "2026-12-31T15:11:29+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,11 +104,11 @@
       "stats": [
         [
           "Base",
-          "19°F · wind 2 mph SW"
+          "21°F · wind 2 mph NE"
         ],
         [
           "Mid",
-          "19°F · wind 14 mph SW"
+          "20°F · wind 14 mph SW"
         ],
         [
           "Summit",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "5:05 AM: Good morning! Overnight snow showers will give way to plenty of sun breaks and light winds. We are open from 9 AM to 10 PM with an 8:30 AM early load on HRE. It's shaping up to be a great New Year's Eve on the slopes! Fireworks start at 9 PM. Come celebrate the new year up at The Meadows!! A reminder that it i",
-      "fetched_at": "2026-12-31T14:10:52+00:00"
+      "fetched_at": "2026-12-31T15:11:29+00:00"
     }
   }
 }
