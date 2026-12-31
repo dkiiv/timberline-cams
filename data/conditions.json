@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:21:08+00:00",
+  "generated_at": "2026-12-31T17:12:43+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-31T16:21:08+00:00"
+      "fetched_at": "2026-12-31T17:12:43+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "13°F",
       "temp_label": "summit sensor",
-      "wind": "12–21 mph NE",
+      "wind": "12–20 mph NE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 29th. 7:30am. Happy New Year's Eve Nords and Nordettes! Mother Nature is surely determined to send us off into the new year with some memorable silky strides and gorgeous glides! The Lodge is reading an air temperature of 22°F and a high of 27°F as the night falls with the predicted flakes. Overnight ",
-      "fetched_at": "2026-12-31T16:21:08+00:00"
+      "fetched_at": "2026-12-31T17:12:43+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "19°F",
+      "temp": "20°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "21°F · wind 1 mph N"
+          "25°F · wind 1 mph NE"
         ],
         [
           "Mid",
-          "20°F · wind 13 mph SW"
+          "20°F · wind 8 mph SW"
         ],
         [
           "Summit",
-          "19°F · wind 0 mph"
+          "20°F · wind 0 mph"
         ]
       ],
-      "status": "5:05 AM: Good morning! Overnight snow showers will give way to plenty of sun breaks and light winds. We are open from 9 AM to 10 PM with an 8:30 AM early load on HRE. It's shaping up to be a great New Year's Eve on the slopes! Fireworks start at 9 PM. Come celebrate the new year up at The Meadows!! A reminder that it i",
-      "fetched_at": "2026-12-31T16:21:08+00:00"
+      "status": "8:55 AM: Good morning! We are open from 9 AM to 10 PM. It's shaping up to be a great New Year's Eve on the slopes! Fireworks start at 9 PM and Rail Jam at 7 PM. Come celebrate the new year up at The Meadows!! A reminder that it is a Peak Day, so Value Passes are valid starting at 1 PM. Please note that we have very lim",
+      "fetched_at": "2026-12-31T17:12:43+00:00"
     }
   }
 }
