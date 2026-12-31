@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:08:22+00:00",
+  "generated_at": "2026-12-31T11:09:00+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-31T10:08:22+00:00"
+      "fetched_at": "2026-12-31T11:09:00+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "11°F",
       "temp_label": "summit sensor",
-      "wind": "14–21 mph NNE",
+      "wind": "13–22 mph NNE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,11 +93,11 @@
         ]
       ],
       "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-31T10:08:22+00:00"
+      "fetched_at": "2026-12-31T11:09:00+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "18°F",
+      "temp": "19°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "19°F · wind 13 mph SW"
+          "19°F · wind 11 mph SW"
         ],
         [
           "Summit",
-          "18°F · wind 0 mph"
+          "19°F · wind 0 mph"
         ]
       ],
       "status": "3:20 PM: It's just about time for the lights to come on for night operations! We are open until 9 PM so head on up for some awesome night riding! A reminder that it is a Peak Day, so Value Passes are valid starting at 1 PM. Please note that we have very limited availability for walk-in rentals and demos, so we recommen",
-      "fetched_at": "2026-12-31T10:08:22+00:00"
+      "fetched_at": "2026-12-31T11:09:00+00:00"
     }
   }
 }
