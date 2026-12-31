@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:04:34+00:00",
+  "generated_at": "2026-12-31T05:05:12+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy Holidays! Open Daily 9am - 4pm.",
-      "fetched_at": "2026-12-31T04:04:34+00:00"
+      "fetched_at": "2026-12-31T05:05:12+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "14°F",
+      "temp": "13°F",
       "temp_label": "summit sensor",
-      "wind": "12–37 mph NW",
+      "wind": "13–21 mph NNE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Wednesday, December 30th. 7:50am Good morning, friends. A dusting of snow graced the slopes of Mt Bachelor last night, bringing the 24 hr snow total to 3\" of new accumulations. First light is revealing a prime winter wonderland featuring snow-flocked trees, moody vistas, and freshly groomed trails. All the Upper Trails",
-      "fetched_at": "2026-12-31T04:04:34+00:00"
+      "fetched_at": "2026-12-31T05:05:12+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,11 +104,11 @@
       "stats": [
         [
           "Base",
-          "25°F · wind 8 mph S"
+          "25°F · wind 7 mph S"
         ],
         [
           "Mid",
-          "19°F · wind 20 mph SW"
+          "19°F · wind 25 mph SW"
         ],
         [
           "Summit",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "3:20 PM: It's just about time for the lights to come on for night operations! We are open until 9 PM so head on up for some awesome night riding! A reminder that it is a Peak Day, so Value Passes are valid starting at 1 PM. Please note that we have very limited availability for walk-in rentals and demos, so we recommen",
-      "fetched_at": "2026-12-31T04:04:34+00:00"
+      "fetched_at": "2026-12-31T05:05:12+00:00"
     }
   }
 }
