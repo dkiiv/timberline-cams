@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:24:29+00:00",
+  "generated_at": "2027-01-01T12:43:14+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-01T12:24:29+00:00"
+      "fetched_at": "2027-01-01T12:43:14+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Tuesday, December 29th. 7:30am. Happy New Year's Eve Nords and Nordettes! Mother Nature is surely determined to send us off into the new year with some memorable silky strides and gorgeous glides! The Lodge is reading an air temperature of 22°F and a high of 27°F as the night falls with the predicted flakes. Overnight ",
-      "fetched_at": "2027-01-01T12:24:29+00:00"
+      "fetched_at": "2027-01-01T12:43:14+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -108,7 +108,7 @@
         ],
         [
           "Mid",
-          "20°F · wind 13 mph SW"
+          "20°F · wind 11 mph SW"
         ],
         [
           "Summit",
@@ -116,7 +116,7 @@
         ]
       ],
       "status": "8:17 PM: Happy New Year's Eve! We wish an amazing snow filled 2027 to everyone!",
-      "fetched_at": "2027-01-01T12:24:29+00:00"
+      "fetched_at": "2027-01-01T12:43:14+00:00"
     }
   }
 }
