@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:28:14+00:00",
+  "generated_at": "2027-01-01T19:28:51+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-01T18:28:14+00:00"
+      "fetched_at": "2027-01-01T19:28:51+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "19–28 mph S",
+      "wind": "26–32 mph S",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Friday, January 1st, 7:30 a.m. Happy New Year from the Mt. Bachelor Nordic Center! And what a fine start to 2027 we have in store as we approach 100% of our trail network being open! From the farthest reaches of the Lowers (Black/Advanced) to our trusty Uppers (Green/Beginner-friendly), and all the sweet skiing in betw",
-      "fetched_at": "2027-01-01T18:28:14+00:00"
+      "fetched_at": "2027-01-01T19:28:51+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "22°F",
+      "temp": "28°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "27°F · wind 1 mph N"
+          "27°F · wind 2 mph N"
         ],
         [
           "Mid",
-          "19°F · wind 0 mph SW"
+          "21°F · wind 1 mph N"
         ],
         [
           "Summit",
-          "22°F · wind 0 mph"
+          "28°F · wind 0 mph"
         ]
       ],
-      "status": "9:49 AM: Main lot full. Parking Sunrise & HRM. Happy New Year!! Mostly clear skies with some clouds, great snow, and plenty of smiles are expected on the slopes to usher in day 1 of 2027. Come on up and enjoy the ride with us. We are open from 9 AM to 9 PM. Today is a Peak Day, with Value Passes starting at 1 PM today.",
-      "fetched_at": "2027-01-01T18:28:14+00:00"
+      "status": "10:57 AM: Main lot full. Parking Sunrise & HRM. Happy New Year!! Clear skies with some clouds, great snow, and plenty of smiles are expected on the slopes to usher in day 1 of 2027. Come on up and enjoy the ride with us. We are open until 9 PM. Today is a Peak Day, with Value Passes starting at 1 PM.",
+      "fetched_at": "2027-01-01T19:28:51+00:00"
     }
   }
 }
