@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:19:33+00:00",
+  "generated_at": "2027-01-01T05:20:10+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-01T04:19:33+00:00"
+      "fetched_at": "2027-01-01T05:20:10+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -66,9 +66,9 @@
     },
     "bachelor": {
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
-      "temp": "15°F",
+      "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "12–22 mph NNW",
+      "wind": "11–17 mph NNE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,30 +93,30 @@
         ]
       ],
       "status": "Tuesday, December 29th. 7:30am. Happy New Year's Eve Nords and Nordettes! Mother Nature is surely determined to send us off into the new year with some memorable silky strides and gorgeous glides! The Lodge is reading an air temperature of 22°F and a high of 27°F as the night falls with the predicted flakes. Overnight ",
-      "fetched_at": "2027-01-01T04:19:33+00:00"
+      "fetched_at": "2027-01-01T05:20:10+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "17°F",
+      "temp": "18°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "21°F · wind 2 mph SW"
+          "21°F · wind 2 mph W"
         ],
         [
           "Mid",
-          "17°F · wind 14 mph W"
+          "19°F · wind 15 mph SW"
         ],
         [
           "Summit",
-          "17°F · wind 0 mph"
+          "18°F · wind 0 mph"
         ]
       ],
       "status": "8:17 PM: Happy New Year's Eve! We wish an amazing snow filled 2027 to everyone!",
-      "fetched_at": "2027-01-01T04:19:33+00:00"
+      "fetched_at": "2027-01-01T05:20:10+00:00"
     }
   }
 }
