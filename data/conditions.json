@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T14:40:37+00:00",
+  "generated_at": "2027-01-02T15:41:14+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
-      "temp": "23°",
+      "temp": "19°",
       "temp_label": "lodge temp",
-      "wind": "0 mph SW",
+      "wind": "6 mph NW",
       "wind_label": "lodge wind",
       "stats": [
         [
@@ -18,11 +18,11 @@
         ],
         [
           "72 Hours",
-          "3”"
+          "0”"
         ],
         [
           "Base Depth at 6,000'",
-          "75”"
+          "74”"
         ],
         [
           "Season Total",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-02T14:40:37+00:00"
+      "fetched_at": "2027-01-02T15:41:14+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,55 +68,55 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "14°F",
       "temp_label": "summit sensor",
-      "wind": "17–28 mph WNW",
+      "wind": "16–29 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
           "Base Depth",
-          "48″"
+          "47″"
         ],
         [
           "24h snow",
-          "4″"
+          "0″"
         ],
         [
           "48h snow",
-          "8″"
+          "4″"
         ],
         [
           "72h snow",
-          "11″"
+          "8″"
         ],
         [
           "Season Total",
-          "77″"
+          "107″"
         ]
       ],
-      "status": "Friday, January 1st, 7:30 a.m. Happy New Year from the Mt. Bachelor Nordic Center! And what a fine start to 2027 we have in store as we approach 100% of our trail network being open! From the farthest reaches of the Lowers (Black/Advanced) to our trusty Uppers (Green/Beginner-friendly), and all the sweet skiing in betw",
-      "fetched_at": "2027-01-02T14:40:37+00:00"
+      "status": "7:00 AM Update: Happy Saturday! Today's forecast calls for crisp temps and clear skies in the morning, with snow showers moving in by the afternoon. Our first [Passholder Early Ups](https://www.mtbachelor.com/tickets-passes/full-pass-perks/#early) begins at 8 AM on Pine Marten. [Backcountry Bar](https://www.mtbachelor.",
+      "fetched_at": "2027-01-02T15:41:14+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "16°F",
+      "temp": "15°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
       "stats": [
         [
           "Base",
-          "18°F · wind 4 mph N"
+          "18°F · wind 4 mph NW"
         ],
         [
           "Mid",
-          "17°F · wind 10 mph W"
+          "16°F · wind 3 mph NE"
         ],
         [
           "Summit",
-          "16°F · wind 0 mph"
+          "15°F · wind 0 mph"
         ]
       ],
-      "status": "5:47 AM: Happy Saturday! Clear sky and near-zero wind as of o'dark o'clock. We're open 9am-9pm with beautiful corduroy, stellar parks, and lots of open terrain. Value passes work after 1pm. Park n' Ride is canceled today. HRE lift opens at 8:30am for bonus turns. No walk-up rentals until at least 10am, and potentially ",
-      "fetched_at": "2027-01-02T14:40:37+00:00"
+      "status": "7:17 AM: Happy Saturday! Clear sky and light to moderate wind. We're open 9 AM - 9 PM with beautiful corduroy, stellar parks, and lots of open terrain. Value Passes work after 1 PM. Park and Ride is canceled today. HRE lift opens at 8:30 AM for bonus turns. No walk-up rentals until at least 10 AM, and potentially not t",
+      "fetched_at": "2027-01-02T15:41:14+00:00"
     }
   }
 }
