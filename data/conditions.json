@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:32:34+00:00",
+  "generated_at": "2027-01-02T01:57:44+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-02T01:32:34+00:00"
+      "fetched_at": "2027-01-02T01:57:44+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -93,11 +93,11 @@
         ]
       ],
       "status": "Friday, January 1st, 7:30 a.m. Happy New Year from the Mt. Bachelor Nordic Center! And what a fine start to 2027 we have in store as we approach 100% of our trail network being open! From the farthest reaches of the Lowers (Black/Advanced) to our trusty Uppers (Green/Beginner-friendly), and all the sweet skiing in betw",
-      "fetched_at": "2027-01-02T01:32:34+00:00"
+      "fetched_at": "2027-01-02T01:57:44+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
-      "temp": "20°F",
+      "temp": "19°F",
       "temp_label": "summit · Top of Cascade Express",
       "wind": "0 mph",
       "wind_label": "summit wind",
@@ -108,15 +108,15 @@
         ],
         [
           "Mid",
-          "20°F · wind 4 mph NE"
+          "19°F · wind 7 mph N"
         ],
         [
           "Summit",
-          "20°F · wind 0 mph"
+          "19°F · wind 0 mph"
         ]
       ],
       "status": "3:06 PM: Happy January 1st! We hope skiing and snowboarding more are on your list of new year resolutions, and we are open until 9 PM to help you hit that goal!",
-      "fetched_at": "2027-01-02T01:32:34+00:00"
+      "fetched_at": "2027-01-02T01:57:44+00:00"
     }
   }
 }
