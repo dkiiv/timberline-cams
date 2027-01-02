@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:31:20+00:00",
+  "generated_at": "2027-01-02T00:31:57+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-01T23:31:20+00:00"
+      "fetched_at": "2027-01-02T00:31:57+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "22–27 mph S",
+      "wind": "19–26 mph SSE",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Friday, January 1st, 7:30 a.m. Happy New Year from the Mt. Bachelor Nordic Center! And what a fine start to 2027 we have in store as we approach 100% of our trail network being open! From the farthest reaches of the Lowers (Black/Advanced) to our trusty Uppers (Green/Beginner-friendly), and all the sweet skiing in betw",
-      "fetched_at": "2027-01-01T23:31:20+00:00"
+      "fetched_at": "2027-01-02T00:31:57+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,7 +104,7 @@
       "stats": [
         [
           "Base",
-          "28°F · wind 4 mph N"
+          "27°F · wind 4 mph N"
         ],
         [
           "Mid",
@@ -115,8 +115,8 @@
           "20°F · wind 0 mph"
         ]
       ],
-      "status": "3:06 PM: Happy January 1st! We hope skiing and snowboarding more is on your list of new year resolutions, and we are open until 9 PM to help you hit that goal!",
-      "fetched_at": "2027-01-01T23:31:20+00:00"
+      "status": "3:06 PM: Happy January 1st! We hope skiing and snowboarding more are on your list of new year resolutions, and we are open until 9 PM to help you hit that goal!",
+      "fetched_at": "2027-01-02T00:31:57+00:00"
     }
   }
 }
