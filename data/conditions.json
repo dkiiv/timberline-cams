@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:39:22+00:00",
+  "generated_at": "2027-01-02T13:40:00+00:00",
   "resorts": {
     "timberline": {
       "source": "https://timberlinelodge.com/conditions/",
@@ -30,7 +30,7 @@
         ]
       ],
       "status": "Happy New Year! Open Daily 9am - 4pm.",
-      "fetched_at": "2027-01-02T12:39:22+00:00"
+      "fetched_at": "2027-01-02T13:40:00+00:00"
     },
     "skibowl": {
       "source": "https://skibowl.com/winter-condition-and-lift-status/",
@@ -68,7 +68,7 @@
       "source": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
       "temp": "15°F",
       "temp_label": "summit sensor",
-      "wind": "10–15 mph NW",
+      "wind": "13–22 mph WNW",
       "wind_label": "summit sensor",
       "stats": [
         [
@@ -93,7 +93,7 @@
         ]
       ],
       "status": "Friday, January 1st, 7:30 a.m. Happy New Year from the Mt. Bachelor Nordic Center! And what a fine start to 2027 we have in store as we approach 100% of our trail network being open! From the farthest reaches of the Lowers (Black/Advanced) to our trusty Uppers (Green/Beginner-friendly), and all the sweet skiing in betw",
-      "fetched_at": "2027-01-02T12:39:22+00:00"
+      "fetched_at": "2027-01-02T13:40:00+00:00"
     },
     "meadows": {
       "source": "https://www.skihood.com/api/weather/report",
@@ -104,19 +104,19 @@
       "stats": [
         [
           "Base",
-          "18°F · wind 0 mph"
+          "18°F · wind 1 mph N"
         ],
         [
           "Mid",
-          "17°F · wind 0 mph N"
+          "16°F · wind 9 mph W"
         ],
         [
           "Summit",
           "14°F · wind 0 mph"
         ]
       ],
-      "status": "3:06 PM: Happy January 1st! We hope skiing and snowboarding more are on your list of new year resolutions, and we are open until 9 PM to help you hit that goal! The Park and Ride bus for Saturday January 2nd has been canceled.",
-      "fetched_at": "2027-01-02T12:39:22+00:00"
+      "status": "5:00 AM: Happy Saturday! Clear sky and near-zero wind as of o'dark o'clock. We're open 9am-9pm with beautiful corduroy, stellar parks, and lots of open terrain. Value passes work after 1pm. Park n' Ride is canceled today. HRE lift opens at 8:30am for bonus turns. No walk-up rentals until at least 10am, and potentially ",
+      "fetched_at": "2027-01-02T13:40:00+00:00"
     }
   }
 }
